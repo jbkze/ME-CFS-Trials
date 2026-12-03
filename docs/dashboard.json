@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-02",
-  "lastRunAt": "2026-12-02T04:05:37Z",
-  "lastRun": "02 Dec 2026",
-  "nextRun": "Next run ~03 Dec 2026",
+  "generated": "2026-12-03",
+  "lastRunAt": "2026-12-03T04:07:14Z",
+  "lastRun": "03 Dec 2026",
+  "nextRun": "Next run ~04 Dec 2026",
   "studies": [
     {
       "id": "nct07529197",
@@ -55,7 +55,7 @@
         }
       ],
       "firstSeen": "2026-06-25",
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "lastStatusChange": ""
     },
     {
@@ -114,7 +114,7 @@
         }
       ],
       "firstSeen": "2026-06-27",
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "lastStatusChange": ""
     },
     {
@@ -213,7 +213,7 @@
         }
       ],
       "firstSeen": "2026-08-15",
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "lastStatusChange": ""
     },
     {
@@ -251,7 +251,7 @@
       },
       "sites": [],
       "firstSeen": "2026-06-25",
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "lastStatusChange": ""
     },
     {
@@ -309,7 +309,7 @@
         }
       ],
       "firstSeen": "2026-07-30",
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "lastStatusChange": ""
     },
     {
@@ -361,7 +361,7 @@
         }
       ],
       "firstSeen": "2026-07-30",
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "lastStatusChange": ""
     },
     {
@@ -413,11 +413,28 @@
         }
       ],
       "firstSeen": "2026-06-30",
-      "lastChecked": "2026-12-02",
+      "lastChecked": "2026-12-03",
       "lastStatusChange": "2025-09-30"
     }
   ],
   "papers": [
+    {
+      "id": "gagyor-2026-previtacov-prednisolone-bvitamins-postcovid-rct",
+      "title": "Low-dose prednisolone and B vitamins for post-COVID-19 syndrome in Germany: the PreVitaCOV randomised clinical trial",
+      "authors": "Gágyor I, Klug A, Schwager A, Gelbrich G, Joos S, Fießler C, Haeusler K, Lunden L, Escales C, Döhring J, Kutterer C, Kaußner Y, Maetzler W, Zolk O, Förster C, Kaduszkiewicz H",
+      "journal": "eClinicalMedicine",
+      "date": "Oct 2026 (published Oct 24, 2026)",
+      "published": "2026-10-24",
+      "summary": "In a German trial with 323 post-COVID patients, people took a low dose of the steroid prednisolone (an anti-inflammatory drug), B vitamins, both, or a dummy pill for four weeks. Prednisolone eased symptoms, mainly tiredness, a little more than the dummy pill, but the gain was smaller than the level the researchers had set as meaningful for patients; B vitamins did not help at all.",
+      "why": "One of the largest placebo-controlled drug trials in post-COVID so far, run in Germany: it shows B vitamins do not help and a short course of low-dose steroid gives at best a small, short-term benefit. The study did not specifically select patients with ME/CFS or crashes after exertion.",
+      "link": "https://doi.org/10.1016/j.eclinm.2026.104264",
+      "researchers": [],
+      "topics": [
+        "treatment"
+      ],
+      "firstSeen": "2026-12-03",
+      "isNew": true
+    },
     {
       "id": "faghy-2026-acid-base-repeated-exercise-longcovid",
       "title": "The effects of submaximal exercise on acid-base balance in people with long COVID",
@@ -4388,8 +4405,8 @@
     }
   ],
   "overview": {
-    "updated": "2026-11-16",
-    "reviewed": "2026-12-02",
+    "updated": "2026-12-03",
+    "reviewed": "2026-12-03",
     "intro": "A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.",
     "model": {
       "title": "How the pieces may fit together",
@@ -4596,6 +4613,20 @@
             "label": "Wall 2026",
             "title": "Efficacy and safety of rivaroxaban, colchicine, and famotidine-loratadine with specialist supportive clinical care for fatigue in patients with post-COVID-19 condition in the UK: a multisite, open-label, randomised controlled trial",
             "link": "https://doi.org/10.1016/S1473-3099(26)00242-2"
+          }
+        ]
+      },
+      {
+        "name": "Low-dose prednisolone",
+        "result": "negative",
+        "note": "Small short-term benefit in a German trial, below the 'meaningful' bar; B vitamins did nothing",
+        "refs": [
+          {
+            "kind": "paper",
+            "id": "gagyor-2026-previtacov-prednisolone-bvitamins-postcovid-rct",
+            "label": "Gágyor 2026",
+            "title": "Low-dose prednisolone and B vitamins for post-COVID-19 syndrome in Germany: the PreVitaCOV randomised clinical trial",
+            "link": "https://doi.org/10.1016/j.eclinm.2026.104264"
           }
         ]
       },
@@ -5612,8 +5643,8 @@
         "takeaway": "There is no approved drug for ME/CFS yet; several ideas show early promise, and several well-run trials were negative.",
         "confidence": "contested",
         "confidenceLabel": "Mixed / contested",
-        "updated": "2026-09-23",
-        "paperCount": 44,
+        "updated": "2026-12-03",
+        "paperCount": 45,
         "points": [
           {
             "text": "Early positive signals: the antibody-neutraliser BC007 in a placebo-controlled long-COVID trial, daratumumab in a small pilot, and hyperbaric oxygen in a Charité cohort (no placebo group). All need confirmation.",
@@ -5642,7 +5673,7 @@
             ]
           },
           {
-            "text": "Clearly negative or disappointing: rituximab, Paxlovid, temelimab, immunoadsorption vs sham, and repurposed drugs that gave only a small, temporary benefit.",
+            "text": "Clearly negative or disappointing: rituximab, Paxlovid, temelimab, immunoadsorption vs sham, B vitamins, and drugs that gave only a small, temporary benefit (repurposed drugs; low-dose steroid in a large German trial).",
             "refs": [
               {
                 "kind": "paper",
@@ -5678,6 +5709,13 @@
                 "label": "Wall 2026",
                 "title": "Efficacy and safety of rivaroxaban, colchicine, and famotidine-loratadine with specialist supportive clinical care for fatigue in patients with post-COVID-19 condition in the UK: a multisite, open-label, randomised controlled trial",
                 "link": "https://doi.org/10.1016/S1473-3099(26)00242-2"
+              },
+              {
+                "kind": "paper",
+                "id": "gagyor-2026-previtacov-prednisolone-bvitamins-postcovid-rct",
+                "label": "Gágyor 2026",
+                "title": "Low-dose prednisolone and B vitamins for post-COVID-19 syndrome in Germany: the PreVitaCOV randomised clinical trial",
+                "link": "https://doi.org/10.1016/j.eclinm.2026.104264"
               }
             ]
           },

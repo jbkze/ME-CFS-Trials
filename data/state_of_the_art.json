@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "description": "Short, continuously updated plain-language overview of where ME/CFS research stands, shown on the dashboard's Overview tab and rendered to STATE-OF-THE-ART.md. It is a synthesis of the confirmed entries in data/papers.json and data/trials.json — every point cites their ids in `refs`, and nothing may be claimed that those entries do not support. STYLE: layperson language as in papers.json; one-sentence `takeaway` per section; 2–6 `points` per section, each ≤ ~45 words; replace outdated points rather than appending. `confidence` is one of: established, strong, emerging, contested, early. Bump a section's `updated` (and top-level `updated`) only when its content changes; set top-level `reviewed` every run. Optional `keywords` (lower-case substrings matched against paper titles + summaries) assign papers to a section's topic for the Papers-tab topic filter; cited `refs` are always included. See ROUTINE.md → 'State of the art'. Also holds `model` (the 'how it may fit together' diagram: rows of nodes, each linked to a section) and `treatments` (the treatment board: result = promising | negative | testing, a short `note`, cited `refs`); keep both in sync with the sections. Each section has a `short_title` for its tile.",
-  "updated": "2026-11-16",
-  "reviewed": "2026-12-02",
+  "updated": "2026-12-03",
+  "reviewed": "2026-12-03",
   "intro": "A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.",
   "model": {
     "title": "How the pieces may fit together",
@@ -132,6 +132,14 @@
       "note": "Rivaroxaban, colchicine, famotidine-loratadine: small, temporary benefit only",
       "refs": [
         "wall-2026-stimulate-icp-repurposed-drugs-longcovid-fatigue"
+      ]
+    },
+    {
+      "name": "Low-dose prednisolone",
+      "result": "negative",
+      "note": "Small short-term benefit in a German trial, below the 'meaningful' bar; B vitamins did nothing",
+      "refs": [
+        "gagyor-2026-previtacov-prednisolone-bvitamins-postcovid-rct"
       ]
     },
     {
@@ -658,7 +666,7 @@
       "short_title": "Treatments",
       "takeaway": "There is no approved drug for ME/CFS yet; several ideas show early promise, and several well-run trials were negative.",
       "confidence": "contested",
-      "updated": "2026-09-23",
+      "updated": "2026-12-03",
       "points": [
         {
           "text": "Early positive signals: the antibody-neutraliser BC007 in a placebo-controlled long-COVID trial, daratumumab in a small pilot, and hyperbaric oxygen in a Charité cohort (no placebo group). All need confirmation.",
@@ -669,13 +677,14 @@
           ]
         },
         {
-          "text": "Clearly negative or disappointing: rituximab, Paxlovid, temelimab, immunoadsorption vs sham, and repurposed drugs that gave only a small, temporary benefit.",
+          "text": "Clearly negative or disappointing: rituximab, Paxlovid, temelimab, immunoadsorption vs sham, B vitamins, and drugs that gave only a small, temporary benefit (repurposed drugs; low-dose steroid in a large German trial).",
           "refs": [
             "fluge-2019-rituximab-rituxme",
             "baden-2026-recover-vital-paxlovid-longcovid-negative-rct",
             "nehme-2026-temelimab-herv-w-postcovid-rct",
             "stortz-2026-immunoadsorption-sham-postcovid",
-            "wall-2026-stimulate-icp-repurposed-drugs-longcovid-fatigue"
+            "wall-2026-stimulate-icp-repurposed-drugs-longcovid-fatigue",
+            "gagyor-2026-previtacov-prednisolone-bvitamins-postcovid-rct"
           ]
         },
         {

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Companion to trials.json: notable ME/CFS research papers (pathomechanism, biomarkers, drug targets, treatment/trial results, genetics), prioritising Wirth/Scheibenbogen but NOT Germany-restricted. Seeded 2026-06-26 with a one-time comprehensive backfill of landmark + recent work (each verified via DOI/PubMed); routine runs add newer papers going forward. Shown on the dashboard's Papers tab. STYLE: write 'summary' and 'why' for a layperson — plain language, short sentences, jargon only where unavoidable and explained in a few words. Confirm each via DOI/journal/preprint before recording; never fabricate.",
-  "last_check": "2026-12-02",
+  "last_check": "2026-12-03",
   "papers": [
     {
       "id": "meadows-2026-lift-pyridostigmine-ldn-protocol",
@@ -3339,6 +3339,24 @@
       ],
       "isNew": false,
       "notes": "Confirmed via Europe PMC full text (PMC13796053; DOI 10.1038/s41598-026-64807-y; received 2026-02-04, accepted 2026-07-28, epub 2026-08-19). Part of the NIH intramural deep-phenotyping study of PI-ME/CFS (Walitt, Nath). Not Wirth/Scheibenbogen-affiliated. Indexed in Europe PMC only this week, hence picked up now."
+    },
+    {
+      "id": "gagyor-2026-previtacov-prednisolone-bvitamins-postcovid-rct",
+      "title": "Low-dose prednisolone and B vitamins for post-COVID-19 syndrome in Germany: the PreVitaCOV randomised clinical trial",
+      "authors": "Gágyor I, Klug A, Schwager A, Gelbrich G, Joos S, Fießler C, Haeusler K, Lunden L, Escales C, Döhring J, Kutterer C, Kaußner Y, Maetzler W, Zolk O, Förster C, Kaduszkiewicz H",
+      "journal": "eClinicalMedicine",
+      "date": "Oct 2026 (published Oct 24, 2026)",
+      "published": "2026-10-24",
+      "summary": "In a German trial with 323 post-COVID patients, people took a low dose of the steroid prednisolone (an anti-inflammatory drug), B vitamins, both, or a dummy pill for four weeks. Prednisolone eased symptoms, mainly tiredness, a little more than the dummy pill, but the gain was smaller than the level the researchers had set as meaningful for patients; B vitamins did not help at all.",
+      "why": "One of the largest placebo-controlled drug trials in post-COVID so far, run in Germany: it shows B vitamins do not help and a short course of low-dose steroid gives at best a small, short-term benefit. The study did not specifically select patients with ME/CFS or crashes after exertion.",
+      "link": "https://doi.org/10.1016/j.eclinm.2026.104264",
+      "first_seen": "2026-12-03",
+      "last_checked": "2026-12-03",
+      "flags": [
+        "new"
+      ],
+      "isNew": true,
+      "notes": "Confirmed via Europe PMC record (PMID 42964321, PMC13720163; eClinicalMedicine vol 101, article 104264; epub 2026-10-24). Phase 3, 2x2 factorial, double-blind, three German university sites (Würzburg/Tübingen/Kiel primary-care networks); NCT05638633 / DRKS00029617 / EudraCT 2022-001041-20, completed. General post-COVID population, not ME/CFS- or PEM-gated. Not Wirth/Scheibenbogen-affiliated. Missed by earlier runs (lead surfaced via open web search this run)."
     }
   ]
 }

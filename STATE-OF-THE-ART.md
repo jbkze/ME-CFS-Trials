@@ -2,7 +2,7 @@
 
 > Auto-generated from `data/state_of_the_art.json` by `scripts/render_trials.py`. **Do not edit by hand** — edit the JSON and re-run the script.
 
-- Last content change: **2026-11-16** · last reviewed: **2026-12-02**
+- Last content change: **2026-12-03** · last reviewed: **2026-12-03**
 
 A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.
 
@@ -26,6 +26,7 @@ One leading model, from Wirth and Scheibenbogen, of how the findings may connect
 | ❌ No clear benefit | Temelimab | No better than placebo | [Nehme 2026](https://doi.org/10.1016/j.bbi.2026.106892) |
 | ❌ No clear benefit | Immunoadsorption vs sham | Removed the antibodies, but patients felt no better than with a sham | [Stortz 2026](https://doi.org/10.1016/j.lanepe.2026.101744) |
 | ❌ No clear benefit | Repurposed drugs | Rivaroxaban, colchicine, famotidine-loratadine: small, temporary benefit only | [Wall 2026](https://doi.org/10.1016/S1473-3099(26)00242-2) |
+| ❌ No clear benefit | Low-dose prednisolone | Small short-term benefit in a German trial, below the 'meaningful' bar; B vitamins did nothing | [Gágyor 2026](https://doi.org/10.1016/j.eclinm.2026.104264) |
 | ❌ No clear benefit | Structured care programme | No better function after a year (Charité) | [Peters 2026](https://doi.org/10.1016/j.amjmed.2026.09.013) |
 | ❌ No clear benefit | Low-dose naltrexone | No benefit over placebo for fatigue in a 160-person post-COVID trial (preprint) | [Naik 2026](https://doi.org/10.64898/2026.10.22.26363582) |
 | ⏳ Being tested in Germany | Bupropion | Post-COVID fatigue, placebo-controlled | [RAPID_ELAPSE](https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-524443-12-00) |
@@ -141,11 +142,11 @@ One leading model, from Wirth and Scheibenbogen, of how the findings may connect
 **There is no approved drug for ME/CFS yet; several ideas show early promise, and several well-run trials were negative.** · _Mixed / contested_
 
 - Early positive signals: the antibody-neutraliser BC007 in a placebo-controlled long-COVID trial, daratumumab in a small pilot, and hyperbaric oxygen in a Charité cohort (no placebo group). All need confirmation. ([Hohberger 2025](https://doi.org/10.1016/j.eclinm.2025.103358); [Fluge 2025](https://doi.org/10.3389/fmed.2025.1607353); [Kim 2026](https://doi.org/10.1186/s12967-026-08324-6))
-- Clearly negative or disappointing: rituximab, Paxlovid, temelimab, immunoadsorption vs sham, and repurposed drugs that gave only a small, temporary benefit. ([Fluge 2019](https://doi.org/10.7326/M18-1451); [Baden 2026](https://doi.org/10.1016/S1473-3099(26)00406-8); [Nehme 2026](https://doi.org/10.1016/j.bbi.2026.106892); [Stortz 2026](https://doi.org/10.1016/j.lanepe.2026.101744); [Wall 2026](https://doi.org/10.1016/S1473-3099(26)00242-2))
+- Clearly negative or disappointing: rituximab, Paxlovid, temelimab, immunoadsorption vs sham, B vitamins, and drugs that gave only a small, temporary benefit (repurposed drugs; low-dose steroid in a large German trial). ([Fluge 2019](https://doi.org/10.7326/M18-1451); [Baden 2026](https://doi.org/10.1016/S1473-3099(26)00406-8); [Nehme 2026](https://doi.org/10.1016/j.bbi.2026.106892); [Stortz 2026](https://doi.org/10.1016/j.lanepe.2026.101744); [Wall 2026](https://doi.org/10.1016/S1473-3099(26)00242-2); [Gágyor 2026](https://doi.org/10.1016/j.eclinm.2026.104264))
 - Exercise programmes can ease some symptoms but do not improve physical capacity, and patients rate graded exercise as least helpful. Better-organised care alone did not improve function in a Charité trial. ([Zhao 2026](https://doi.org/10.1016/j.jpsychores.2026.112677); [Eckey 2025](https://doi.org/10.1073/pnas.2426874122); [Peters 2026](https://doi.org/10.1016/j.amjmed.2026.09.013))
 - Trials often miss what patients actually rely on: only about 1 in 14 registered post-COVID trials test a patient-prioritised treatment, and few measure PEM as the main outcome. ([Gabriel 2026](https://doi.org/10.21203/rs.3.rs-10851936/v1))
 
-<sub>Section updated 2026-09-23</sub>
+<sub>Section updated 2026-12-03</sub>
 
 ## What to watch in Germany
 
