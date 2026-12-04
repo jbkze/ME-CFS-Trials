@@ -1,5 +1,16 @@
 # Check log
 
+## 2026-12-04 (scheduled autonomous)
+- Sources checked — trials: ClinicalTrials.gov API v2 (status re-check of NCT07529197, NCT07724834, NCT07714213; Germany sweep for chronic fatigue syndrome / myalgic encephalomyelitis / post-COVID / long COVID / post-exertional malaise with open or planned status updated since 2026-11-30 — only NCT03773003, cancer-related fatigue, out of scope; worldwide ME/CFS + long COVID first-posted since 2026-12-01 — no hits), DRKS (DRKS00033897 still "Rekrutierung läuft"), CTIS retrieve API (2024-511628-16-00 Ended; 2025-524443-12-00 Authorised, unchanged), mitodicure.com/pipeline (MDC002), open web search (English + German: Scheibenbogen/Charité, Wirth/Mitodicure, German post-COVID drug studies, ME/CFS news). Papers: PubMed (ME/CFS + post-COVID terms + Wirth/Scheibenbogen authors, entry date 2026-12-03..05; 10 hits), Europe PMC (first indexed 2026-12-02..05; 4 hits), medRxiv + bioRxiv 2026-12-03..04 (333 preprints scanned, none on topic).
+- **Trials** — no new trials; no status or detail changes
+  - New: none | Newly open: none | Status changed: none | Closed since last: none | Details changed: none
+  - All 7 tracked trials unchanged. NCT07724834 (inebilizumab, Scheibenbogen) still "not yet recruiting" three days past its listed 2026-12-01 start (last update 2026-07-24) — watch for the flip. NCT07714213 still not yet recruiting past its listed 2026-10-01 start. MDC002 still unregistered (pipeline page: ready for GLP tox / safety pharmacology studies).
+  - Trials tracked: 7 (open: 3, planned: 3, closed/out of scope: 1)
+- **Papers** — no new papers (222 total). Screened out: Xie et al. (Appl Biochem Biotechnol, acupuncture in a rat model), Sudo et al. (Front Neurosci, case series on post-COVID hypersomnia with aripiprazole — not ME/CFS), Horst et al. (Front Rehabil Sci, rehabilitation trajectories), Bruckmann et al. and Ogunyemi et al. (long-COVID epidemiology), two Rudroff retraction notices, plus items already skipped on earlier runs (Oka, Sulter). `isNew` cleared on gagyor-2026-previtacov-prednisolone-bvitamins-postcovid-rct.
+- State of the art reviewed, unchanged.
+- Literature archive: skipped (no new papers).
+- Delivered: no issue (nothing new).
+
 ## 2026-12-03 (scheduled autonomous)
 - Sources checked — trials: ClinicalTrials.gov API v2 (status re-check of NCT07529197, NCT07724834, NCT07714213; Germany sweep for chronic fatigue syndrome / myalgic encephalomyelitis / post-COVID / long COVID / post-exertional malaise with open or planned status updated since 2026-11-29 — no hits; worldwide ME/CFS + long COVID first-posted since 2026-11-30 — only NCT07963735, already screened out), DRKS (DRKS00033897 still "Rekrutierung läuft"), CTIS retrieve API (2024-511628-16-00 Ended; 2025-524443-12-00 Authorised, unchanged), mitodicure.com/pipeline (MDC002), open web search (English + German: Scheibenbogen/Charité, Wirth/Mitodicure, German post-COVID drug studies, new ME/CFS drug trials). Papers: PubMed (ME/CFS + post-COVID terms + Wirth/Scheibenbogen authors, entry date 2026-12-02..04; 10 hits), Europe PMC (first indexed 2026-12-01..04; 5 hits), medRxiv + bioRxiv 2026-12-02..03 (120 preprints scanned, none on topic), Europe PMC targeted search for PreVitaCOV results.
 - **Trials** — no new trials; no status or detail changes
