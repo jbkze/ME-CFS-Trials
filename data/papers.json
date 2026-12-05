@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Companion to trials.json: notable ME/CFS research papers (pathomechanism, biomarkers, drug targets, treatment/trial results, genetics), prioritising Wirth/Scheibenbogen but NOT Germany-restricted. Seeded 2026-06-26 with a one-time comprehensive backfill of landmark + recent work (each verified via DOI/PubMed); routine runs add newer papers going forward. Shown on the dashboard's Papers tab. STYLE: write 'summary' and 'why' for a layperson — plain language, short sentences, jargon only where unavoidable and explained in a few words. Confirm each via DOI/journal/preprint before recording; never fabricate.",
-  "last_check": "2026-12-04",
+  "last_check": "2026-12-05",
   "papers": [
     {
       "id": "meadows-2026-lift-pyridostigmine-ldn-protocol",
@@ -3357,6 +3357,24 @@
       ],
       "isNew": false,
       "notes": "Confirmed via Europe PMC record (PMID 42964321, PMC13720163; eClinicalMedicine vol 101, article 104264; epub 2026-10-24). Phase 3, 2x2 factorial, double-blind, three German university sites (Würzburg/Tübingen/Kiel primary-care networks); NCT05638633 / DRKS00029617 / EudraCT 2022-001041-20, completed. General post-COVID population, not ME/CFS- or PEM-gated. Not Wirth/Scheibenbogen-affiliated. Missed by earlier runs (lead surfaced via open web search this run)."
+    },
+    {
+      "id": "dunstan-2026-metabolomic-subtypes-recovery-longcovid",
+      "title": "Metabolomic stratification of Long COVID reveals inflammatory and neuroendocrine subtypes and divergent recovery trajectories",
+      "authors": "Dunstan IK, Kacerova T, Chalova P, Xiong W, Miller J, Anthony S, Hofer L, Kråkström M, Kuhle J, Leppert D, Dickens AM, Anthony DC, Ladds E",
+      "journal": "EBioMedicine",
+      "date": "Dec 2026 (published online Dec 3, 2026)",
+      "published": "2026-12-03",
+      "summary": "Oxford researchers measured hundreds of small molecules in the blood and urine of 65 people with long COVID and 64 people who had recovered from COVID. Patients showed a sign of ongoing inflammation, lower levels of the stress hormone cortisol, and changes in how the body handles protein building blocks and energy. Blood and urine together told the two groups apart fairly well, better than either alone. Patients seemed to fall into two groups, one more inflammation-driven and one more hormone-driven.",
+      "why": "Nine to twelve months later, people who felt better had blood and urine chemistry that looked like the recovered group, while those still ill kept the energy-related changes — a hint that these measures track the illness itself and could one day help sort patients for trials. It is a small study in long COVID, not ME/CFS specifically, and needs repeating.",
+      "link": "https://doi.org/10.1016/j.ebiom.2026.106591",
+      "first_seen": "2026-12-05",
+      "last_checked": "2026-12-05",
+      "flags": [
+        "new"
+      ],
+      "isNew": true,
+      "notes": "Confirmed via PubMed record (PMID 43131685; EBioMedicine 135:106591, online ahead of print 2026-12-03). University of Oxford with Turku and Basel; case-control with 9-12 month follow-up; 1H NMR metabolomics of paired serum + urine plus targeted steroid/endocannabinoid profiling and serum NfL/GFAP. Combined-panel AUC 0.808 vs 0.654 (serum) / 0.673 (urine); signature = raised GlycA, reduced cortisol and cortisone, altered amino-acid metabolism. Long COVID cohort, not ME/CFS- or PEM-gated. Not Wirth/Scheibenbogen-affiliated."
     }
   ]
 }
