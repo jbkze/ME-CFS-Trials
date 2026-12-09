@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Companion to trials.json: notable ME/CFS research papers (pathomechanism, biomarkers, drug targets, treatment/trial results, genetics), prioritising Wirth/Scheibenbogen but NOT Germany-restricted. Seeded 2026-06-26 with a one-time comprehensive backfill of landmark + recent work (each verified via DOI/PubMed); routine runs add newer papers going forward. Shown on the dashboard's Papers tab. STYLE: write 'summary' and 'why' for a layperson — plain language, short sentences, jargon only where unavoidable and explained in a few words. Confirm each via DOI/journal/preprint before recording; never fabricate.",
-  "last_check": "2026-12-08",
+  "last_check": "2026-12-09",
   "papers": [
     {
       "id": "meadows-2026-lift-pyridostigmine-ldn-protocol",
@@ -3409,6 +3409,24 @@
       ],
       "isNew": false,
       "notes": "Confirmed via medRxiv API record (posted 2026-12-06; corresponding institution ISGlobal, Barcelona). Spectral cytometry + activation-induced marker assays; lower M/N-specific Th1 and regulatory CD4 responses in long COVID; PD-1+ T cells did not decline over time as in recovered controls. Not ME/CFS- or PEM-gated; not Wirth/Scheibenbogen-affiliated."
+    },
+    {
+      "id": "dooms-2026-immune-brain-axis-mecfs-casecontrol",
+      "title": "A multimodal case-control study characterizing the immune-brain axis in myalgic encephalomyelitis/chronic fatigue syndrome",
+      "authors": "Dooms Y, Qiu L, Coppieters I, et al., Van Oudenhove L, Van Den Houte M",
+      "journal": "medRxiv (preprint, not yet peer-reviewed)",
+      "date": "Dec 2026 (posted Dec 8, 2026)",
+      "published": "2026-12-08",
+      "summary": "A Belgian team compared 117 people with ME/CFS and 56 healthy people using fatigue tests, blood immune markers, nervous-system measures and several kinds of brain scans. Patients tired faster and took up to a day longer to recover, had changed immune signals and a weaker 'rest-and-digest' nervous system, but brain scans did not show brain inflammation across the group as a whole.",
+      "why": "It is one of the largest brain-scan studies in ME/CFS and a clear negative result on the popular idea that the brain is inflamed in most patients; it suggests looking for subgroups instead. Not yet peer-reviewed.",
+      "link": "https://doi.org/10.64898/2026.12.06.26369760",
+      "first_seen": "2026-12-09",
+      "last_checked": "2026-12-09",
+      "flags": [
+        "new"
+      ],
+      "isNew": true,
+      "notes": "Confirmed via medRxiv API record (posted 2026-12-08; corresponding author Maaike Van Den Houte, KU Leuven LaBGAS). Results of the protocol tracked as dooms-2026-multimodal-subgroups-protocol. TSPO PET (18F-DPA-714, subsample) and MRS showed no group-level neuroinflammation; lower plasma-to-brain tracer influx (K1); stronger posterior insula–default mode network connectivity; lower parasympathetic tone; no difference in stress-induced cortisol. Not Wirth/Scheibenbogen-affiliated."
     }
   ]
 }

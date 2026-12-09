@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-08",
-  "lastRunAt": "2026-12-08T04:06:04Z",
-  "lastRun": "08 Dec 2026",
-  "nextRun": "Next run ~09 Dec 2026",
+  "generated": "2026-12-09",
+  "lastRunAt": "2026-12-09T04:07:20Z",
+  "lastRun": "09 Dec 2026",
+  "nextRun": "Next run ~10 Dec 2026",
   "studies": [
     {
       "id": "nct07529197",
@@ -55,7 +55,7 @@
         }
       ],
       "firstSeen": "2026-06-25",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-09",
       "lastStatusChange": ""
     },
     {
@@ -114,7 +114,7 @@
         }
       ],
       "firstSeen": "2026-06-27",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-09",
       "lastStatusChange": ""
     },
     {
@@ -213,7 +213,7 @@
         }
       ],
       "firstSeen": "2026-08-15",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-09",
       "lastStatusChange": ""
     },
     {
@@ -251,7 +251,7 @@
       },
       "sites": [],
       "firstSeen": "2026-06-25",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-09",
       "lastStatusChange": ""
     },
     {
@@ -309,7 +309,7 @@
         }
       ],
       "firstSeen": "2026-07-30",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-09",
       "lastStatusChange": ""
     },
     {
@@ -361,7 +361,7 @@
         }
       ],
       "firstSeen": "2026-07-30",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-09",
       "lastStatusChange": ""
     },
     {
@@ -413,11 +413,29 @@
         }
       ],
       "firstSeen": "2026-06-30",
-      "lastChecked": "2026-12-08",
+      "lastChecked": "2026-12-09",
       "lastStatusChange": "2025-09-30"
     }
   ],
   "papers": [
+    {
+      "id": "dooms-2026-immune-brain-axis-mecfs-casecontrol",
+      "title": "A multimodal case-control study characterizing the immune-brain axis in myalgic encephalomyelitis/chronic fatigue syndrome",
+      "authors": "Dooms Y, Qiu L, Coppieters I, et al., Van Oudenhove L, Van Den Houte M",
+      "journal": "medRxiv (preprint, not yet peer-reviewed)",
+      "date": "Dec 2026 (posted Dec 8, 2026)",
+      "published": "2026-12-08",
+      "summary": "A Belgian team compared 117 people with ME/CFS and 56 healthy people using fatigue tests, blood immune markers, nervous-system measures and several kinds of brain scans. Patients tired faster and took up to a day longer to recover, had changed immune signals and a weaker 'rest-and-digest' nervous system, but brain scans did not show brain inflammation across the group as a whole.",
+      "why": "It is one of the largest brain-scan studies in ME/CFS and a clear negative result on the popular idea that the brain is inflamed in most patients; it suggests looking for subgroups instead. Not yet peer-reviewed.",
+      "link": "https://doi.org/10.64898/2026.12.06.26369760",
+      "researchers": [],
+      "topics": [
+        "immune",
+        "brain"
+      ],
+      "firstSeen": "2026-12-09",
+      "isNew": true
+    },
     {
       "id": "koutsoudakis-2026-tcell-remodeling-longcovid",
       "title": "Long COVID is associated with persistent alterations in global and SARS-CoV-2-specific T-cell immunity",
@@ -4478,8 +4496,8 @@
     }
   ],
   "overview": {
-    "updated": "2026-12-03",
-    "reviewed": "2026-12-08",
+    "updated": "2026-12-09",
+    "reviewed": "2026-12-09",
     "intro": "A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.",
     "model": {
       "title": "How the pieces may fit together",
@@ -5025,7 +5043,7 @@
         "confidence": "contested",
         "confidenceLabel": "Mixed / contested",
         "updated": "2026-09-26",
-        "paperCount": 63,
+        "paperCount": 64,
         "points": [
           {
             "text": "Many patients carry autoantibodies (antibodies that mistakenly target the body’s own receptors) against receptors that control blood vessels and nerves — a similar pattern turns up whether the illness followed an infection or, less commonly, a vaccination. This is the basis of the Scheibenbogen group’s autoimmune model.",
@@ -5402,8 +5420,8 @@
         "takeaway": "Brain scans and spinal-fluid tests show measurable changes, but it is still unclear which of them drive the illness.",
         "confidence": "emerging",
         "confidenceLabel": "Emerging evidence",
-        "updated": "2026-09-23",
-        "paperCount": 77,
+        "updated": "2026-12-09",
+        "paperCount": 78,
         "points": [
           {
             "text": "Fatigue appears to start partly in the brain: when muscles tire, the brain’s compensating signal barely increases in ME/CFS.",
@@ -5463,7 +5481,7 @@
             ]
           },
           {
-            "text": "Brain inflammation is not settled: an early scan study found signs of it, while a recent post-COVID study found no immune attack inside the brain.",
+            "text": "Brain inflammation looks less likely as a general cause: an early small scan study found signs of it, but a larger scan study of 117 patients and a post-COVID study found none across the group.",
             "refs": [
               {
                 "kind": "paper",
@@ -5471,6 +5489,13 @@
                 "label": "Nakatomi 2014",
                 "title": "Neuroinflammation in Patients with Chronic Fatigue Syndrome/Myalgic Encephalomyelitis: An 11C-(R)-PK11195 PET Study",
                 "link": "https://doi.org/10.2967/jnumed.113.131045"
+              },
+              {
+                "kind": "paper",
+                "id": "dooms-2026-immune-brain-axis-mecfs-casecontrol",
+                "label": "Dooms 2026",
+                "title": "A multimodal case-control study characterizing the immune-brain axis in myalgic encephalomyelitis/chronic fatigue syndrome",
+                "link": "https://doi.org/10.64898/2026.12.06.26369760"
               },
               {
                 "kind": "paper",

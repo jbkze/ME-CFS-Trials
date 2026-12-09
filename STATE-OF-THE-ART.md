@@ -2,7 +2,7 @@
 
 > Auto-generated from `data/state_of_the_art.json` by `scripts/render_trials.py`. **Do not edit by hand** — edit the JSON and re-run the script.
 
-- Last content change: **2026-12-03** · last reviewed: **2026-12-08**
+- Last content change: **2026-12-09** · last reviewed: **2026-12-09**
 
 A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.
 
@@ -102,9 +102,9 @@ One leading model, from Wirth and Scheibenbogen, of how the findings may connect
 - Fatigue appears to start partly in the brain: when muscles tire, the brain’s compensating signal barely increases in ME/CFS. ([Bedard 2026](https://doi.org/10.1016/j.nicl.2026.104041))
 - Brain chemistry is altered: spinal fluid shows too little activity of noradrenaline (an alertness messenger), and the stress hormone cortisol is consistently low. ([Aregawi 2026](https://doi.org/10.1093/braincomms/fcag173); [Woo 2026](https://doi.org/10.1038/s41380-026-03608-1); [Wirth 2026](https://doi.org/10.3390/ijms27094041))
 - The brain’s nightly ‘cleaning system’ seems weaker, which matches worse sleep and brain fog. ([Thapaliya 2026](https://doi.org/10.3389/fnins.2026.1875420); [Sun 2026](https://doi.org/10.1093/sleep/zsag090))
-- Brain inflammation is not settled: an early scan study found signs of it, while a recent post-COVID study found no immune attack inside the brain. ([Nakatomi 2014](https://doi.org/10.2967/jnumed.113.131045); [Erhart 2026](https://doi.org/10.64898/2026.08.10.26359944))
+- Brain inflammation looks less likely as a general cause: an early small scan study found signs of it, but a larger scan study of 117 patients and a post-COVID study found none across the group. ([Nakatomi 2014](https://doi.org/10.2967/jnumed.113.131045); [Dooms 2026](https://doi.org/10.64898/2026.12.06.26369760); [Erhart 2026](https://doi.org/10.64898/2026.08.10.26359944))
 
-<sub>Section updated 2026-09-23</sub>
+<sub>Section updated 2026-12-09</sub>
 
 ## Viruses & triggers
 
