@@ -2,7 +2,7 @@
 
 > Auto-generated from `data/state_of_the_art.json` by `scripts/render_trials.py`. **Do not edit by hand** — edit the JSON and re-run the script.
 
-- Last content change: **2026-12-09** · last reviewed: **2026-12-09**
+- Last content change: **2026-12-10** · last reviewed: **2026-12-10**
 
 A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.
 
@@ -23,6 +23,7 @@ One leading model, from Wirth and Scheibenbogen, of how the findings may connect
 | ✅ Promising early signal | Probiotic (VSL#3) | Less fatigue than placebo in a small long-COVID trial | [Amoroso 2026](https://doi.org/10.3389/bjbs.2026.16993) |
 | ❌ No clear benefit | Rituximab | No benefit in a large placebo-controlled trial | [Fluge 2019](https://doi.org/10.7326/M18-1451) |
 | ❌ No clear benefit | Paxlovid | No benefit in the largest long-COVID antiviral trial | [Baden 2026](https://doi.org/10.1016/S1473-3099(26)00406-8) |
+| ❌ No clear benefit | Ensitrelvir (early, to prevent) | Antiviral in acute COVID did not lower later long COVID | [Chew 2026](https://doi.org/10.1128/aac.00036-26) |
 | ❌ No clear benefit | Temelimab | No better than placebo | [Nehme 2026](https://doi.org/10.1016/j.bbi.2026.106892) |
 | ❌ No clear benefit | Immunoadsorption vs sham | Removed the antibodies, but patients felt no better than with a sham | [Stortz 2026](https://doi.org/10.1016/j.lanepe.2026.101744) |
 | ❌ No clear benefit | Repurposed drugs | Rivaroxaban, colchicine, famotidine-loratadine: small, temporary benefit only | [Wall 2026](https://doi.org/10.1016/S1473-3099(26)00242-2) |
@@ -112,9 +113,9 @@ One leading model, from Wirth and Scheibenbogen, of how the findings may connect
 
 - Common dormant viruses (like Epstein-Barr virus and HHV-6) often reactivate during severe COVID-19, and this has been linked to later long COVID. ([Maguire 2026](https://doi.org/10.1038/s41586-026-10740-z); [Chen 2026](https://doi.org/10.64898/2026.08.17.745245); [Choudhury 2026](https://doi.org/10.1016/j.ebiom.2026.106455))
 - Leftover pieces of coronavirus have been found in gut tissue of long-COVID patients. ([LaFranchi 2026](https://doi.org/10.64898/2026.08.07.743616))
-- Yet the largest antiviral trial (Paxlovid) showed no benefit, and a drug against ‘fossil virus’ proteins in our DNA (temelimab) also failed. ([Baden 2026](https://doi.org/10.1016/S1473-3099(26)00406-8); [Nehme 2026](https://doi.org/10.1016/j.bbi.2026.106892))
+- Yet antiviral pills have disappointed: the largest long-COVID antiviral trial (Paxlovid) showed no benefit, a 5-day antiviral (ensitrelvir) taken early in COVID did not prevent long COVID, and a drug against ‘fossil virus’ proteins in our DNA (temelimab) also failed. ([Baden 2026](https://doi.org/10.1016/S1473-3099(26)00406-8); [Chew 2026](https://doi.org/10.1128/aac.00036-26); [Nehme 2026](https://doi.org/10.1016/j.bbi.2026.106892))
 
-<sub>Section updated 2026-09-23</sub>
+<sub>Section updated 2026-12-10</sub>
 
 ## Gut
 

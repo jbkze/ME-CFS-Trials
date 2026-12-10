@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Companion to trials.json: notable ME/CFS research papers (pathomechanism, biomarkers, drug targets, treatment/trial results, genetics), prioritising Wirth/Scheibenbogen but NOT Germany-restricted. Seeded 2026-06-26 with a one-time comprehensive backfill of landmark + recent work (each verified via DOI/PubMed); routine runs add newer papers going forward. Shown on the dashboard's Papers tab. STYLE: write 'summary' and 'why' for a layperson — plain language, short sentences, jargon only where unavoidable and explained in a few words. Confirm each via DOI/journal/preprint before recording; never fabricate.",
-  "last_check": "2026-12-09",
+  "last_check": "2026-12-10",
   "papers": [
     {
       "id": "meadows-2026-lift-pyridostigmine-ldn-protocol",
@@ -3422,11 +3422,45 @@
       "link": "https://doi.org/10.64898/2026.12.06.26369760",
       "first_seen": "2026-12-09",
       "last_checked": "2026-12-09",
+      "flags": [],
+      "isNew": false,
+      "notes": "Confirmed via medRxiv API record (posted 2026-12-08; corresponding author Maaike Van Den Houte, KU Leuven LaBGAS). Results of the protocol tracked as dooms-2026-multimodal-subgroups-protocol. TSPO PET (18F-DPA-714, subsample) and MRS showed no group-level neuroinflammation; lower plasma-to-brain tracer influx (K1); stronger posterior insula–default mode network connectivity; lower parasympathetic tone; no difference in stress-induced cortisol. Not Wirth/Scheibenbogen-affiliated."
+    },
+    {
+      "id": "vizioli-2026-gut-metagenomics-symptoms-pi-mecfs",
+      "title": "Exploratory shotgun metagenomic analysis of microbiome-symptom relationships in post-infectious Myalgic Encephalomyelitis/Chronic Fatigue Syndrome",
+      "authors": "Vizioli C, Barb JJ, McCauley KE, Nath A, Walitt B",
+      "journal": "Medicine in Microecology",
+      "date": "Dec 2026 (indexed Dec 9, 2026)",
+      "published": "2026-12",
+      "summary": "US government researchers (NIH) read all the bacterial genes in stool samples from 15 people who developed ME/CFS after an infection and 17 healthy people. Patients had fewer kinds of gut bacteria, a different mix of species and different bacterial gene functions, and some of these differences tracked with their thinking and memory scores.",
+      "why": "It adds to growing evidence that the gut bacteria are changed in ME/CFS that began after an infection and may relate to symptoms, but the study is very small and only shows links, not causes.",
+      "link": "https://doi.org/10.1016/j.medmic.2026.100186",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
       "flags": [
         "new"
       ],
       "isNew": true,
-      "notes": "Confirmed via medRxiv API record (posted 2026-12-08; corresponding author Maaike Van Den Houte, KU Leuven LaBGAS). Results of the protocol tracked as dooms-2026-multimodal-subgroups-protocol. TSPO PET (18F-DPA-714, subsample) and MRS showed no group-level neuroinflammation; lower plasma-to-brain tracer influx (K1); stronger posterior insula–default mode network connectivity; lower parasympathetic tone; no difference in stress-induced cortisol. Not Wirth/Scheibenbogen-affiliated."
+      "notes": "Confirmed via PubMed 43157409 / Europe PMC (DOI 10.1016/j.medmic.2026.100186). NIH intramural PI-ME/CFS cohort (Walitt/Nath); companion to mccauley-2026-igg-gut-microbiota-pi-mecfs. Reduced Chao1 richness; enriched Eggerthella lenta, Hungatella; depleted Barnesiella intestinihominis, Holdemanella. Exploratory, n=15 vs 17. Not Wirth/Scheibenbogen-affiliated."
+    },
+    {
+      "id": "chew-2026-ensitrelvir-scorpio-hr-longcovid-24wk",
+      "title": "Long COVID symptoms at 24 weeks in the randomized, double-blind, placebo-controlled phase 3 SCORPIO-HR study of ensitrelvir in acute COVID-19",
+      "authors": "Chew KW, Fukushi A, Hughes MD, et al., Wohl DA",
+      "journal": "Antimicrobial Agents and Chemotherapy",
+      "date": "Dec 2026 (online Dec 9, 2026)",
+      "published": "2026-12-09",
+      "summary": "In a large trial of nearly 1,900 people with fresh COVID-19, a 5-day course of the antiviral pill ensitrelvir did not lower the chance of having long COVID symptoms 3 and 6 months later compared with a dummy pill (about 23% in both groups). A hint of benefit appeared only in people who had live virus in their nose when treatment started.",
+      "why": "It is a clear negative result: taking this antiviral early in COVID did not prevent long COVID overall, which tempers hopes that short antiviral treatment alone can stop post-COVID illness; the small subgroup signal needs testing in its own trial.",
+      "link": "https://doi.org/10.1128/aac.00036-26",
+      "first_seen": "2026-12-10",
+      "last_checked": "2026-12-10",
+      "flags": [
+        "new"
+      ],
+      "isNew": true,
+      "notes": "Confirmed via PubMed 43158688 / Europe PMC (DOI 10.1128/aac.00036-26). SCORPIO-HR / ACTIV-2d (ACTG A5407), NCT05305547; Shionogi co-authors. mITT n=1,888; RR 1.01 at Weeks 12+24; post-hoc VC+ subgroup Week 24 RR 0.74 (nominal). Prevention in acute COVID, not treatment of established long COVID/ME/CFS. Not Wirth/Scheibenbogen-affiliated."
     }
   ]
 }

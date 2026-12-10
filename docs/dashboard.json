@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-09",
-  "lastRunAt": "2026-12-09T04:07:20Z",
-  "lastRun": "09 Dec 2026",
-  "nextRun": "Next run ~10 Dec 2026",
+  "generated": "2026-12-10",
+  "lastRunAt": "2026-12-10T04:06:36Z",
+  "lastRun": "10 Dec 2026",
+  "nextRun": "Next run ~11 Dec 2026",
   "studies": [
     {
       "id": "nct07529197",
@@ -55,7 +55,7 @@
         }
       ],
       "firstSeen": "2026-06-25",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "lastStatusChange": ""
     },
     {
@@ -114,7 +114,7 @@
         }
       ],
       "firstSeen": "2026-06-27",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "lastStatusChange": ""
     },
     {
@@ -213,7 +213,7 @@
         }
       ],
       "firstSeen": "2026-08-15",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "lastStatusChange": ""
     },
     {
@@ -251,7 +251,7 @@
       },
       "sites": [],
       "firstSeen": "2026-06-25",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "lastStatusChange": ""
     },
     {
@@ -309,7 +309,7 @@
         }
       ],
       "firstSeen": "2026-07-30",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "lastStatusChange": ""
     },
     {
@@ -361,7 +361,7 @@
         }
       ],
       "firstSeen": "2026-07-30",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "lastStatusChange": ""
     },
     {
@@ -413,11 +413,46 @@
         }
       ],
       "firstSeen": "2026-06-30",
-      "lastChecked": "2026-12-09",
+      "lastChecked": "2026-12-10",
       "lastStatusChange": "2025-09-30"
     }
   ],
   "papers": [
+    {
+      "id": "chew-2026-ensitrelvir-scorpio-hr-longcovid-24wk",
+      "title": "Long COVID symptoms at 24 weeks in the randomized, double-blind, placebo-controlled phase 3 SCORPIO-HR study of ensitrelvir in acute COVID-19",
+      "authors": "Chew KW, Fukushi A, Hughes MD, et al., Wohl DA",
+      "journal": "Antimicrobial Agents and Chemotherapy",
+      "date": "Dec 2026 (online Dec 9, 2026)",
+      "published": "2026-12-09",
+      "summary": "In a large trial of nearly 1,900 people with fresh COVID-19, a 5-day course of the antiviral pill ensitrelvir did not lower the chance of having long COVID symptoms 3 and 6 months later compared with a dummy pill (about 23% in both groups). A hint of benefit appeared only in people who had live virus in their nose when treatment started.",
+      "why": "It is a clear negative result: taking this antiviral early in COVID did not prevent long COVID overall, which tempers hopes that short antiviral treatment alone can stop post-COVID illness; the small subgroup signal needs testing in its own trial.",
+      "link": "https://doi.org/10.1128/aac.00036-26",
+      "researchers": [],
+      "topics": [
+        "triggers",
+        "treatment"
+      ],
+      "firstSeen": "2026-12-10",
+      "isNew": true
+    },
+    {
+      "id": "vizioli-2026-gut-metagenomics-symptoms-pi-mecfs",
+      "title": "Exploratory shotgun metagenomic analysis of microbiome-symptom relationships in post-infectious Myalgic Encephalomyelitis/Chronic Fatigue Syndrome",
+      "authors": "Vizioli C, Barb JJ, McCauley KE, Nath A, Walitt B",
+      "journal": "Medicine in Microecology",
+      "date": "Dec 2026 (indexed Dec 9, 2026)",
+      "published": "2026-12",
+      "summary": "US government researchers (NIH) read all the bacterial genes in stool samples from 15 people who developed ME/CFS after an infection and 17 healthy people. Patients had fewer kinds of gut bacteria, a different mix of species and different bacterial gene functions, and some of these differences tracked with their thinking and memory scores.",
+      "why": "It adds to growing evidence that the gut bacteria are changed in ME/CFS that began after an infection and may relate to symptoms, but the study is very small and only shows links, not causes.",
+      "link": "https://doi.org/10.1016/j.medmic.2026.100186",
+      "researchers": [],
+      "topics": [
+        "gut"
+      ],
+      "firstSeen": "2026-12-10",
+      "isNew": true
+    },
     {
       "id": "dooms-2026-immune-brain-axis-mecfs-casecontrol",
       "title": "A multimodal case-control study characterizing the immune-brain axis in myalgic encephalomyelitis/chronic fatigue syndrome",
@@ -434,7 +469,7 @@
         "brain"
       ],
       "firstSeen": "2026-12-09",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "koutsoudakis-2026-tcell-remodeling-longcovid",
@@ -4496,8 +4531,8 @@
     }
   ],
   "overview": {
-    "updated": "2026-12-09",
-    "reviewed": "2026-12-09",
+    "updated": "2026-12-10",
+    "reviewed": "2026-12-10",
     "intro": "A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.",
     "model": {
       "title": "How the pieces may fit together",
@@ -4662,6 +4697,20 @@
             "label": "Baden 2026",
             "title": "Nirmatrelvir-ritonavir for the treatment of long COVID (RECOVER-VITAL): a randomised, placebo-controlled, phase 2 trial",
             "link": "https://doi.org/10.1016/S1473-3099(26)00406-8"
+          }
+        ]
+      },
+      {
+        "name": "Ensitrelvir (early, to prevent)",
+        "result": "negative",
+        "note": "Antiviral in acute COVID did not lower later long COVID",
+        "refs": [
+          {
+            "kind": "paper",
+            "id": "chew-2026-ensitrelvir-scorpio-hr-longcovid-24wk",
+            "label": "Chew 2026",
+            "title": "Long COVID symptoms at 24 weeks in the randomized, double-blind, placebo-controlled phase 3 SCORPIO-HR study of ensitrelvir in acute COVID-19",
+            "link": "https://doi.org/10.1128/aac.00036-26"
           }
         ]
       },
@@ -5515,8 +5564,8 @@
         "takeaway": "Infections, and dormant viruses ‘waking up’, are a likely trigger — but antiviral treatment has not helped so far.",
         "confidence": "contested",
         "confidenceLabel": "Mixed / contested",
-        "updated": "2026-09-23",
-        "paperCount": 24,
+        "updated": "2026-12-10",
+        "paperCount": 25,
         "points": [
           {
             "text": "Common dormant viruses (like Epstein-Barr virus and HHV-6) often reactivate during severe COVID-19, and this has been linked to later long COVID.",
@@ -5557,7 +5606,7 @@
             ]
           },
           {
-            "text": "Yet the largest antiviral trial (Paxlovid) showed no benefit, and a drug against ‘fossil virus’ proteins in our DNA (temelimab) also failed.",
+            "text": "Yet antiviral pills have disappointed: the largest long-COVID antiviral trial (Paxlovid) showed no benefit, a 5-day antiviral (ensitrelvir) taken early in COVID did not prevent long COVID, and a drug against ‘fossil virus’ proteins in our DNA (temelimab) also failed.",
             "refs": [
               {
                 "kind": "paper",
@@ -5565,6 +5614,13 @@
                 "label": "Baden 2026",
                 "title": "Nirmatrelvir-ritonavir for the treatment of long COVID (RECOVER-VITAL): a randomised, placebo-controlled, phase 2 trial",
                 "link": "https://doi.org/10.1016/S1473-3099(26)00406-8"
+              },
+              {
+                "kind": "paper",
+                "id": "chew-2026-ensitrelvir-scorpio-hr-longcovid-24wk",
+                "label": "Chew 2026",
+                "title": "Long COVID symptoms at 24 weeks in the randomized, double-blind, placebo-controlled phase 3 SCORPIO-HR study of ensitrelvir in acute COVID-19",
+                "link": "https://doi.org/10.1128/aac.00036-26"
               },
               {
                 "kind": "paper",
@@ -5585,7 +5641,7 @@
         "confidence": "early",
         "confidenceLabel": "Early ideas",
         "updated": "2026-09-23",
-        "paperCount": 22,
+        "paperCount": 23,
         "points": [
           {
             "text": "About one in three patients also has irritable bowel syndrome, and worse gut symptoms go along with worse ME/CFS symptoms and more inflammation.",
@@ -5742,7 +5798,7 @@
         "confidence": "contested",
         "confidenceLabel": "Mixed / contested",
         "updated": "2026-12-03",
-        "paperCount": 46,
+        "paperCount": 47,
         "points": [
           {
             "text": "Early positive signals: the antibody-neutraliser BC007 in a placebo-controlled long-COVID trial, daratumumab in a small pilot, and hyperbaric oxygen in a Charité cohort (no placebo group). All need confirmation.",

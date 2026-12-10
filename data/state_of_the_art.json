@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "description": "Short, continuously updated plain-language overview of where ME/CFS research stands, shown on the dashboard's Overview tab and rendered to STATE-OF-THE-ART.md. It is a synthesis of the confirmed entries in data/papers.json and data/trials.json — every point cites their ids in `refs`, and nothing may be claimed that those entries do not support. STYLE: layperson language as in papers.json; one-sentence `takeaway` per section; 2–6 `points` per section, each ≤ ~45 words; replace outdated points rather than appending. `confidence` is one of: established, strong, emerging, contested, early. Bump a section's `updated` (and top-level `updated`) only when its content changes; set top-level `reviewed` every run. Optional `keywords` (lower-case substrings matched against paper titles + summaries) assign papers to a section's topic for the Papers-tab topic filter; cited `refs` are always included. See ROUTINE.md → 'State of the art'. Also holds `model` (the 'how it may fit together' diagram: rows of nodes, each linked to a section) and `treatments` (the treatment board: result = promising | negative | testing, a short `note`, cited `refs`); keep both in sync with the sections. Each section has a `short_title` for its tile.",
-  "updated": "2026-12-09",
-  "reviewed": "2026-12-09",
+  "updated": "2026-12-10",
+  "reviewed": "2026-12-10",
   "intro": "A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.",
   "model": {
     "title": "How the pieces may fit together",
@@ -108,6 +108,14 @@
       "note": "No benefit in the largest long-COVID antiviral trial",
       "refs": [
         "baden-2026-recover-vital-paxlovid-longcovid-negative-rct"
+      ]
+    },
+    {
+      "name": "Ensitrelvir (early, to prevent)",
+      "result": "negative",
+      "note": "Antiviral in acute COVID did not lower later long COVID",
+      "refs": [
+        "chew-2026-ensitrelvir-scorpio-hr-longcovid-24wk"
       ]
     },
     {
@@ -537,7 +545,7 @@
       "short_title": "Viruses & triggers",
       "takeaway": "Infections, and dormant viruses ‘waking up’, are a likely trigger — but antiviral treatment has not helped so far.",
       "confidence": "contested",
-      "updated": "2026-09-23",
+      "updated": "2026-12-10",
       "points": [
         {
           "text": "Common dormant viruses (like Epstein-Barr virus and HHV-6) often reactivate during severe COVID-19, and this has been linked to later long COVID.",
@@ -554,9 +562,10 @@
           ]
         },
         {
-          "text": "Yet the largest antiviral trial (Paxlovid) showed no benefit, and a drug against ‘fossil virus’ proteins in our DNA (temelimab) also failed.",
+          "text": "Yet antiviral pills have disappointed: the largest long-COVID antiviral trial (Paxlovid) showed no benefit, a 5-day antiviral (ensitrelvir) taken early in COVID did not prevent long COVID, and a drug against ‘fossil virus’ proteins in our DNA (temelimab) also failed.",
           "refs": [
             "baden-2026-recover-vital-paxlovid-longcovid-negative-rct",
+            "chew-2026-ensitrelvir-scorpio-hr-longcovid-24wk",
             "nehme-2026-temelimab-herv-w-postcovid-rct"
           ]
         }
