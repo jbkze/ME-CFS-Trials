@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Companion to trials.json: notable ME/CFS research papers (pathomechanism, biomarkers, drug targets, treatment/trial results, genetics), prioritising Wirth/Scheibenbogen but NOT Germany-restricted. Seeded 2026-06-26 with a one-time comprehensive backfill of landmark + recent work (each verified via DOI/PubMed); routine runs add newer papers going forward. Shown on the dashboard's Papers tab. STYLE: write 'summary' and 'why' for a layperson — plain language, short sentences, jargon only where unavoidable and explained in a few words. Confirm each via DOI/journal/preprint before recording; never fabricate.",
-  "last_check": "2026-12-12",
+  "last_check": "2026-12-13",
   "papers": [
     {
       "id": "meadows-2026-lift-pyridostigmine-ldn-protocol",
@@ -3461,6 +3461,24 @@
       ],
       "isNew": false,
       "notes": "Confirmed via PubMed 43158688 / Europe PMC (DOI 10.1128/aac.00036-26). SCORPIO-HR / ACTIV-2d (ACTG A5407), NCT05305547; Shionogi co-authors. mITT n=1,888; RR 1.01 at Weeks 12+24; post-hoc VC+ subgroup Week 24 RR 0.74 (nominal). Prevention in acute COVID, not treatment of established long COVID/ME/CFS. Not Wirth/Scheibenbogen-affiliated."
+    },
+    {
+      "id": "mancini-2026-blood-volume-cpet-mecfs",
+      "title": "Cardiopulmonary Exercise Performance in Patients with Chronic Fatigue Syndrome: The Importance of Blood Volume Status",
+      "authors": "Mancini DM, Cook DB, Blate M, Quan P, Yamazaki T, Norweg A, Natelson BH",
+      "journal": "Journal of Clinical Medicine",
+      "date": "Nov 2026 (published Nov 23, 2026)",
+      "published": "2026-11-23",
+      "summary": "Researchers measured the true amount of blood in 58 people with ME/CFS and gave them two exercise tests on back-to-back days. Nearly half had a hidden anaemia (too few red blood cells) that normal blood tests missed, and people with low blood volume did worse on the exercise test; in those with low volume, a one-off drip of 1 litre of salt water helped the heart pump more blood and slightly improved their exercise performance, while a fake drip did not.",
+      "why": "It suggests that, for a subgroup of patients, too little blood and hidden anaemia limit how much the body can do — something standard tests overlook and that might be treatable; the study is small and the exercise gain was borderline, so it needs confirming.",
+      "link": "https://doi.org/10.3390/jcm15239192",
+      "first_seen": "2026-12-13",
+      "last_checked": "2026-12-13",
+      "flags": [
+        "new"
+      ],
+      "isNew": true,
+      "notes": "Icahn School of Medicine at Mount Sinai group (Mancini, Natelson et al.) with Cook (UW-Madison). n=58 ME/CFS, 25 low-activity + 10 fit controls; I-131 albumin blood-volume measurement; hypovolaemic patients randomised to 1 L saline vs sham on day 2 (peak VO2 21.5→22.3, p=0.051; stroke volume and cardiac output rose, p<0.01). Companion to yamazaki-2026-blood-volume-orthostatic-mecfs (same cohort team). Not Wirth/Scheibenbogen-affiliated, but bears on Wirth's hypovolaemia hypothesis. Confirmed via PubMed 43175148 / PMC13859084 (J Clin Med 15(23):9192)."
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 > Auto-generated from `data/state_of_the_art.json` by `scripts/render_trials.py`. **Do not edit by hand** — edit the JSON and re-run the script.
 
-- Last content change: **2026-12-10** · last reviewed: **2026-12-12**
+- Last content change: **2026-12-13** · last reviewed: **2026-12-13**
 
 A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.
 
@@ -79,10 +79,10 @@ One leading model, from Wirth and Scheibenbogen, of how the findings may connect
 - The inner lining of blood vessels (endothelium) works poorly in many patients; a simple eye scan showed this was worst in the ME/CFS group of post-COVID patients. ([Haffke 2022](https://doi.org/10.1186/s12967-022-03346-2); [Wallraven 2026](https://doi.org/10.1186/s12916-026-05144-9))
 - During exercise, blood does not return to the heart properly (‘preload failure’), and muscles struggle to use the oxygen they receive. ([Joseph 2021](https://doi.org/10.1016/j.chest.2021.01.082); [Mackay 2026](https://doi.org/10.1152/ajpheart.90080.2026))
 - Dizziness and a racing heart on standing (orthostatic intolerance, POTS) are common — over a third of teenagers with ME/CFS in one study had POTS. ([Leone 2026](https://doi.org/10.3389/fped.2026.1836407); [Miwa 2026](https://doi.org/10.3389/fmed.2026.1744154))
-- Whether low blood volume drives this is debated: Wirth proposes it does, while a new measurement study found blood volume made no difference to who was affected. ([Wirth 2026](https://doi.org/10.20944/preprints202602.1993.v1); [Yamazaki 2026](https://doi.org/10.14814/phy2.71087))
+- Whether low blood volume matters is debated: Wirth proposes it does; one study found it did not predict standing problems, but another found low blood volume and hidden anaemia went with poorer exercise capacity, and a saline drip helped the heart pump more. ([Wirth 2026](https://doi.org/10.20944/preprints202602.1993.v1); [Yamazaki 2026](https://doi.org/10.14814/phy2.71087); [Mancini 2026](https://doi.org/10.3390/jcm15239192))
 - ‘Microclots’ (tiny, hard-to-dissolve clots) that may clog small vessels are reported in long COVID and ME/CFS — a theory with growing lab evidence, but not yet tested as a treatment target in the trials tracked here. ([Nunes 2026](https://doi.org/10.64898/2026.08.20.26360874); [Grixti 2026](https://doi.org/10.1017/qrd.2026.10022))
 
-<sub>Section updated 2026-09-23</sub>
+<sub>Section updated 2026-12-13</sub>
 
 ## Muscles & energy production
 
