@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Companion to trials.json: notable ME/CFS research papers (pathomechanism, biomarkers, drug targets, treatment/trial results, genetics), prioritising Wirth/Scheibenbogen but NOT Germany-restricted. Seeded 2026-06-26 with a one-time comprehensive backfill of landmark + recent work (each verified via DOI/PubMed); routine runs add newer papers going forward. Shown on the dashboard's Papers tab. STYLE: write 'summary' and 'why' for a layperson — plain language, short sentences, jargon only where unavoidable and explained in a few words. Confirm each via DOI/journal/preprint before recording; never fabricate.",
-  "last_check": "2026-12-13",
+  "last_check": "2026-12-14",
   "papers": [
     {
       "id": "meadows-2026-lift-pyridostigmine-ldn-protocol",
@@ -3474,11 +3474,27 @@
       "link": "https://doi.org/10.3390/jcm15239192",
       "first_seen": "2026-12-13",
       "last_checked": "2026-12-13",
+      "flags": [],
+      "isNew": false,
+      "notes": "Icahn School of Medicine at Mount Sinai group (Mancini, Natelson et al.) with Cook (UW-Madison). n=58 ME/CFS, 25 low-activity + 10 fit controls; I-131 albumin blood-volume measurement; hypovolaemic patients randomised to 1 L saline vs sham on day 2 (peak VO2 21.5→22.3, p=0.051; stroke volume and cardiac output rose, p<0.01). Companion to yamazaki-2026-blood-volume-orthostatic-mecfs (same cohort team). Not Wirth/Scheibenbogen-affiliated, but bears on Wirth's hypovolaemia hypothesis. Confirmed via PubMed 43175148 / PMC13859084 (J Clin Med 15(23):9192)."
+    },
+    {
+      "id": "berentschot-2026-microvascular-prolonged-longcovid",
+      "title": "Microvascular function, endothelium-leukocyte interactions, and angiogenesis markers in prolonged long COVID",
+      "authors": "Berentschot JC, Ince C, Bek LM, Ergin B, van Dam W, Hilty MP, Uz Z, Humer B, van Helden-Meeuwsen CG, Dik WA, de Maat MPM, Gommers DAMPJ, Endeman H, Boly CA, Hellemons ME",
+      "journal": "Angiogenesis",
+      "date": "Dec 2026 (published Dec 13, 2026)",
+      "published": "2026-12-13",
+      "summary": "Researchers in Rotterdam compared 53 people with severe, long-lasting long COVID and post-exertional malaise (a crash after activity) with 52 people who had fully recovered from COVID. Using a small camera under the tongue and a cuff test on the hand, they found slightly less oxygen in the hand muscle of patients, but the tiniest blood vessels worked normally, even after a short exercise test, and blood markers of vessel damage were not different.",
+      "why": "It is a careful negative result: in patients who have been ill for about three years, damaged small blood vessels may not be the main driver, even though such changes have been reported earlier in the illness; the lower tissue oxygen still needs explaining.",
+      "link": "https://doi.org/10.1007/s10456-026-10102-3",
+      "first_seen": "2026-12-14",
+      "last_checked": "2026-12-14",
       "flags": [
         "new"
       ],
       "isNew": true,
-      "notes": "Icahn School of Medicine at Mount Sinai group (Mancini, Natelson et al.) with Cook (UW-Madison). n=58 ME/CFS, 25 low-activity + 10 fit controls; I-131 albumin blood-volume measurement; hypovolaemic patients randomised to 1 L saline vs sham on day 2 (peak VO2 21.5→22.3, p=0.051; stroke volume and cardiac output rose, p<0.01). Companion to yamazaki-2026-blood-volume-orthostatic-mecfs (same cohort team). Not Wirth/Scheibenbogen-affiliated, but bears on Wirth's hypovolaemia hypothesis. Confirmed via PubMed 43175148 / PMC13859084 (J Clin Med 15(23):9192)."
+      "notes": "Erasmus MC Rotterdam. 53 severe prolonged LC with PEM (median 3 yrs, 45% POTS) vs 52 convalescent controls. Sublingual SDF microscopy at rest and after 1-min sit-to-stand: no differences; leukocyte counts in capillary-venule units higher at rest only; adhesion/endothelial/angiogenesis/hypoxia markers no difference; thenar StO2 68% vs 75% (p=0.004), VOT reactivity comparable. Two authors (Ince, Hilty) hold shares in a microcirculation device company. Not Wirth/Scheibenbogen. Confirmed via PubMed 43180996 (Angiogenesis 30(1):6)."
     }
   ]
 }
