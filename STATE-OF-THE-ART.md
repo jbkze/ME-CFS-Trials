@@ -2,7 +2,7 @@
 
 > Auto-generated from `data/state_of_the_art.json` by `scripts/render_trials.py`. **Do not edit by hand** — edit the JSON and re-run the script.
 
-- Last content change: **2026-12-14** · last reviewed: **2026-12-14**
+- Last content change: **2026-12-15** · last reviewed: **2026-12-15**
 
 A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.
 
@@ -18,7 +18,7 @@ One leading model, from Wirth and Scheibenbogen, of how the findings may connect
 |---|---|---|---|
 | ✅ Promising early signal | BC007 (rovunaptabin) | Neutralises autoantibodies; less fatigue than placebo in long COVID | [Hohberger 2025](https://doi.org/10.1016/j.eclinm.2025.103358) |
 | ✅ Promising early signal | Daratumumab | Removes antibody-making cells; 6 of 10 improved in a small pilot | [Fluge 2025](https://doi.org/10.3389/fmed.2025.1607353) |
-| ✅ Promising early signal | Hyperbaric oxygen | Symptoms improved in a Charité cohort; no placebo group | [Kim 2026](https://doi.org/10.1186/s12967-026-08324-6) |
+| ✅ Promising early signal | Hyperbaric oxygen | Charité cohort improved (no placebo); long-COVID trials mixed, some severe patients worse | [Kim 2026](https://doi.org/10.1186/s12967-026-08324-6); [Boet 2026](https://doi.org/10.28920/dhm56.4.459-477) |
 | ✅ Promising early signal | Rapamycin | Less fatigue in a small pilot; no placebo group | [Gile 2026](https://doi.org/10.1186/s12967-026-08575-3) |
 | ✅ Promising early signal | Probiotic (VSL#3) | Less fatigue than placebo in a small long-COVID trial | [Amoroso 2026](https://doi.org/10.3389/bjbs.2026.16993) |
 | ❌ No clear benefit | Rituximab | No benefit in a large placebo-controlled trial | [Fluge 2019](https://doi.org/10.7326/M18-1451) |
@@ -142,12 +142,12 @@ One leading model, from Wirth and Scheibenbogen, of how the findings may connect
 
 **There is no approved drug for ME/CFS yet; several ideas show early promise, and several well-run trials were negative.** · _Mixed / contested_
 
-- Early positive signals: the antibody-neutraliser BC007 in a placebo-controlled long-COVID trial, daratumumab in a small pilot, and hyperbaric oxygen in a Charité cohort (no placebo group). All need confirmation. ([Hohberger 2025](https://doi.org/10.1016/j.eclinm.2025.103358); [Fluge 2025](https://doi.org/10.3389/fmed.2025.1607353); [Kim 2026](https://doi.org/10.1186/s12967-026-08324-6))
+- Early positive signals: the antibody-neutraliser BC007 in a placebo-controlled long-COVID trial and daratumumab in a small pilot. Hyperbaric oxygen helped in a Charité cohort, but placebo-controlled long-COVID trials disagree and some severely ill patients got worse. ([Hohberger 2025](https://doi.org/10.1016/j.eclinm.2025.103358); [Fluge 2025](https://doi.org/10.3389/fmed.2025.1607353); [Kim 2026](https://doi.org/10.1186/s12967-026-08324-6); [Boet 2026](https://doi.org/10.28920/dhm56.4.459-477))
 - Clearly negative or disappointing: rituximab, Paxlovid, temelimab, immunoadsorption vs sham, B vitamins, and drugs that gave only a small, temporary benefit (repurposed drugs; low-dose steroid in a large German trial). ([Fluge 2019](https://doi.org/10.7326/M18-1451); [Baden 2026](https://doi.org/10.1016/S1473-3099(26)00406-8); [Nehme 2026](https://doi.org/10.1016/j.bbi.2026.106892); [Stortz 2026](https://doi.org/10.1016/j.lanepe.2026.101744); [Wall 2026](https://doi.org/10.1016/S1473-3099(26)00242-2); [Gágyor 2026](https://doi.org/10.1016/j.eclinm.2026.104264))
 - Exercise programmes can ease some symptoms but do not improve physical capacity, and patients rate graded exercise as least helpful. Better-organised care alone did not improve function in a Charité trial. ([Zhao 2026](https://doi.org/10.1016/j.jpsychores.2026.112677); [Eckey 2025](https://doi.org/10.1073/pnas.2426874122); [Peters 2026](https://doi.org/10.1016/j.amjmed.2026.09.013))
 - Trials often miss what patients actually rely on: only about 1 in 14 registered post-COVID trials test a patient-prioritised treatment, and few measure PEM as the main outcome. ([Gabriel 2026](https://doi.org/10.21203/rs.3.rs-10851936/v1))
 
-<sub>Section updated 2026-12-03</sub>
+<sub>Section updated 2026-12-15</sub>
 
 ## What to watch in Germany
 

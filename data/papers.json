@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Companion to trials.json: notable ME/CFS research papers (pathomechanism, biomarkers, drug targets, treatment/trial results, genetics), prioritising Wirth/Scheibenbogen but NOT Germany-restricted. Seeded 2026-06-26 with a one-time comprehensive backfill of landmark + recent work (each verified via DOI/PubMed); routine runs add newer papers going forward. Shown on the dashboard's Papers tab. STYLE: write 'summary' and 'why' for a layperson — plain language, short sentences, jargon only where unavoidable and explained in a few words. Confirm each via DOI/journal/preprint before recording; never fabricate.",
-  "last_check": "2026-12-14",
+  "last_check": "2026-12-15",
   "papers": [
     {
       "id": "meadows-2026-lift-pyridostigmine-ldn-protocol",
@@ -3490,11 +3490,27 @@
       "link": "https://doi.org/10.1007/s10456-026-10102-3",
       "first_seen": "2026-12-14",
       "last_checked": "2026-12-14",
+      "flags": [],
+      "isNew": false,
+      "notes": "Erasmus MC Rotterdam. 53 severe prolonged LC with PEM (median 3 yrs, 45% POTS) vs 52 convalescent controls. Sublingual SDF microscopy at rest and after 1-min sit-to-stand: no differences; leukocyte counts in capillary-venule units higher at rest only; adhesion/endothelial/angiogenesis/hypoxia markers no difference; thenar StO2 68% vs 75% (p=0.004), VOT reactivity comparable. Two authors (Ince, Hilty) hold shares in a microcirculation device company. Not Wirth/Scheibenbogen. Confirmed via PubMed 43180996 (Angiogenesis 30(1):6)."
+    },
+    {
+      "id": "boet-2026-hbot-longcovid-living-review",
+      "title": "Benefits and harms of hyperbaric oxygen therapy to treat long COVID: a living systematic review",
+      "authors": "Boet S, Yoo Y, Kong J, Cléroux A, Ly V, Nehme M",
+      "journal": "Diving and Hyperbaric Medicine",
+      "date": "Dec 2026",
+      "published": "2026-12-01",
+      "summary": "Researchers pulled together every study so far on hyperbaric oxygen (breathing pure oxygen in a pressurised chamber) for long COVID: 12 reports covering 639 patients, including three placebo-controlled trials. One Israeli trial with 40 sessions found benefits, but two European trials with 10 sessions found no difference from a fake treatment, and some people with severe illness or post-exertional malaise (a crash after activity) got worse.",
+      "why": "It tempers the hope around oxygen-chamber treatment: the evidence is weak and conflicting, a longer course may matter, and the most severely ill, ME/CFS-like patients may be harmed, so careful selection and bigger trials are needed.",
+      "link": "https://doi.org/10.28920/dhm56.4.459-477",
+      "first_seen": "2026-12-15",
+      "last_checked": "2026-12-15",
       "flags": [
         "new"
       ],
       "isNew": true,
-      "notes": "Erasmus MC Rotterdam. 53 severe prolonged LC with PEM (median 3 yrs, 45% POTS) vs 52 convalescent controls. Sublingual SDF microscopy at rest and after 1-min sit-to-stand: no differences; leukocyte counts in capillary-venule units higher at rest only; adhesion/endothelial/angiogenesis/hypoxia markers no difference; thenar StO2 68% vs 75% (p=0.004), VOT reactivity comparable. Two authors (Ince, Hilty) hold shares in a microcirculation device company. Not Wirth/Scheibenbogen. Confirmed via PubMed 43180996 (Angiogenesis 30(1):6)."
+      "notes": "Living systematic review update (searches to 2025-11-21); 12 publications, 8 cohorts, 639 patients; 3 RCTs (95 HBO patients); GRADE low to very low. Harm signal in severe / PEM subgroup. Not Wirth/Scheibenbogen. Confirmed via Europe PMC record (DOI match; Diving Hyperb Med 56(4):459-477)."
     }
   ]
 }
