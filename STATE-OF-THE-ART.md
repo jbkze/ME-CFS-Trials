@@ -2,7 +2,7 @@
 
 > Auto-generated from `data/state_of_the_art.json` by `scripts/render_trials.py`. **Do not edit by hand** — edit the JSON and re-run the script.
 
-- Last content change: **2026-12-15** · last reviewed: **2026-12-15**
+- Last content change: **2026-12-16** · last reviewed: **2026-12-16**
 
 A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.
 
@@ -36,6 +36,7 @@ One leading model, from Wirth and Scheibenbogen, of how the findings may connect
 | ⏳ Being tested in Germany | Low-dose aripiprazole | Placebo-controlled Charité trial planned; a US chart review hinted at better daily function | [PAISE-AriSE](https://clinicaltrials.gov/study/NCT07714213); [Cui 2026](https://doi.org/10.1016/j.bbih.2026.101379) |
 | ⏳ Being tested in Germany | MDC002 | Wirth's muscle-energy drug; first human study | [MDC002](https://mitodicure.com/) |
 | ⏳ Being tested in Germany | Pyridostigmine + low-dose naltrexone | US placebo-controlled LIFT trial (160 people) testing each drug alone and together; protocol only | [Meadows 2026](https://doi.org/10.1186/s13063-026-09943-6) |
+| ⏳ Being tested in Germany | Red-light therapy (photobiomodulation) | Small at-home feasibility study went smoothly; benefit unproven (no control group) | [Seton 2026](https://doi.org/10.64898/2026.12.14.26370427) |
 
 ## What ME/CFS is
 
@@ -147,7 +148,7 @@ One leading model, from Wirth and Scheibenbogen, of how the findings may connect
 - Exercise programmes can ease some symptoms but do not improve physical capacity, and patients rate graded exercise as least helpful. Better-organised care alone did not improve function in a Charité trial. ([Zhao 2026](https://doi.org/10.1016/j.jpsychores.2026.112677); [Eckey 2025](https://doi.org/10.1073/pnas.2426874122); [Peters 2026](https://doi.org/10.1016/j.amjmed.2026.09.013))
 - Trials often miss what patients actually rely on: only about 1 in 14 registered post-COVID trials test a patient-prioritised treatment, and few measure PEM as the main outcome. ([Gabriel 2026](https://doi.org/10.21203/rs.3.rs-10851936/v1))
 
-<sub>Section updated 2026-12-15</sub>
+<sub>Section updated 2026-12-16</sub>
 
 ## What to watch in Germany
 

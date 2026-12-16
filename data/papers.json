@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Companion to trials.json: notable ME/CFS research papers (pathomechanism, biomarkers, drug targets, treatment/trial results, genetics), prioritising Wirth/Scheibenbogen but NOT Germany-restricted. Seeded 2026-06-26 with a one-time comprehensive backfill of landmark + recent work (each verified via DOI/PubMed); routine runs add newer papers going forward. Shown on the dashboard's Papers tab. STYLE: write 'summary' and 'why' for a layperson — plain language, short sentences, jargon only where unavoidable and explained in a few words. Confirm each via DOI/journal/preprint before recording; never fabricate.",
-  "last_check": "2026-12-15",
+  "last_check": "2026-12-16",
   "papers": [
     {
       "id": "meadows-2026-lift-pyridostigmine-ldn-protocol",
@@ -2031,18 +2031,19 @@
     },
     {
       "id": "lubell-2026-hypermobility-longcovid-pem",
-      "title": "Symptomatic hypermobility as a risk factor for Long COVID with high post-exertional symptom exacerbation: further analysis of data from a retrospective online survey of adults in the United States and United Kingdom",
+      "title": "Hypermobility with systemic symptoms as a risk factor for Long COVID with post-exertional symptom exacerbation",
       "authors": "Lubell J, Torok RA, Rudy RM, Quadt L, Eccles JA",
-      "journal": "medRxiv (preprint)",
-      "date": "Jun 2026",
+      "journal": "Clinical Rheumatology",
+      "date": "Dec 2026 (preprint posted Jun 24, 2026)",
       "summary": "In a survey of over 1,800 adults who'd had COVID-19, people with symptomatic hypermobility (unusually loose, flexible joints that cause problems) combined with symptoms like dizziness on standing or brain fog were about 9-10 times more likely to develop severe Long COVID with heavy post-exertional symptom exacerbation — a crash after physical or mental activity, the hallmark symptom of ME/CFS.",
       "why": "Independent survey evidence for a hypermobility/connective-tissue link to post-exertional crashes, the same mechanism Klaus Wirth proposed in his already-tracked May 2026 hypothesis paper on connective tissue and ME/CFS — worth watching as corroborating support even though the authors are unrelated to Wirth.",
-      "link": "https://doi.org/10.64898/2026.06.24.26356475",
+      "link": "https://doi.org/10.1007/s10067-026-08578-x",
       "first_seen": "2026-07-03",
-      "last_checked": "2026-11-11",
+      "last_checked": "2026-12-16",
       "flags": [],
       "isNew": false,
-      "notes": "Borderline inclusion: studies a Long COVID survey cohort (not formally ME/CFS-diagnosed), but the outcome measured — high post-exertional symptom exacerbation — is the ME/CFS-defining PEM phenotype, and the finding directly corroborates the connective-tissue-laxity mechanism proposed in Wirth KJ's already-tracked preprint (wirth-2026-connective-tissue-laxity). Posted medRxiv 2026-06-24 (Europe PMC first-indexed 2026-07-01). Confirmed via Europe PMC REST API (title/authors/date match). Authors not Wirth/Scheibenbogen-affiliated."
+      "notes": "Borderline inclusion: studies a Long COVID survey cohort (not formally ME/CFS-diagnosed), but the outcome measured — high post-exertional symptom exacerbation — is the ME/CFS-defining PEM phenotype, and the finding directly corroborates the connective-tissue-laxity mechanism proposed in Wirth KJ's already-tracked preprint (wirth-2026-connective-tissue-laxity). Posted medRxiv 2026-06-24 (Europe PMC first-indexed 2026-07-01). Confirmed via Europe PMC REST API (title/authors/date match). Authors not Wirth/Scheibenbogen-affiliated. Now formally published in peer-reviewed Clinical Rheumatology (online 2026-12-15, PMID 43190864, doi 10.1007/s10067-026-08578-x) — journal/title/link updated 2026-12-16 to the peer-reviewed version, same findings (extreme hypermobility OR 3.15; pre-COVID orthostatic/neurocognitive profile OR 3.29; both OR 9.46); not counted as new.",
+      "published": "2026-06-24"
     },
     {
       "id": "yagin-2026-metabolomic-classification-ensemble-learning",
@@ -3506,11 +3507,27 @@
       "link": "https://doi.org/10.28920/dhm56.4.459-477",
       "first_seen": "2026-12-15",
       "last_checked": "2026-12-15",
+      "flags": [],
+      "isNew": false,
+      "notes": "Living systematic review update (searches to 2025-11-21); 12 publications, 8 cohorts, 639 patients; 3 RCTs (95 HBO patients); GRADE low to very low. Harm signal in severe / PEM subgroup. Not Wirth/Scheibenbogen. Confirmed via Europe PMC record (DOI match; Diving Hyperb Med 56(4):459-477)."
+    },
+    {
+      "id": "seton-2026-photobiomodulation-feasibility-mecfs",
+      "title": "Light ME Up: A single-arm open-label feasibility study assessing photobiomodulation (PBM) therapy for Myalgic Encephalomyelitis (ME)",
+      "authors": "Seton KA, Young R, Phillips S, Sommerfelt K, Hendry A, Savva GM, Hayhoe A, Carding SR, Atkin A",
+      "journal": "medRxiv (preprint)",
+      "date": "Dec 15, 2026",
+      "published": "2026-12-15",
+      "summary": "29 people with ME/CFS used a red-light lamp at home for two minutes a day for two weeks (red light is thought to help mitochondria, the cell's energy-makers). Most finished the study and side effects were mild; some people reported small improvements in daily functioning, symptoms and reaction speed, but there was no comparison group and many found the study tests themselves tiring.",
+      "why": "It shows that a cheap, at-home light treatment can be tested remotely even with housebound patients, but the hints of benefit are only in some people and need a proper placebo-controlled trial before anyone can say it works.",
+      "link": "https://doi.org/10.64898/2026.12.14.26370427",
+      "first_seen": "2026-12-16",
+      "last_checked": "2026-12-16",
       "flags": [
         "new"
       ],
       "isNew": true,
-      "notes": "Living systematic review update (searches to 2025-11-21); 12 publications, 8 cohorts, 639 patients; 3 RCTs (95 HBO patients); GRADE low to very low. Harm signal in severe / PEM subgroup. Not Wirth/Scheibenbogen. Confirmed via Europe PMC record (DOI match; Diving Hyperb Med 56(4):459-477)."
+      "notes": "Quadram Institute Bioscience (Norwich, UK; Carding group). Single-arm, open-label, fully decentralised feasibility study, n=29 self-reported ME/CFS (some severe), 670 nm LED 2 min/day x 14 days; 72% completed all activities, 2 mild adverse events; exploratory small improvements in FUNCAP27, symptom burden and simple reaction time driven by a subset; 52% reported exacerbation from outcome assessments. No control group. Registered NCT06145867 (UK, not a German trial; non-drug device). Not Wirth/Scheibenbogen. Confirmed via medRxiv API (posted 2026-12-15) and Europe PMC PPR1393426."
     }
   ]
 }

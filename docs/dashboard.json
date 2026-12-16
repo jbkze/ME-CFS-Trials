@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-15",
-  "lastRunAt": "2026-12-15T04:06:25Z",
-  "lastRun": "15 Dec 2026",
-  "nextRun": "Next run ~16 Dec 2026",
+  "generated": "2026-12-16",
+  "lastRunAt": "2026-12-16T04:08:13Z",
+  "lastRun": "16 Dec 2026",
+  "nextRun": "Next run ~17 Dec 2026",
   "studies": [
     {
       "id": "nct07529197",
@@ -55,7 +55,7 @@
         }
       ],
       "firstSeen": "2026-06-25",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-16",
       "lastStatusChange": ""
     },
     {
@@ -114,7 +114,7 @@
         }
       ],
       "firstSeen": "2026-06-27",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-16",
       "lastStatusChange": ""
     },
     {
@@ -213,7 +213,7 @@
         }
       ],
       "firstSeen": "2026-08-15",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-16",
       "lastStatusChange": ""
     },
     {
@@ -251,7 +251,7 @@
       },
       "sites": [],
       "firstSeen": "2026-06-25",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-16",
       "lastStatusChange": ""
     },
     {
@@ -309,7 +309,7 @@
         }
       ],
       "firstSeen": "2026-07-30",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-16",
       "lastStatusChange": ""
     },
     {
@@ -361,7 +361,7 @@
         }
       ],
       "firstSeen": "2026-07-30",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-16",
       "lastStatusChange": ""
     },
     {
@@ -413,26 +413,27 @@
         }
       ],
       "firstSeen": "2026-06-30",
-      "lastChecked": "2026-12-15",
+      "lastChecked": "2026-12-16",
       "lastStatusChange": "2025-09-30"
     }
   ],
   "papers": [
     {
-      "id": "boet-2026-hbot-longcovid-living-review",
-      "title": "Benefits and harms of hyperbaric oxygen therapy to treat long COVID: a living systematic review",
-      "authors": "Boet S, Yoo Y, Kong J, Cléroux A, Ly V, Nehme M",
-      "journal": "Diving and Hyperbaric Medicine",
-      "date": "Dec 2026",
-      "published": "2026-12-01",
-      "summary": "Researchers pulled together every study so far on hyperbaric oxygen (breathing pure oxygen in a pressurised chamber) for long COVID: 12 reports covering 639 patients, including three placebo-controlled trials. One Israeli trial with 40 sessions found benefits, but two European trials with 10 sessions found no difference from a fake treatment, and some people with severe illness or post-exertional malaise (a crash after activity) got worse.",
-      "why": "It tempers the hope around oxygen-chamber treatment: the evidence is weak and conflicting, a longer course may matter, and the most severely ill, ME/CFS-like patients may be harmed, so careful selection and bigger trials are needed.",
-      "link": "https://doi.org/10.28920/dhm56.4.459-477",
+      "id": "seton-2026-photobiomodulation-feasibility-mecfs",
+      "title": "Light ME Up: A single-arm open-label feasibility study assessing photobiomodulation (PBM) therapy for Myalgic Encephalomyelitis (ME)",
+      "authors": "Seton KA, Young R, Phillips S, Sommerfelt K, Hendry A, Savva GM, Hayhoe A, Carding SR, Atkin A",
+      "journal": "medRxiv (preprint)",
+      "date": "Dec 15, 2026",
+      "published": "2026-12-15",
+      "summary": "29 people with ME/CFS used a red-light lamp at home for two minutes a day for two weeks (red light is thought to help mitochondria, the cell's energy-makers). Most finished the study and side effects were mild; some people reported small improvements in daily functioning, symptoms and reaction speed, but there was no comparison group and many found the study tests themselves tiring.",
+      "why": "It shows that a cheap, at-home light treatment can be tested remotely even with housebound patients, but the hints of benefit are only in some people and need a proper placebo-controlled trial before anyone can say it works.",
+      "link": "https://doi.org/10.64898/2026.12.14.26370427",
       "researchers": [],
       "topics": [
+        "muscle-energy",
         "treatment"
       ],
-      "firstSeen": "2026-12-15",
+      "firstSeen": "2026-12-16",
       "isNew": true
     },
     {
@@ -542,6 +543,23 @@
         "brain"
       ],
       "firstSeen": "2026-12-05",
+      "isNew": false
+    },
+    {
+      "id": "boet-2026-hbot-longcovid-living-review",
+      "title": "Benefits and harms of hyperbaric oxygen therapy to treat long COVID: a living systematic review",
+      "authors": "Boet S, Yoo Y, Kong J, Cléroux A, Ly V, Nehme M",
+      "journal": "Diving and Hyperbaric Medicine",
+      "date": "Dec 2026",
+      "published": "2026-12-01",
+      "summary": "Researchers pulled together every study so far on hyperbaric oxygen (breathing pure oxygen in a pressurised chamber) for long COVID: 12 reports covering 639 patients, including three placebo-controlled trials. One Israeli trial with 40 sessions found benefits, but two European trials with 10 sessions found no difference from a fake treatment, and some people with severe illness or post-exertional malaise (a crash after activity) got worse.",
+      "why": "It tempers the hope around oxygen-chamber treatment: the evidence is weak and conflicting, a longer course may matter, and the most severely ill, ME/CFS-like patients may be harmed, so careful selection and bigger trials are needed.",
+      "link": "https://doi.org/10.28920/dhm56.4.459-477",
+      "researchers": [],
+      "topics": [
+        "treatment"
+      ],
+      "firstSeen": "2026-12-15",
       "isNew": false
     },
     {
@@ -2774,6 +2792,23 @@
       "isNew": false
     },
     {
+      "id": "lubell-2026-hypermobility-longcovid-pem",
+      "title": "Hypermobility with systemic symptoms as a risk factor for Long COVID with post-exertional symptom exacerbation",
+      "authors": "Lubell J, Torok RA, Rudy RM, Quadt L, Eccles JA",
+      "journal": "Clinical Rheumatology",
+      "date": "Dec 2026 (preprint posted Jun 24, 2026)",
+      "published": "2026-06-24",
+      "summary": "In a survey of over 1,800 adults who'd had COVID-19, people with symptomatic hypermobility (unusually loose, flexible joints that cause problems) combined with symptoms like dizziness on standing or brain fog were about 9-10 times more likely to develop severe Long COVID with heavy post-exertional symptom exacerbation — a crash after physical or mental activity, the hallmark symptom of ME/CFS.",
+      "why": "Independent survey evidence for a hypermobility/connective-tissue link to post-exertional crashes, the same mechanism Klaus Wirth proposed in his already-tracked May 2026 hypothesis paper on connective tissue and ME/CFS — worth watching as corroborating support even though the authors are unrelated to Wirth.",
+      "link": "https://doi.org/10.1007/s10067-026-08578-x",
+      "researchers": [],
+      "topics": [
+        "brain"
+      ],
+      "firstSeen": "2026-07-03",
+      "isNew": false
+    },
+    {
       "id": "rydland-2026-extracellular-vesicles",
       "title": "Exploring differences in protein cargo of extracellular vesicles from ME/CFS patient plasma compared to healthy controls",
       "authors": "Rydland A, Yran ES, Nyman TA, Strand EB, Trøseid AS, Øvstebø R, Heinicke F, Lie BA, Viken MK",
@@ -3190,23 +3225,6 @@
       "topics": [
         "genetics",
         "diagnosis"
-      ],
-      "firstSeen": "2026-07-03",
-      "isNew": false
-    },
-    {
-      "id": "lubell-2026-hypermobility-longcovid-pem",
-      "title": "Symptomatic hypermobility as a risk factor for Long COVID with high post-exertional symptom exacerbation: further analysis of data from a retrospective online survey of adults in the United States and United Kingdom",
-      "authors": "Lubell J, Torok RA, Rudy RM, Quadt L, Eccles JA",
-      "journal": "medRxiv (preprint)",
-      "date": "Jun 2026",
-      "published": "2026-06",
-      "summary": "In a survey of over 1,800 adults who'd had COVID-19, people with symptomatic hypermobility (unusually loose, flexible joints that cause problems) combined with symptoms like dizziness on standing or brain fog were about 9-10 times more likely to develop severe Long COVID with heavy post-exertional symptom exacerbation — a crash after physical or mental activity, the hallmark symptom of ME/CFS.",
-      "why": "Independent survey evidence for a hypermobility/connective-tissue link to post-exertional crashes, the same mechanism Klaus Wirth proposed in his already-tracked May 2026 hypothesis paper on connective tissue and ME/CFS — worth watching as corroborating support even though the authors are unrelated to Wirth.",
-      "link": "https://doi.org/10.64898/2026.06.24.26356475",
-      "researchers": [],
-      "topics": [
-        "brain"
       ],
       "firstSeen": "2026-07-03",
       "isNew": false
@@ -4584,8 +4602,8 @@
     }
   ],
   "overview": {
-    "updated": "2026-12-15",
-    "reviewed": "2026-12-15",
+    "updated": "2026-12-16",
+    "reviewed": "2026-12-16",
     "intro": "A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.",
     "model": {
       "title": "How the pieces may fit together",
@@ -4965,6 +4983,20 @@
             "label": "Meadows 2026",
             "title": "Pyridostigmine and low-dose naltrexone for ME/CFS: study protocol for the Life Improvement Trial (LIFT), a randomized, double-blind, placebo-controlled clinical trial",
             "link": "https://doi.org/10.1186/s13063-026-09943-6"
+          }
+        ]
+      },
+      {
+        "name": "Red-light therapy (photobiomodulation)",
+        "result": "testing",
+        "note": "Small at-home feasibility study went smoothly; benefit unproven (no control group)",
+        "refs": [
+          {
+            "kind": "paper",
+            "id": "seton-2026-photobiomodulation-feasibility-mecfs",
+            "label": "Seton 2026",
+            "title": "Light ME Up: A single-arm open-label feasibility study assessing photobiomodulation (PBM) therapy for Myalgic Encephalomyelitis (ME)",
+            "link": "https://doi.org/10.64898/2026.12.14.26370427"
           }
         ]
       }
@@ -5428,7 +5460,7 @@
         "confidence": "emerging",
         "confidenceLabel": "Emerging evidence",
         "updated": "2026-09-23",
-        "paperCount": 58,
+        "paperCount": 59,
         "points": [
           {
             "text": "Wirth and Scheibenbogen’s theory: too little blood flow lets sodium and then calcium build up in muscle cells, damaging their energy units (mitochondria) and causing the crash after activity.",
@@ -5871,8 +5903,8 @@
         "takeaway": "There is no approved drug for ME/CFS yet; several ideas show early promise, and several well-run trials were negative.",
         "confidence": "contested",
         "confidenceLabel": "Mixed / contested",
-        "updated": "2026-12-15",
-        "paperCount": 48,
+        "updated": "2026-12-16",
+        "paperCount": 49,
         "points": [
           {
             "text": "Early positive signals: the antibody-neutraliser BC007 in a placebo-controlled long-COVID trial and daratumumab in a small pilot. Hyperbaric oxygen helped in a Charité cohort, but placebo-controlled long-COVID trials disagree and some severely ill patients got worse.",
