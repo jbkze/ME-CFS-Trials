@@ -1,5 +1,16 @@
 # Check log
 
+## 2026-12-17 (scheduled autonomous)
+- Sources checked — trials: ClinicalTrials.gov API v2 (status re-check of NCT07529197, NCT07724834, NCT07714213; Germany sweep for chronic fatigue syndrome / myalgic encephalomyelitis / post-COVID / long COVID / post-exertional malaise updated since 2026-12-15 — no hits; worldwide ME/CFS + long COVID first-posted since 2026-12-15 — no hits), DRKS (DRKS00033897 still "Recruiting ongoing"), CTIS retrieve API (2024-511628-16-00 Ended; 2025-524443-12-00 Authorised, unchanged), mitodicure.com/pipeline (MDC002), open web search (English + German: Scheibenbogen/Charité, Wirth/Mitodicure/MDC002, German post-COVID drug trials, new ME/CFS research). Papers: PubMed (ME/CFS + post-COVID terms + Wirth/Scheibenbogen authors, entry date 2026-12-16..17; 4 hits, none on topic), medRxiv + bioRxiv 2026-12-15..17 (213 + 631 preprints scanned, 3 on topic, all already screened). Europe PMC search API returned 503/504 on repeated attempts — not checked this run (PubMed covers most of it).
+- **Trials** — no new trials; no status or detail changes
+  - New: none | Newly open: none | Status changed: none | Closed since last: none | Details changed: none
+  - All 7 tracked trials unchanged. NCT07724834 (inebilizumab, Scheibenbogen) still "not yet recruiting" 16 days past its listed 2026-12-01 start (last update 2026-07-24) — watch for the flip. NCT07714213 still not yet recruiting past its listed 2026-10-01 start. MDC002 still unregistered (pipeline page: ready for GLP tox / safety pharmacology studies). Web leads (PreVitaCOV, RAPID_REVIVE, BMFTR early-clinical-study funding) already known.
+  - Trials tracked: 7 (open: 3, planned: 3, closed/out of scope: 1)
+- **Papers** — no new papers (233 total). Screened out: unrelated PubMed hits (SARS-CoV-2 neurovirulence, pneumonia testing trends, post-COVID aspergillosis case, paediatric eating disorders). `isNew` cleared on seton-2026-photobiomodulation-feasibility-mecfs.
+- State of the art reviewed, unchanged.
+- Literature archive: skipped (no new papers).
+- Delivered: no issue (nothing new).
+
 ## 2026-12-16 (scheduled autonomous)
 - Sources checked — trials: ClinicalTrials.gov API v2 (status re-check of NCT07529197, NCT07724834, NCT07714213; Germany sweep for chronic fatigue syndrome / myalgic encephalomyelitis / post-COVID / long COVID / post-exertional malaise updated since 2026-12-13 — no hits; worldwide ME/CFS + long COVID first-posted since 2026-12-13 — no hits), DRKS (DRKS00033897 still "Rekrutierung läuft"), CTIS retrieve API (2024-511628-16-00 Ended; 2025-524443-12-00 Authorised, unchanged), mitodicure.com/pipeline (MDC002), open web search (English + German: Scheibenbogen/Charité, Wirth/Mitodicure/MDC002, German ME/CFS + post-COVID drug trials). Papers: PubMed (ME/CFS + post-COVID terms + Wirth/Scheibenbogen authors, entry date 2026-12-15..16; 7 hits), Europe PMC (first indexed 2026-12-14..16; 34 hits), medRxiv 2026-12-14..16 (159 preprints scanned, 3 on topic), bioRxiv 2026-12-14..16 (partial scan, 2 on topic, both already screened).
 - **Trials** — no new trials; no status or detail changes
