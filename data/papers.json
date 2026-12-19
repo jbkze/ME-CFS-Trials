@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Companion to trials.json: notable ME/CFS research papers (pathomechanism, biomarkers, drug targets, treatment/trial results, genetics), prioritising Wirth/Scheibenbogen but NOT Germany-restricted. Seeded 2026-06-26 with a one-time comprehensive backfill of landmark + recent work (each verified via DOI/PubMed); routine runs add newer papers going forward. Shown on the dashboard's Papers tab. STYLE: write 'summary' and 'why' for a layperson — plain language, short sentences, jargon only where unavoidable and explained in a few words. Confirm each via DOI/journal/preprint before recording; never fabricate.",
-  "last_check": "2026-12-18",
+  "last_check": "2026-12-19",
   "papers": [
     {
       "id": "meadows-2026-lift-pyridostigmine-ldn-protocol",
@@ -3544,7 +3544,7 @@
       "flags": [
         "new"
       ],
-      "isNew": true,
+      "isNew": false,
       "notes": "Front Neurol 2026;17:1906190, published Dec 2, 2026 (PMID 43201123, PMC13873781). Griffith University NCNED (Australia) neuroimaging group (Marshall-Gradisnik/Barnden/Thapaliya) — recurring credible ME/CFS team already in this database (singh-2026-dti-dki-neuroimaging). 3T structural MRI, n=106 ME/CFS vs 67 HC; SVM accuracy 0.79, AUC 0.86 (10-fold CV); no external validation, no disease-control group. Not Wirth/Scheibenbogen. Confirmed via PubMed + Europe PMC (DOI)."
     }
   ]
