@@ -52,6 +52,8 @@ Status vocabulary to record is defined in `../ROUTINE.md`. "Open for enrollment"
     This is the key trigger to watch: flag the moment a Phase 1 opens, especially
     a German site.
   - Sources to recheck: https://mitodicure.com/ and https://mitodicure.com/about-us/
+    - **2026-12-22:** the site served unrelated online-shop pages on every URL checked
+      (possibly compromised). Check that a page really is Mitodicure's before citing it.
 - Wirth publishes the ME/CFS skeletal-muscle / vascular pathomechanism work
   jointly with Scheibenbogen — a new paper often precedes trial news. Check
   PubMed: `Wirth K AND (ME/CFS OR chronic fatigue)`.
@@ -156,6 +158,9 @@ and registered under a post-COVID label. Check these every run:
   first funding call for clinical-trial projects opened 2026-06-01, applications
   due 2026-09-02 (bmftr.bund.de). Individual project awardees still unannounced as
   of 2026-09-15 — check after the application deadline for named awards.
+  A further BMFTR call for **early (pre-Phase III) clinical studies** (repurposed and
+  novel drugs, children/adolescents) was announced by TU Dresden on 2026-12-04;
+  proposals due 2027-02-25. No named projects yet.
 - PubMed new-publication alerts for both investigators (often precede trials).
 
 > News sources are *leads only*. Never enter a trial into `data/trials.json` on
