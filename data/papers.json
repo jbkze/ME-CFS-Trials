@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Companion to trials.json: notable ME/CFS research papers (pathomechanism, biomarkers, drug targets, treatment/trial results, genetics), prioritising Wirth/Scheibenbogen but NOT Germany-restricted. Seeded 2026-06-26 with a one-time comprehensive backfill of landmark + recent work (each verified via DOI/PubMed); routine runs add newer papers going forward. Shown on the dashboard's Papers tab. STYLE: write 'summary' and 'why' for a layperson — plain language, short sentences, jargon only where unavoidable and explained in a few words. Confirm each via DOI/journal/preprint before recording; never fabricate.",
-  "last_check": "2026-12-22",
+  "last_check": "2026-12-23",
   "papers": [
     {
       "id": "meadows-2026-lift-pyridostigmine-ldn-protocol",
@@ -3546,6 +3546,24 @@
       ],
       "isNew": false,
       "notes": "Front Neurol 2026;17:1906190, published Dec 2, 2026 (PMID 43201123, PMC13873781). Griffith University NCNED (Australia) neuroimaging group (Marshall-Gradisnik/Barnden/Thapaliya) — recurring credible ME/CFS team already in this database (singh-2026-dti-dki-neuroimaging). 3T structural MRI, n=106 ME/CFS vs 67 HC; SVM accuracy 0.79, AUC 0.86 (10-fold CV); no external validation, no disease-control group. Not Wirth/Scheibenbogen. Confirmed via PubMed + Europe PMC (DOI)."
+    },
+    {
+      "id": "seibert-2026-vwf-adamts13-postcovid",
+      "title": "No Evidence of Persisting vWF-ADAMTS13 Dysregulation in Post-COVID",
+      "authors": "Seibert FS, Kolodziej JF, Wiemers L, Kurucay M, Waniczek M, Segelbacher M, Rieckmann S, Doevelaar AAN, Rohn BJ, Seidel M, Bertram S, Babel N, Westhoff TH",
+      "journal": "Clinical and Applied Thrombosis/Hemostasis",
+      "date": "Dec 2026 (published online Dec 22, 2026)",
+      "published": "2026-12-22",
+      "summary": "German doctors compared 78 people with post-COVID syndrome and 54 people who had fully recovered from COVID, at least six months after infection. A sticky blood protein that helps clots form was not raised, the enzyme that keeps it in check was only slightly lower, and arteries widened equally well in both groups.",
+      "why": "It argues against one idea for what drives post-COVID: that damaged blood vessels keep releasing too much of this clotting protein. It does not rule out other clotting problems such as microclots (tiny, hard-to-dissolve clots), and the patients were not selected for ME/CFS.",
+      "link": "https://doi.org/10.1177/10760296261515828",
+      "first_seen": "2026-12-23",
+      "last_checked": "2026-12-23",
+      "flags": [
+        "new"
+      ],
+      "isNew": true,
+      "notes": "Clin Appl Thromb Hemost 2026;32:10760296261515828 (PMID 43227131). Ruhr University Bochum / Marien Hospital Herne. Cross-sectional; ADAMTS13 antigen 0.76 vs 0.89 IU/ml (p=0.030), vWF, ADAMTS13/vWF ratio and brachial FMD not different. Post-COVID syndrome, not ME/CFS-defined; included as a negative mechanism result for the vessel/clotting hypothesis. Not Wirth/Scheibenbogen. Confirmed via PubMed abstract + Crossref (DOI); full text not read."
     }
   ]
 }

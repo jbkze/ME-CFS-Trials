@@ -52,8 +52,10 @@ Status vocabulary to record is defined in `../ROUTINE.md`. "Open for enrollment"
     This is the key trigger to watch: flag the moment a Phase 1 opens, especially
     a German site.
   - Sources to recheck: https://mitodicure.com/ and https://mitodicure.com/about-us/
-    - **2026-12-22:** the site served unrelated online-shop pages on every URL checked
-      (possibly compromised). Check that a page really is Mitodicure's before citing it.
+    - **2026-12-23:** the site serves unrelated online-shop pages to browser user
+      agents (and WebFetch), but the original pages to a plain `curl` request
+      (possibly compromised). Check that a page really is Mitodicure's before citing
+      it, and test a browser user agent before calling the site restored.
 - Wirth publishes the ME/CFS skeletal-muscle / vascular pathomechanism work
   jointly with Scheibenbogen — a new paper often precedes trial news. Check
   PubMed: `Wirth K AND (ME/CFS OR chronic fatigue)`.
