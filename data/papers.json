@@ -1,8 +1,44 @@
 {
   "schema_version": 1,
   "description": "Companion to trials.json: notable ME/CFS research papers (pathomechanism, biomarkers, drug targets, treatment/trial results, genetics), prioritising Wirth/Scheibenbogen but NOT Germany-restricted. Seeded 2026-06-26 with a one-time comprehensive backfill of landmark + recent work (each verified via DOI/PubMed); routine runs add newer papers going forward. Shown on the dashboard's Papers tab. STYLE: write 'summary' and 'why' for a layperson — plain language, short sentences, jargon only where unavoidable and explained in a few words. Confirm each via DOI/journal/preprint before recording; never fabricate.",
-  "last_check": "2026-12-23",
+  "last_check": "2026-12-24",
   "papers": [
+    {
+      "id": "humer-2026-immune-profiles-prolonged-longcovid",
+      "title": "No detectable differences in peripheral blood immune profiles between patients with prolonged severe long COVID and convalescent controls",
+      "authors": "Humer B, Berentschot JC, van Helden-Meeuwsen CG, Lam W, Defesche T, Boly CA, Versnel MA, Hellemons ME, Dik WA",
+      "journal": "Scientific Reports",
+      "date": "Sep 2026 (published Sep 29, 2026)",
+      "published": "2026-09-29",
+      "summary": "Dutch researchers compared the blood of 52 people who had been ill with long COVID for about three years with that of 52 people who had fully recovered from COVID. Immune cells, inflammation signals and immune gene activity looked the same in both groups, and did not track how ill people were.",
+      "why": "It suggests that standard immune blood tests will not reveal long-lasting long COVID, even in patients who crash after activity. The blood was taken at rest, so problems that only appear after exertion, or in body tissue, could still be missed.",
+      "link": "https://doi.org/10.1038/s41598-026-73807-x",
+      "first_seen": "2026-12-24",
+      "last_checked": "2026-12-24",
+      "flags": [
+        "new"
+      ],
+      "isNew": true,
+      "notes": "PMC13893596; first indexed in Europe PMC 2026-12-23, hence recorded now. Erasmus MC group (same as berentschot-2026-microvascular-prolonged-longcovid). Age-/sex-matched, 52 vs 52, median illness duration 3 years; no differences after multiple-testing correction. Long COVID with prominent PEM; ME/CFS assessed by IOM 2015 criteria but not an ME/CFS-only cohort. Not Wirth/Scheibenbogen. Confirmed via Crossref (DOI) and the journal page; article page searched for key details, not read in full."
+    },
+    {
+      "id": "carpallo-porcar-2026-aracov02-spm-supplement-rct",
+      "title": "Effects of specialized pro-resolving mediators and telerehabilitation on fatigue, dyspnea, and quality of life in post‑COVID‑19 condition: the ARACOV-02 randomized controlled trial",
+      "authors": "Carpallo-Porcar B, Jiménez-Sánchez C, Calvo S, Kolesnyk-Sumskaya E, Aller-Blanco AI, Gómez-Barrera M, Del Corral Beamonte E",
+      "journal": "BMC Complementary Medicine and Therapies",
+      "date": "Oct 2026 (published Oct 5, 2026)",
+      "published": "2026-10-05",
+      "summary": "In a Spanish trial, 144 people with post-COVID took either a marine-oil supplement meant to calm lingering inflammation or a dummy version for 12 weeks, alongside an online rehabilitation programme. The supplement worked no better than the dummy for quality of life or fatigue; both groups improved.",
+      "why": "It is a careful test showing no clear benefit from this type of supplement in post-COVID. Because everyone also did the rehabilitation programme, the trial cannot show why both groups improved, and patients were not selected for ME/CFS.",
+      "link": "https://doi.org/10.1186/s12906-026-05630-w",
+      "first_seen": "2026-12-24",
+      "last_checked": "2026-12-24",
+      "flags": [
+        "new"
+      ],
+      "isNew": true,
+      "notes": "BMC Complement Med Ther 2026;26(1):434 (PMID 43229165), NCT06063031; Spain only. Triple-blind RCT, SPM-enriched marine oil vs placebo, both with 12-week telerehabilitation. Primary outcome EQ-5D-5L; no significant between-group differences. Adherence-stratified benefit is exploratory only. No rehabilitation-free arm. Entered PubMed Dec 2026, hence recorded now. Not ME/CFS-defined. Not Wirth/Scheibenbogen. Confirmed via PubMed abstract + Crossref (DOI); full text not read."
+    },
     {
       "id": "meadows-2026-lift-pyridostigmine-ldn-protocol",
       "title": "Pyridostigmine and low-dose naltrexone for ME/CFS: study protocol for the Life Improvement Trial (LIFT), a randomized, double-blind, placebo-controlled clinical trial",
@@ -3559,10 +3595,8 @@
       "link": "https://doi.org/10.1177/10760296261515828",
       "first_seen": "2026-12-23",
       "last_checked": "2026-12-23",
-      "flags": [
-        "new"
-      ],
-      "isNew": true,
+      "flags": [],
+      "isNew": false,
       "notes": "Clin Appl Thromb Hemost 2026;32:10760296261515828 (PMID 43227131). Ruhr University Bochum / Marien Hospital Herne. Cross-sectional; ADAMTS13 antigen 0.76 vs 0.89 IU/ml (p=0.030), vWF, ADAMTS13/vWF ratio and brachial FMD not different. Post-COVID syndrome, not ME/CFS-defined; included as a negative mechanism result for the vessel/clotting hypothesis. Not Wirth/Scheibenbogen. Confirmed via PubMed abstract + Crossref (DOI); full text not read."
     }
   ]

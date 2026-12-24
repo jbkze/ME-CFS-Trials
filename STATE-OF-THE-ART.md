@@ -2,7 +2,7 @@
 
 > Auto-generated from `data/state_of_the_art.json` by `scripts/render_trials.py`. **Do not edit by hand** — edit the JSON and re-run the script.
 
-- Last content change: **2026-12-23** · last reviewed: **2026-12-23**
+- Last content change: **2026-12-24** · last reviewed: **2026-12-24**
 
 A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.
 
@@ -29,6 +29,7 @@ One leading model, from Wirth and Scheibenbogen, of how the findings may connect
 | ❌ No clear benefit | Repurposed drugs | Rivaroxaban, colchicine, famotidine-loratadine: small, temporary benefit only | [Wall 2026](https://doi.org/10.1016/S1473-3099(26)00242-2) |
 | ❌ No clear benefit | Low-dose prednisolone | Small short-term benefit in a German trial, below the 'meaningful' bar; B vitamins did nothing | [Gágyor 2026](https://doi.org/10.1016/j.eclinm.2026.104264) |
 | ❌ No clear benefit | Structured care programme | No better function after a year (Charité) | [Peters 2026](https://doi.org/10.1016/j.amjmed.2026.09.013) |
+| ❌ No clear benefit | Marine-oil supplement (SPM) | No better than placebo in a 144-person post-COVID trial | [Carpallo-Porcar 2026](https://doi.org/10.1186/s12906-026-05630-w) |
 | ❌ No clear benefit | Low-dose naltrexone | No benefit over placebo for fatigue in a 160-person post-COVID trial (preprint) | [Naik 2026](https://doi.org/10.64898/2026.10.22.26363582) |
 | ⏳ Being tested in Germany | Bupropion | Post-COVID fatigue, placebo-controlled | [RAPID_ELAPSE](https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-524443-12-00) |
 | ⏳ Being tested in Germany | Immunoadsorption | Antibody-positive patients, Berlin | [IMPACT](https://clinicaltrials.gov/study/NCT07529197); [IA-Surv](https://drks.de/search/en/trial/DRKS00033897) |
@@ -67,11 +68,11 @@ One leading model, from Wirth and Scheibenbogen, of how the findings may connect
 
 - Many patients carry autoantibodies (antibodies that mistakenly target the body’s own receptors) against receptors that control blood vessels and nerves — a similar pattern turns up whether the illness followed an infection or, less commonly, a vaccination. This is the basis of the Scheibenbogen group’s autoimmune model. ([Loebel 2016](https://doi.org/10.1016/j.bbi.2015.09.013); [Sotzny 2018](https://doi.org/10.1016/j.autrev.2018.01.009); [Azcue 2026](https://doi.org/10.1038/s41598-026-49131-9); [Dinser 2026](https://doi.org/10.64898/2026.09.18.26363380))
 - Lab evidence that such antibodies can do harm: patients’ antibodies damaged cells’ energy machinery, and long-COVID antibodies caused symptoms when transferred into mice. ([Liu 2026](https://doi.org/10.1016/j.bbih.2026.101187); [Santos Guedes de Sá 2026](https://doi.org/10.1016/j.cell.2026.04.042))
-- The ‘first-response’ (innate) immune system tends to overreact, and a calcium channel in immune cells (TRPM3) is faulty — a finding confirmed across several labs. ([Che 2025](https://doi.org/10.1038/s44324-025-00079-w); [Sasso 2026](https://doi.org/10.3389/fmed.2025.1703924); [Magawa 2026](https://doi.org/10.1002/eji.70240))
+- In lab tests, ‘first-response’ (innate) immune cells tend to overreact, and several labs found a faulty calcium channel (TRPM3). But not every study finds a difference: routine immune markers in resting blood looked normal after about three years of long COVID. ([Che 2025](https://doi.org/10.1038/s44324-025-00079-w); [Sasso 2026](https://doi.org/10.3389/fmed.2025.1703924); [Magawa 2026](https://doi.org/10.1002/eji.70240); [Humer 2026](https://doi.org/10.1038/s41598-026-73807-x))
 - Filtering antibodies out of the blood (immunoadsorption) lowered antibody levels but did not beat a sham treatment in a German post-COVID trial; another small study was also negative. Two Berlin studies are still following it in antibody-positive patients. ([Stortz 2026](https://doi.org/10.1016/j.lanepe.2026.101744); [Wossidlo 2026](https://doi.org/10.1007/s15010-026-02914-8); [IMPACT](https://clinicaltrials.gov/study/NCT07529197); [IA-Surv](https://drks.de/search/en/trial/DRKS00033897))
 - Wiping out B cells with rituximab failed in a large trial, but targeting the antibody-making plasma cells (daratumumab) helped 6 of 10 patients in a small pilot. Charité plans a placebo-controlled B-cell trial (inebilizumab). ([Fluge 2019](https://doi.org/10.7326/M18-1451); [Fluge 2025](https://doi.org/10.3389/fmed.2025.1607353); [PIONEER_PAIS](https://clinicaltrials.gov/study/NCT07724834))
 
-<sub>Section updated 2026-09-26</sub>
+<sub>Section updated 2026-12-24</sub>
 
 ## Blood vessels & circulation
 
@@ -144,11 +145,11 @@ One leading model, from Wirth and Scheibenbogen, of how the findings may connect
 **There is no approved drug for ME/CFS yet; several ideas show early promise, and several well-run trials were negative.** · _Mixed / contested_
 
 - Early positive signals: the antibody-neutraliser BC007 in a placebo-controlled long-COVID trial and daratumumab in a small pilot. Hyperbaric oxygen helped in a Charité cohort, but placebo-controlled long-COVID trials disagree and some severely ill patients got worse. ([Hohberger 2025](https://doi.org/10.1016/j.eclinm.2025.103358); [Fluge 2025](https://doi.org/10.3389/fmed.2025.1607353); [Kim 2026](https://doi.org/10.1186/s12967-026-08324-6); [Boet 2026](https://doi.org/10.28920/dhm56.4.459-477))
-- Clearly negative or disappointing: rituximab, Paxlovid, temelimab, immunoadsorption vs sham, B vitamins, and drugs that gave only a small, temporary benefit (repurposed drugs; low-dose steroid in a large German trial). ([Fluge 2019](https://doi.org/10.7326/M18-1451); [Baden 2026](https://doi.org/10.1016/S1473-3099(26)00406-8); [Nehme 2026](https://doi.org/10.1016/j.bbi.2026.106892); [Stortz 2026](https://doi.org/10.1016/j.lanepe.2026.101744); [Wall 2026](https://doi.org/10.1016/S1473-3099(26)00242-2); [Gágyor 2026](https://doi.org/10.1016/j.eclinm.2026.104264))
+- Clearly negative or disappointing: rituximab, Paxlovid, temelimab, immunoadsorption vs sham, B vitamins, a marine-oil supplement, and drugs that gave only a small, temporary benefit (repurposed drugs; low-dose steroid in a large German trial). ([Fluge 2019](https://doi.org/10.7326/M18-1451); [Baden 2026](https://doi.org/10.1016/S1473-3099(26)00406-8); [Nehme 2026](https://doi.org/10.1016/j.bbi.2026.106892); [Stortz 2026](https://doi.org/10.1016/j.lanepe.2026.101744); [Wall 2026](https://doi.org/10.1016/S1473-3099(26)00242-2); [Gágyor 2026](https://doi.org/10.1016/j.eclinm.2026.104264); [Carpallo-Porcar 2026](https://doi.org/10.1186/s12906-026-05630-w))
 - Exercise programmes can ease some symptoms but do not improve physical capacity, and patients rate graded exercise as least helpful. Better-organised care alone did not improve function in a Charité trial. ([Zhao 2026](https://doi.org/10.1016/j.jpsychores.2026.112677); [Eckey 2025](https://doi.org/10.1073/pnas.2426874122); [Peters 2026](https://doi.org/10.1016/j.amjmed.2026.09.013))
 - Trials often miss what patients actually rely on: only about 1 in 14 registered post-COVID trials test a patient-prioritised treatment, and few measure PEM as the main outcome. ([Gabriel 2026](https://doi.org/10.21203/rs.3.rs-10851936/v1))
 
-<sub>Section updated 2026-12-16</sub>
+<sub>Section updated 2026-12-24</sub>
 
 ## What to watch in Germany
 

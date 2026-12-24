@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-23",
-  "lastRunAt": "2026-12-23T04:07:11Z",
-  "lastRun": "23 Dec 2026",
-  "nextRun": "Next run ~24 Dec 2026",
+  "generated": "2026-12-24",
+  "lastRunAt": "2026-12-24T04:07:16Z",
+  "lastRun": "24 Dec 2026",
+  "nextRun": "Next run ~25 Dec 2026",
   "studies": [
     {
       "id": "nct07529197",
@@ -55,7 +55,7 @@
         }
       ],
       "firstSeen": "2026-06-25",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-24",
       "lastStatusChange": ""
     },
     {
@@ -114,7 +114,7 @@
         }
       ],
       "firstSeen": "2026-06-27",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-24",
       "lastStatusChange": ""
     },
     {
@@ -213,7 +213,7 @@
         }
       ],
       "firstSeen": "2026-08-15",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-24",
       "lastStatusChange": ""
     },
     {
@@ -251,7 +251,7 @@
       },
       "sites": [],
       "firstSeen": "2026-06-25",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-24",
       "lastStatusChange": ""
     },
     {
@@ -309,7 +309,7 @@
         }
       ],
       "firstSeen": "2026-07-30",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-24",
       "lastStatusChange": ""
     },
     {
@@ -361,7 +361,7 @@
         }
       ],
       "firstSeen": "2026-07-30",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-24",
       "lastStatusChange": ""
     },
     {
@@ -413,11 +413,45 @@
         }
       ],
       "firstSeen": "2026-06-30",
-      "lastChecked": "2026-12-23",
+      "lastChecked": "2026-12-24",
       "lastStatusChange": "2025-09-30"
     }
   ],
   "papers": [
+    {
+      "id": "carpallo-porcar-2026-aracov02-spm-supplement-rct",
+      "title": "Effects of specialized pro-resolving mediators and telerehabilitation on fatigue, dyspnea, and quality of life in post‑COVID‑19 condition: the ARACOV-02 randomized controlled trial",
+      "authors": "Carpallo-Porcar B, Jiménez-Sánchez C, Calvo S, Kolesnyk-Sumskaya E, Aller-Blanco AI, Gómez-Barrera M, Del Corral Beamonte E",
+      "journal": "BMC Complementary Medicine and Therapies",
+      "date": "Oct 2026 (published Oct 5, 2026)",
+      "published": "2026-10-05",
+      "summary": "In a Spanish trial, 144 people with post-COVID took either a marine-oil supplement meant to calm lingering inflammation or a dummy version for 12 weeks, alongside an online rehabilitation programme. The supplement worked no better than the dummy for quality of life or fatigue; both groups improved.",
+      "why": "It is a careful test showing no clear benefit from this type of supplement in post-COVID. Because everyone also did the rehabilitation programme, the trial cannot show why both groups improved, and patients were not selected for ME/CFS.",
+      "link": "https://doi.org/10.1186/s12906-026-05630-w",
+      "researchers": [],
+      "topics": [
+        "treatment"
+      ],
+      "firstSeen": "2026-12-24",
+      "isNew": true
+    },
+    {
+      "id": "humer-2026-immune-profiles-prolonged-longcovid",
+      "title": "No detectable differences in peripheral blood immune profiles between patients with prolonged severe long COVID and convalescent controls",
+      "authors": "Humer B, Berentschot JC, van Helden-Meeuwsen CG, Lam W, Defesche T, Boly CA, Versnel MA, Hellemons ME, Dik WA",
+      "journal": "Scientific Reports",
+      "date": "Sep 2026 (published Sep 29, 2026)",
+      "published": "2026-09-29",
+      "summary": "Dutch researchers compared the blood of 52 people who had been ill with long COVID for about three years with that of 52 people who had fully recovered from COVID. Immune cells, inflammation signals and immune gene activity looked the same in both groups, and did not track how ill people were.",
+      "why": "It suggests that standard immune blood tests will not reveal long-lasting long COVID, even in patients who crash after activity. The blood was taken at rest, so problems that only appear after exertion, or in body tissue, could still be missed.",
+      "link": "https://doi.org/10.1038/s41598-026-73807-x",
+      "researchers": [],
+      "topics": [
+        "immune"
+      ],
+      "firstSeen": "2026-12-24",
+      "isNew": true
+    },
     {
       "id": "seibert-2026-vwf-adamts13-postcovid",
       "title": "No Evidence of Persisting vWF-ADAMTS13 Dysregulation in Post-COVID",
@@ -433,7 +467,7 @@
         "vessels"
       ],
       "firstSeen": "2026-12-23",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "seton-2026-photobiomodulation-feasibility-mecfs",
@@ -4636,8 +4670,8 @@
     }
   ],
   "overview": {
-    "updated": "2026-12-23",
-    "reviewed": "2026-12-23",
+    "updated": "2026-12-24",
+    "reviewed": "2026-12-24",
     "intro": "A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.",
     "model": {
       "title": "How the pieces may fit together",
@@ -4893,6 +4927,20 @@
             "label": "Peters 2026",
             "title": "Evaluation of an Integrated Multidisciplinary Care Model for Myalgic Encephalomyelitis/Chronic Fatigue Syndrome: A Prospective, Open-label, Non-randomized Controlled Intervention Study",
             "link": "https://doi.org/10.1016/j.amjmed.2026.09.013"
+          }
+        ]
+      },
+      {
+        "name": "Marine-oil supplement (SPM)",
+        "result": "negative",
+        "note": "No better than placebo in a 144-person post-COVID trial",
+        "refs": [
+          {
+            "kind": "paper",
+            "id": "carpallo-porcar-2026-aracov02-spm-supplement-rct",
+            "label": "Carpallo-Porcar 2026",
+            "title": "Effects of specialized pro-resolving mediators and telerehabilitation on fatigue, dyspnea, and quality of life in post‑COVID‑19 condition: the ARACOV-02 randomized controlled trial",
+            "link": "https://doi.org/10.1186/s12906-026-05630-w"
           }
         ]
       },
@@ -5217,8 +5265,8 @@
         "takeaway": "The immune system is clearly involved, and ‘self-attacking’ antibodies are a leading theory — but removing them has so far given mixed results.",
         "confidence": "contested",
         "confidenceLabel": "Mixed / contested",
-        "updated": "2026-09-26",
-        "paperCount": 64,
+        "updated": "2026-12-24",
+        "paperCount": 65,
         "points": [
           {
             "text": "Many patients carry autoantibodies (antibodies that mistakenly target the body’s own receptors) against receptors that control blood vessels and nerves — a similar pattern turns up whether the illness followed an infection or, less commonly, a vaccination. This is the basis of the Scheibenbogen group’s autoimmune model.",
@@ -5273,7 +5321,7 @@
             ]
           },
           {
-            "text": "The ‘first-response’ (innate) immune system tends to overreact, and a calcium channel in immune cells (TRPM3) is faulty — a finding confirmed across several labs.",
+            "text": "In lab tests, ‘first-response’ (innate) immune cells tend to overreact, and several labs found a faulty calcium channel (TRPM3). But not every study finds a difference: routine immune markers in resting blood looked normal after about three years of long COVID.",
             "refs": [
               {
                 "kind": "paper",
@@ -5295,6 +5343,13 @@
                 "label": "Magawa 2026",
                 "title": "Altered TRPM3-Dependent Cytosolic and Mitochondrial Calcium Influx in Natural Killer Cells of Post-COVID-19 Condition Patients",
                 "link": "https://doi.org/10.1002/eji.70240"
+              },
+              {
+                "kind": "paper",
+                "id": "humer-2026-immune-profiles-prolonged-longcovid",
+                "label": "Humer 2026",
+                "title": "No detectable differences in peripheral blood immune profiles between patients with prolonged severe long COVID and convalescent controls",
+                "link": "https://doi.org/10.1038/s41598-026-73807-x"
               }
             ]
           },
@@ -5944,8 +5999,8 @@
         "takeaway": "There is no approved drug for ME/CFS yet; several ideas show early promise, and several well-run trials were negative.",
         "confidence": "contested",
         "confidenceLabel": "Mixed / contested",
-        "updated": "2026-12-16",
-        "paperCount": 49,
+        "updated": "2026-12-24",
+        "paperCount": 50,
         "points": [
           {
             "text": "Early positive signals: the antibody-neutraliser BC007 in a placebo-controlled long-COVID trial and daratumumab in a small pilot. Hyperbaric oxygen helped in a Charité cohort, but placebo-controlled long-COVID trials disagree and some severely ill patients got worse.",
@@ -5981,7 +6036,7 @@
             ]
           },
           {
-            "text": "Clearly negative or disappointing: rituximab, Paxlovid, temelimab, immunoadsorption vs sham, B vitamins, and drugs that gave only a small, temporary benefit (repurposed drugs; low-dose steroid in a large German trial).",
+            "text": "Clearly negative or disappointing: rituximab, Paxlovid, temelimab, immunoadsorption vs sham, B vitamins, a marine-oil supplement, and drugs that gave only a small, temporary benefit (repurposed drugs; low-dose steroid in a large German trial).",
             "refs": [
               {
                 "kind": "paper",
@@ -6024,6 +6079,13 @@
                 "label": "Gágyor 2026",
                 "title": "Low-dose prednisolone and B vitamins for post-COVID-19 syndrome in Germany: the PreVitaCOV randomised clinical trial",
                 "link": "https://doi.org/10.1016/j.eclinm.2026.104264"
+              },
+              {
+                "kind": "paper",
+                "id": "carpallo-porcar-2026-aracov02-spm-supplement-rct",
+                "label": "Carpallo-Porcar 2026",
+                "title": "Effects of specialized pro-resolving mediators and telerehabilitation on fatigue, dyspnea, and quality of life in post‑COVID‑19 condition: the ARACOV-02 randomized controlled trial",
+                "link": "https://doi.org/10.1186/s12906-026-05630-w"
               }
             ]
           },
