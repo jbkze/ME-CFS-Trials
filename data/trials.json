@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "description": "Authoritative state of known ME/CFS drug trials in Germany. Updated by the routine in ROUTINE.md. The first run after setup will (correctly) flag every relevant trial it finds as 'new', because this baseline starts empty. Do not hand-fabricate entries — only add trials confirmed from a registry or institutional source during a check.",
-  "last_check": "2026-12-24",
-  "last_run_at": "2026-12-24T04:07:16Z",
+  "last_check": "2026-12-25",
+  "last_run_at": "2026-12-25T04:07:43Z",
   "trials": [
     {
       "id": "nct07529197",
@@ -61,7 +61,7 @@
         "https://cfc.charite.de/en/clinical_research/nksg/trial_ria/"
       ],
       "first_seen": "2026-06-25",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_status_change": null,
       "status_history": [
         {
@@ -123,7 +123,7 @@
         "https://thesicktimes.org/2026/05/14/breaking-the-vicious-cycle-how-two-german-scientists-seek-to-solve-me/"
       ],
       "first_seen": "2026-06-25",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_status_change": null,
       "status_history": [
         {
@@ -203,7 +203,7 @@
         "https://drks.de/search/en/trial/DRKS00033897"
       ],
       "first_seen": "2026-06-27",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_status_change": null,
       "status_history": [
         {
@@ -278,7 +278,7 @@
         "https://aktuelles.uni-frankfurt.de/en/forschung/post-covid-syndrom-bmbf-gefoerderte-medikamentenstudie-startet/"
       ],
       "first_seen": "2026-06-30",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_status_change": "2025-09-30",
       "status_history": [
         {
@@ -408,7 +408,7 @@
         "https://www.netzwerk-universitaetsmedizin.de/patientinnen/laufende-studien"
       ],
       "first_seen": "2026-08-15",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_status_change": null,
       "status_history": [
         {
@@ -487,7 +487,7 @@
         "https://cfc.charite.de/en/clinical_research/nksg/"
       ],
       "first_seen": "2026-07-30",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_status_change": null,
       "status_history": [
         {
@@ -507,9 +507,9 @@
     },
     {
       "id": "nct07714213",
-      "name": "Prospective, Randomized, Double-blind, Placebo-controlled Phase 2b Trial of Low-dose Aripiprazole in Patients With Neuropsychiatric Impairment in Post-acute Infectious Syndrome (PAIS)",
-      "acronym": "PAISE-AriSE",
-      "plain_summary": "Tests whether a very low dose of aripiprazole (1 mg), a drug acting on dopamine and serotonin, eases brain-related symptoms and fatigue after an infection, compared with a placebo.",
+      "name": "Prospective, Randomized, Double-blind, Placebo-controlled Phase 2a Trial of Low-dose Aripiprazole in Patients With Neuropsychiatric Impairment in Post-acute Infectious Syndrome (PAIS) Including Post-COVID-19 Condition (PCC)",
+      "acronym": "PAIS-AriSE",
+      "plain_summary": "Tests whether a very low dose of aripiprazole (1 mg), a drug acting on dopamine and serotonin, eases fatigue and brain-related symptoms after an infection. Everyone gets both the drug and a placebo, one after the other. Cleared to start in Germany in December 2026, but not yet open to patients.",
       "key_requirement": "Brain-related symptoms for 3+ months after an infection",
       "status": "not_yet_recruiting",
       "open_for_enrollment": false,
@@ -534,7 +534,7 @@
         ]
       },
       "condition": "Post-acute infection syndrome (PAIS) / Long COVID with neuropsychiatric symptoms and fatigue; ME/CFS assessed as a secondary subgroup (not required for enrollment)",
-      "phase": "Phase 2b",
+      "phase": "Phase 2a",
       "eligibility": {
         "summary": "Adults ≥18 with confirmed/suspected prior infection and PAIS/post-COVID-19 condition symptoms ≥3 months, self-reported neuropsychiatric symptoms at screening, Bell Disability Scale ≥30 (excluded if <30).",
         "key_inclusion": [
@@ -544,9 +544,11 @@
         ],
         "key_exclusion": [
           "Bell Disability Scale <30",
-          "Prior chronic neuroimmunological or neurodegenerative disease",
-          "Severe psychiatric disease within the last 10 years",
-          "Concomitant antipsychotic medication"
+          "Prior chronic neuroimmunological or neurodegenerative disease, or epilepsy",
+          "Severe psychiatric disease within the last 5 years (EU register; ClinicalTrials.gov still says 10)",
+          "Concomitant antipsychotic medication",
+          "Certain heart, stroke or clotting conditions, or a prolonged QT interval (a heart-rhythm measure)",
+          "Certain interacting medicines (e.g. methylphenidate, fluoxetine, paroxetine, ritonavir)"
         ],
         "age": "≥18",
         "sex": "All"
@@ -556,9 +558,11 @@
         "id": "NCT07714213",
         "url": "https://clinicaltrials.gov/study/NCT07714213"
       },
-      "links": [],
+      "links": [
+        "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2026-527654-39-00"
+      ],
       "first_seen": "2026-07-30",
-      "last_checked": "2026-12-24",
+      "last_checked": "2026-12-25",
       "last_status_change": null,
       "status_history": [
         {
@@ -566,7 +570,9 @@
           "status": "not_yet_recruiting"
         }
       ],
-      "flags": [],
+      "flags": [
+        "details_changed"
+      ],
       "relevance": {
         "me_cfs": true,
         "germany": true,
@@ -574,7 +580,7 @@
         "drug_study": true,
         "wirth_or_scheibenbogen": false
       },
-      "notes": "Included per the post-COVID triage rule in sources/search-sources.md: drug intervention + eligibility gated on a Bell Disability Scale cutoff (≥30) capturing the ME/CFS-overlapping fatigue/functional-impairment phenotype, even though enrollment doesn't require a formal ME/CFS diagnosis or Canadian Consensus Criteria (ME/CFS is assessed as a secondary subgroup). Likely — but not certainly — the registered form of the previously-tracked 'PAIS-AriLis' Medscape lead (planned aripiprazole + lisdexamfetamine combination for neuropsychiatric PAIS): the registered design here is aripiprazole monotherapy, so treat as a probable but unconfirmed 1:1 continuation of that lead. First posted on ClinicalTrials.gov 2026-07-20, confirmed via ClinicalTrials.gov API v2 on 2026-07-30. PI Christiana Franke is a Charité neurologist, not part of the Scheibenbogen Fatigue Centrum/NKSG team — priority set to normal, not flagged wirth_or_scheibenbogen. Re-confirmed unchanged (NOT_YET_RECRUITING, lastUpdatePostDate 2026-07-20, estimated start 2026-10-01) via ClinicalTrials.gov API v2 on 2026-09-09. Re-confirmed unchanged (NOT_YET_RECRUITING, status verified 2026-07, last update posted 2026-07-20, enrollment 138 estimated) via ClinicalTrials.gov API v2 on 2026-09-12. Re-confirmed unchanged (NOT_YET_RECRUITING) via ClinicalTrials.gov API v2 on 2026-09-14. Re-confirmed unchanged (NOT_YET_RECRUITING, status verified 2026-07, last update posted 2026-07-20, estimated start 2026-10-01) via ClinicalTrials.gov API v2 on 2026-09-15. Re-confirmed unchanged (NOT_YET_RECRUITING, lastUpdatePostDate 2026-07-20, estimated start 2026-10-01) via ClinicalTrials.gov API v2 on 2026-09-16. Re-confirmed unchanged (NOT_YET_RECRUITING, status verified 2026-07, last update posted 2026-07-20, estimated start 2026-10-01, enrollment 138 estimated) via ClinicalTrials.gov API v2 on 2026-09-17. Re-confirmed unchanged (NOT_YET_RECRUITING, status verified 2026-07, last update posted 2026-07-20, estimated start 2026-10-01, enrollment 138 estimated) via ClinicalTrials.gov API v2 on 2026-09-18. Re-confirmed unchanged (NOT_YET_RECRUITING, statusVerifiedDate 2026-07, lastUpdatePost 2026-07-20, estimated enrollment 138, estimated start 2026-10-01, single site Charité Berlin; registry phase label internally inconsistent — title says Phase 2a, design/description says Phase 2b crossover) via ClinicalTrials.gov API v2 on 2026-09-19. Re-confirmed unchanged (NOT_YET_RECRUITING, statusVerifiedDate 2026-07, lastUpdatePostDate 2026-07-20 ACTUAL, startDate 2026-10-01 ESTIMATED, primaryCompletionDate 2028-05-15, completionDate 2028-12-31, enrollment 138 ESTIMATED) via ClinicalTrials.gov API v2 on 2026-09-20. Re-confirmed unchanged (NOT_YET_RECRUITING, statusVerifiedDate 2026-07, lastUpdatePostDate 2026-07-20, startDate 2026-10-01 ESTIMATED, primaryCompletionDate 2028-05-15, completionDate 2028-12-31, enrollment 138 ESTIMATED, single site Charité Berlin) via ClinicalTrials.gov API v2 on 2026-09-21. Re-confirmed unchanged (NOT_YET_RECRUITING, statusVerifiedDate 2026-07, lastUpdatePostDate 2026-07-20, startDate 2026-10-01 ESTIMATED, primaryCompletionDate 2028-05-15, completionDate 2028-12-31, enrollment 138 ESTIMATED, single site Charité Berlin) via ClinicalTrials.gov API v2 on 2026-09-22. Re-confirmed unchanged (NOT_YET_RECRUITING, statusVerifiedDate 2026-07, lastUpdatePostDate 2026-07-20, estimated start 2026-10-01, enrollment ~138 ESTIMATED, single site Charité Berlin) via ClinicalTrials.gov API v2 on 2026-09-23. Re-confirmed unchanged (NOT_YET_RECRUITING, lastUpdate 2026-07-20, estimated start 2026-10-01, Charité Berlin site listed) via ClinicalTrials.gov on 2026-09-24. Re-confirmed unchanged (NOT_YET_RECRUITING, lastUpdatePostDate 2026-07-20, estimated start 2026-10-01, enrollment 138 estimated, single site Charité Berlin) via ClinicalTrials.gov API v2 on 2026-09-25. Re-confirmed unchanged (NOT_YET_RECRUITING, lastUpdatePostDate 2026-07-20, estimated start 2026-10-01, enrollment 138 estimated, single site Charité Berlin) via ClinicalTrials.gov API v2 on 2026-09-26. Re-confirmed unchanged (NOT_YET_RECRUITING, lastUpdatePostDate 2026-07-20, estimated start 2026-10-01, enrollment 138 estimated, single site Charité Berlin) via ClinicalTrials.gov API v2 on 2026-09-27."
+      "notes": "Included per the post-COVID triage rule in sources/search-sources.md: drug intervention + eligibility gated on a Bell Disability Scale cutoff (≥30) capturing the ME/CFS-overlapping fatigue/functional-impairment phenotype, even though enrollment doesn't require a formal ME/CFS diagnosis or Canadian Consensus Criteria (ME/CFS is assessed as a secondary subgroup). Likely — but not certainly — the registered form of the previously-tracked 'PAIS-AriLis' Medscape lead (planned aripiprazole + lisdexamfetamine combination for neuropsychiatric PAIS): the registered design here is aripiprazole monotherapy, so treat as a probable but unconfirmed 1:1 continuation of that lead. First posted on ClinicalTrials.gov 2026-07-20, confirmed via ClinicalTrials.gov API v2 on 2026-07-30. PI Christiana Franke is a Charité neurologist, not part of the Scheibenbogen Fatigue Centrum/NKSG team — priority set to normal, not flagged wirth_or_scheibenbogen. Re-confirmed unchanged (NOT_YET_RECRUITING, lastUpdatePostDate 2026-07-20, estimated start 2026-10-01) via ClinicalTrials.gov API v2 on 2026-09-09. Re-confirmed unchanged (NOT_YET_RECRUITING, status verified 2026-07, last update posted 2026-07-20, enrollment 138 estimated) via ClinicalTrials.gov API v2 on 2026-09-12. Re-confirmed unchanged (NOT_YET_RECRUITING) via ClinicalTrials.gov API v2 on 2026-09-14. Re-confirmed unchanged (NOT_YET_RECRUITING, status verified 2026-07, last update posted 2026-07-20, estimated start 2026-10-01) via ClinicalTrials.gov API v2 on 2026-09-15. Re-confirmed unchanged (NOT_YET_RECRUITING, lastUpdatePostDate 2026-07-20, estimated start 2026-10-01) via ClinicalTrials.gov API v2 on 2026-09-16. Re-confirmed unchanged (NOT_YET_RECRUITING, status verified 2026-07, last update posted 2026-07-20, estimated start 2026-10-01, enrollment 138 estimated) via ClinicalTrials.gov API v2 on 2026-09-17. Re-confirmed unchanged (NOT_YET_RECRUITING, status verified 2026-07, last update posted 2026-07-20, estimated start 2026-10-01, enrollment 138 estimated) via ClinicalTrials.gov API v2 on 2026-09-18. Re-confirmed unchanged (NOT_YET_RECRUITING, statusVerifiedDate 2026-07, lastUpdatePost 2026-07-20, estimated enrollment 138, estimated start 2026-10-01, single site Charité Berlin; registry phase label internally inconsistent — title says Phase 2a, design/description says Phase 2b crossover) via ClinicalTrials.gov API v2 on 2026-09-19. Re-confirmed unchanged (NOT_YET_RECRUITING, statusVerifiedDate 2026-07, lastUpdatePostDate 2026-07-20 ACTUAL, startDate 2026-10-01 ESTIMATED, primaryCompletionDate 2028-05-15, completionDate 2028-12-31, enrollment 138 ESTIMATED) via ClinicalTrials.gov API v2 on 2026-09-20. Re-confirmed unchanged (NOT_YET_RECRUITING, statusVerifiedDate 2026-07, lastUpdatePostDate 2026-07-20, startDate 2026-10-01 ESTIMATED, primaryCompletionDate 2028-05-15, completionDate 2028-12-31, enrollment 138 ESTIMATED, single site Charité Berlin) via ClinicalTrials.gov API v2 on 2026-09-21. Re-confirmed unchanged (NOT_YET_RECRUITING, statusVerifiedDate 2026-07, lastUpdatePostDate 2026-07-20, startDate 2026-10-01 ESTIMATED, primaryCompletionDate 2028-05-15, completionDate 2028-12-31, enrollment 138 ESTIMATED, single site Charité Berlin) via ClinicalTrials.gov API v2 on 2026-09-22. Re-confirmed unchanged (NOT_YET_RECRUITING, statusVerifiedDate 2026-07, lastUpdatePostDate 2026-07-20, estimated start 2026-10-01, enrollment ~138 ESTIMATED, single site Charité Berlin) via ClinicalTrials.gov API v2 on 2026-09-23. Re-confirmed unchanged (NOT_YET_RECRUITING, lastUpdate 2026-07-20, estimated start 2026-10-01, Charité Berlin site listed) via ClinicalTrials.gov on 2026-09-24. Re-confirmed unchanged (NOT_YET_RECRUITING, lastUpdatePostDate 2026-07-20, estimated start 2026-10-01, enrollment 138 estimated, single site Charité Berlin) via ClinicalTrials.gov API v2 on 2026-09-25. Re-confirmed unchanged (NOT_YET_RECRUITING, lastUpdatePostDate 2026-07-20, estimated start 2026-10-01, enrollment 138 estimated, single site Charité Berlin) via ClinicalTrials.gov API v2 on 2026-09-26. Re-confirmed unchanged (NOT_YET_RECRUITING, lastUpdatePostDate 2026-07-20, estimated start 2026-10-01, enrollment 138 estimated, single site Charité Berlin) via ClinicalTrials.gov API v2 on 2026-09-27. 2026-12-25: authorised in Germany on 2026-12-22 under EU trial number 2026-527654-39-00 (CTIS record cites NCT07714213; published 2026-12-23). CTIS: public status code 2 (authorised, no start-of-trial or start-of-recruitment event), estimated recruitment start 2026-12-31, estimated end 2028-06-30, 138 participants, single site Charité Berlin, sponsor Charité. Primary endpoint: improvement of ≥3 points on the Chalder Fatigue Questionnaire; ME/CFS subgroup is a secondary endpoint. ClinicalTrials.gov unchanged since 2026-07-20 (still NOT_YET_RECRUITING, start 2026-10-01), so status kept as not_yet_recruiting. Corrected phase (2b → 2a) and acronym to match both registers' titles."
     }
   ]
 }

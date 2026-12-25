@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-24",
-  "lastRunAt": "2026-12-24T04:07:16Z",
-  "lastRun": "24 Dec 2026",
-  "nextRun": "Next run ~25 Dec 2026",
+  "generated": "2026-12-25",
+  "lastRunAt": "2026-12-25T04:07:43Z",
+  "lastRun": "25 Dec 2026",
+  "nextRun": "Next run ~26 Dec 2026",
   "studies": [
     {
       "id": "nct07529197",
@@ -55,7 +55,7 @@
         }
       ],
       "firstSeen": "2026-06-25",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "lastStatusChange": ""
     },
     {
@@ -114,7 +114,7 @@
         }
       ],
       "firstSeen": "2026-06-27",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "lastStatusChange": ""
     },
     {
@@ -213,7 +213,7 @@
         }
       ],
       "firstSeen": "2026-08-15",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "lastStatusChange": ""
     },
     {
@@ -251,7 +251,7 @@
       },
       "sites": [],
       "firstSeen": "2026-06-25",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "lastStatusChange": ""
     },
     {
@@ -309,15 +309,15 @@
         }
       ],
       "firstSeen": "2026-07-30",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "lastStatusChange": ""
     },
     {
       "id": "nct07714213",
-      "title": "PAISE-AriSE — Prospective, Randomized, Double-blind, Placebo-controlled Phase 2b Trial of Low-dose Aripiprazole in Patients With Neuropsychiatric Impairment in Post-acute Infectious Syndrome (PAIS)",
-      "shortTitle": "PAISE-AriSE",
-      "officialTitle": "Prospective, Randomized, Double-blind, Placebo-controlled Phase 2b Trial of Low-dose Aripiprazole in Patients With Neuropsychiatric Impairment in Post-acute Infectious Syndrome (PAIS)",
-      "plainSummary": "Tests whether a very low dose of aripiprazole (1 mg), a drug acting on dopamine and serotonin, eases brain-related symptoms and fatigue after an infection, compared with a placebo.",
+      "title": "PAIS-AriSE — Prospective, Randomized, Double-blind, Placebo-controlled Phase 2a Trial of Low-dose Aripiprazole in Patients With Neuropsychiatric Impairment in Post-acute Infectious Syndrome (PAIS) Including Post-COVID-19 Condition (PCC)",
+      "shortTitle": "PAIS-AriSE",
+      "officialTitle": "Prospective, Randomized, Double-blind, Placebo-controlled Phase 2a Trial of Low-dose Aripiprazole in Patients With Neuropsychiatric Impairment in Post-acute Infectious Syndrome (PAIS) Including Post-COVID-19 Condition (PCC)",
+      "plainSummary": "Tests whether a very low dose of aripiprazole (1 mg), a drug acting on dopamine and serotonin, eases fatigue and brain-related symptoms after an infection. Everyone gets both the drug and a placebo, one after the other. Cleared to start in Germany in December 2026, but not yet open to patients.",
       "keyRequirement": "Brain-related symptoms for 3+ months after an infection",
       "cities": [
         "Berlin"
@@ -329,13 +329,13 @@
       "link": "https://clinicaltrials.gov/study/NCT07714213",
       "registry": "ClinicalTrials.gov NCT07714213",
       "isNew": false,
-      "change": null,
+      "change": "Updated",
       "priority": "normal",
       "researchers": [],
       "intervention": "Low-dose aripiprazole",
       "interventionType": "drug",
       "mechanism": "Dopamine D2/serotonin 5-HT1A partial agonist, used off-label at low dose in prior retrospective ME/CFS case series; 1 mg tablet every other day for 2 weeks, then once daily for 6 weeks per treatment period, vs placebo.",
-      "phase": "Phase 2b",
+      "phase": "Phase 2a",
       "condition": "Post-acute infection syndrome (PAIS) / Long COVID with neuropsychiatric symptoms and fatigue; ME/CFS assessed as a secondary subgroup (not required for enrollment)",
       "pi": "PD Dr. Christiana Franke, MD",
       "sponsor": "Charité - Universitätsmedizin Berlin",
@@ -349,9 +349,11 @@
         ],
         "exclusion": [
           "Bell Disability Scale <30",
-          "Prior chronic neuroimmunological or neurodegenerative disease",
-          "Severe psychiatric disease within the last 10 years",
-          "Concomitant antipsychotic medication"
+          "Prior chronic neuroimmunological or neurodegenerative disease, or epilepsy",
+          "Severe psychiatric disease within the last 5 years (EU register; ClinicalTrials.gov still says 10)",
+          "Concomitant antipsychotic medication",
+          "Certain heart, stroke or clotting conditions, or a prolonged QT interval (a heart-rhythm measure)",
+          "Certain interacting medicines (e.g. methylphenidate, fluoxetine, paroxetine, ritonavir)"
         ]
       },
       "sites": [
@@ -361,7 +363,7 @@
         }
       ],
       "firstSeen": "2026-07-30",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "lastStatusChange": ""
     },
     {
@@ -413,45 +415,11 @@
         }
       ],
       "firstSeen": "2026-06-30",
-      "lastChecked": "2026-12-24",
+      "lastChecked": "2026-12-25",
       "lastStatusChange": "2025-09-30"
     }
   ],
   "papers": [
-    {
-      "id": "carpallo-porcar-2026-aracov02-spm-supplement-rct",
-      "title": "Effects of specialized pro-resolving mediators and telerehabilitation on fatigue, dyspnea, and quality of life in post‑COVID‑19 condition: the ARACOV-02 randomized controlled trial",
-      "authors": "Carpallo-Porcar B, Jiménez-Sánchez C, Calvo S, Kolesnyk-Sumskaya E, Aller-Blanco AI, Gómez-Barrera M, Del Corral Beamonte E",
-      "journal": "BMC Complementary Medicine and Therapies",
-      "date": "Oct 2026 (published Oct 5, 2026)",
-      "published": "2026-10-05",
-      "summary": "In a Spanish trial, 144 people with post-COVID took either a marine-oil supplement meant to calm lingering inflammation or a dummy version for 12 weeks, alongside an online rehabilitation programme. The supplement worked no better than the dummy for quality of life or fatigue; both groups improved.",
-      "why": "It is a careful test showing no clear benefit from this type of supplement in post-COVID. Because everyone also did the rehabilitation programme, the trial cannot show why both groups improved, and patients were not selected for ME/CFS.",
-      "link": "https://doi.org/10.1186/s12906-026-05630-w",
-      "researchers": [],
-      "topics": [
-        "treatment"
-      ],
-      "firstSeen": "2026-12-24",
-      "isNew": true
-    },
-    {
-      "id": "humer-2026-immune-profiles-prolonged-longcovid",
-      "title": "No detectable differences in peripheral blood immune profiles between patients with prolonged severe long COVID and convalescent controls",
-      "authors": "Humer B, Berentschot JC, van Helden-Meeuwsen CG, Lam W, Defesche T, Boly CA, Versnel MA, Hellemons ME, Dik WA",
-      "journal": "Scientific Reports",
-      "date": "Sep 2026 (published Sep 29, 2026)",
-      "published": "2026-09-29",
-      "summary": "Dutch researchers compared the blood of 52 people who had been ill with long COVID for about three years with that of 52 people who had fully recovered from COVID. Immune cells, inflammation signals and immune gene activity looked the same in both groups, and did not track how ill people were.",
-      "why": "It suggests that standard immune blood tests will not reveal long-lasting long COVID, even in patients who crash after activity. The blood was taken at rest, so problems that only appear after exertion, or in body tissue, could still be missed.",
-      "link": "https://doi.org/10.1038/s41598-026-73807-x",
-      "researchers": [],
-      "topics": [
-        "immune"
-      ],
-      "firstSeen": "2026-12-24",
-      "isNew": true
-    },
     {
       "id": "seibert-2026-vwf-adamts13-postcovid",
       "title": "No Evidence of Persisting vWF-ADAMTS13 Dysregulation in Post-COVID",
@@ -987,6 +955,40 @@
         "treatment"
       ],
       "firstSeen": "2026-11-16",
+      "isNew": false
+    },
+    {
+      "id": "carpallo-porcar-2026-aracov02-spm-supplement-rct",
+      "title": "Effects of specialized pro-resolving mediators and telerehabilitation on fatigue, dyspnea, and quality of life in post‑COVID‑19 condition: the ARACOV-02 randomized controlled trial",
+      "authors": "Carpallo-Porcar B, Jiménez-Sánchez C, Calvo S, Kolesnyk-Sumskaya E, Aller-Blanco AI, Gómez-Barrera M, Del Corral Beamonte E",
+      "journal": "BMC Complementary Medicine and Therapies",
+      "date": "Oct 2026 (published Oct 5, 2026)",
+      "published": "2026-10-05",
+      "summary": "In a Spanish trial, 144 people with post-COVID took either a marine-oil supplement meant to calm lingering inflammation or a dummy version for 12 weeks, alongside an online rehabilitation programme. The supplement worked no better than the dummy for quality of life or fatigue; both groups improved.",
+      "why": "It is a careful test showing no clear benefit from this type of supplement in post-COVID. Because everyone also did the rehabilitation programme, the trial cannot show why both groups improved, and patients were not selected for ME/CFS.",
+      "link": "https://doi.org/10.1186/s12906-026-05630-w",
+      "researchers": [],
+      "topics": [
+        "treatment"
+      ],
+      "firstSeen": "2026-12-24",
+      "isNew": false
+    },
+    {
+      "id": "humer-2026-immune-profiles-prolonged-longcovid",
+      "title": "No detectable differences in peripheral blood immune profiles between patients with prolonged severe long COVID and convalescent controls",
+      "authors": "Humer B, Berentschot JC, van Helden-Meeuwsen CG, Lam W, Defesche T, Boly CA, Versnel MA, Hellemons ME, Dik WA",
+      "journal": "Scientific Reports",
+      "date": "Sep 2026 (published Sep 29, 2026)",
+      "published": "2026-09-29",
+      "summary": "Dutch researchers compared the blood of 52 people who had been ill with long COVID for about three years with that of 52 people who had fully recovered from COVID. Immune cells, inflammation signals and immune gene activity looked the same in both groups, and did not track how ill people were.",
+      "why": "It suggests that standard immune blood tests will not reveal long-lasting long COVID, even in patients who crash after activity. The blood was taken at rest, so problems that only appear after exertion, or in body tissue, could still be missed.",
+      "link": "https://doi.org/10.1038/s41598-026-73807-x",
+      "researchers": [],
+      "topics": [
+        "immune"
+      ],
+      "firstSeen": "2026-12-24",
       "isNew": false
     },
     {
@@ -4670,8 +4672,8 @@
     }
   ],
   "overview": {
-    "updated": "2026-12-24",
-    "reviewed": "2026-12-24",
+    "updated": "2026-12-25",
+    "reviewed": "2026-12-25",
     "intro": "A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.",
     "model": {
       "title": "How the pieces may fit together",
@@ -5004,13 +5006,13 @@
       {
         "name": "Low-dose aripiprazole",
         "result": "testing",
-        "note": "Placebo-controlled Charité trial planned; a US chart review hinted at better daily function",
+        "note": "Placebo-controlled Charité trial cleared to start, not yet open; a US chart review hinted at better daily function",
         "refs": [
           {
             "kind": "trial",
             "id": "nct07714213",
-            "label": "PAISE-AriSE",
-            "title": "Prospective, Randomized, Double-blind, Placebo-controlled Phase 2b Trial of Low-dose Aripiprazole in Patients With Neuropsychiatric Impairment in Post-acute Infectious Syndrome (PAIS)",
+            "label": "PAIS-AriSE",
+            "title": "Prospective, Randomized, Double-blind, Placebo-controlled Phase 2a Trial of Low-dose Aripiprazole in Patients With Neuropsychiatric Impairment in Post-acute Infectious Syndrome (PAIS) Including Post-COVID-19 Condition (PCC)",
             "link": "https://clinicaltrials.gov/study/NCT07714213",
             "status": "soon",
             "statusLabel": "Planned"
@@ -6136,7 +6138,7 @@
         "takeaway": "Several German drug studies are open or planned — the Studies tab has eligibility details.",
         "confidence": "",
         "confidenceLabel": "",
-        "updated": "2026-09-23",
+        "updated": "2026-12-25",
         "paperCount": 0,
         "points": [
           {
@@ -6172,7 +6174,7 @@
             ]
           },
           {
-            "text": "Planned at Charité: B-cell therapy with inebilizumab for patients who responded to immunoadsorption and then relapsed, and low-dose aripiprazole.",
+            "text": "Planned at Charité: low-dose aripiprazole, which was cleared to start in December 2026 but is not yet open, and B-cell therapy with inebilizumab for patients who responded to immunoadsorption and then relapsed.",
             "refs": [
               {
                 "kind": "trial",
@@ -6186,8 +6188,8 @@
               {
                 "kind": "trial",
                 "id": "nct07714213",
-                "label": "PAISE-AriSE",
-                "title": "Prospective, Randomized, Double-blind, Placebo-controlled Phase 2b Trial of Low-dose Aripiprazole in Patients With Neuropsychiatric Impairment in Post-acute Infectious Syndrome (PAIS)",
+                "label": "PAIS-AriSE",
+                "title": "Prospective, Randomized, Double-blind, Placebo-controlled Phase 2a Trial of Low-dose Aripiprazole in Patients With Neuropsychiatric Impairment in Post-acute Infectious Syndrome (PAIS) Including Post-COVID-19 Condition (PCC)",
                 "link": "https://clinicaltrials.gov/study/NCT07714213",
                 "status": "soon",
                 "statusLabel": "Planned"
