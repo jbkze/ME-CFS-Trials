@@ -110,6 +110,14 @@ Status vocabulary to record is defined in `../ROUTINE.md`. "Open for enrollment"
     found as of 2026-09-25 — grant-announcement page only, not acceptable as
     sole source per ROUTINE.md. Check each run for registration or a Charité
     subpage; also note it is observational, not yet confirmed as interventional.
+  - **Watch item (unpublished result): IA-PACS-CFS** (NCT05710770, completed) —
+    Charité's sham-controlled immunoadsorption trial in ME/CFS (44 vs 22). A slide
+    marked "first preliminary results" in Scheibenbogen's 2026 conference deck says
+    the primary endpoint was **not met** (no significant difference in Chalder
+    Fatigue Scale 60 days after treatment; subgroup analyses pending):
+    https://mecfs-research.org/wp-content/uploads/2026/06/47_Carmen-Scheibenbogen_Presentation_Conference-2026_DE.pdf
+    (slide 11). No paper or preprint found as of 2026-12-29. Add to
+    `data/papers.json` and the treatment board only once published.
 
 ---
 

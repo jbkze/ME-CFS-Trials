@@ -1,8 +1,26 @@
 {
   "schema_version": 1,
   "description": "Companion to trials.json: notable ME/CFS research papers (pathomechanism, biomarkers, drug targets, treatment/trial results, genetics), prioritising Wirth/Scheibenbogen but NOT Germany-restricted. Seeded 2026-06-26 with a one-time comprehensive backfill of landmark + recent work (each verified via DOI/PubMed); routine runs add newer papers going forward. Shown on the dashboard's Papers tab. STYLE: write 'summary' and 'why' for a layperson — plain language, short sentences, jargon only where unavoidable and explained in a few words. Confirm each via DOI/journal/preprint before recording; never fabricate.",
-  "last_check": "2026-12-28",
+  "last_check": "2026-12-29",
   "papers": [
+    {
+      "id": "longueville-2026-asic2-variant-mecfs-family",
+      "title": "Segregating gene variants include drastically altered ASIC2 ion channels in a multigenerational ME/CFS family",
+      "authors": "Longueville L, Dyrstad S, Risa K, Alme K, Gurvin Rekeland I, Mella O, Fluge Ø, Bruland O, Teigen K, Lynagh T, Tronstad KJ",
+      "journal": "iScience",
+      "date": "Jan 2027 (published online Dec 16, 2026)",
+      "published": "2026-12-16",
+      "summary": "Norwegian researchers studied a family in which 8 of 20 blood relatives have or had ME/CFS. They found eight rare genetic changes that run in part of the family. One of them badly alters a tiny gate in cell walls (an ion channel called ASIC2) that helps nerve cells send signals.",
+      "why": "It gives scientists a concrete channel to investigate in ME/CFS. But this is a single family, no one change was shared by all the patients, and two healthy mothers carried all eight, so it does not show that the gene causes the illness.",
+      "link": "https://doi.org/10.1016/j.isci.2026.118473",
+      "first_seen": "2026-12-29",
+      "last_checked": "2026-12-29",
+      "flags": [
+        "new"
+      ],
+      "isNew": true,
+      "notes": "iScience 30(1):118473; PMID 43249152, PMC13915034 (open access, CC BY). University of Bergen / Haukeland (Fluge/Mella group). Whole-exome sequencing of 12 relatives/spouses (6 affected); 35 segregating variants, 8 prioritised; ASIC2a p.Thr446Lys tested in Xenopus oocytes: smaller currents, altered proton sensitivity, cation- to anion-permeable. Discordant identical twins. Limitations stated by the authors: single family, frog-egg expression system, limited clinical data. Not Wirth/Scheibenbogen. Confirmed via PubMed, Crossref-registered DOI and the PMC full text (key sections read)."
+    },
     {
       "id": "humer-2026-immune-profiles-prolonged-longcovid",
       "title": "No detectable differences in peripheral blood immune profiles between patients with prolonged severe long COVID and convalescent controls",
