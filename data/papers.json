@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "description": "Companion to trials.json: notable ME/CFS research papers (pathomechanism, biomarkers, drug targets, treatment/trial results, genetics), prioritising Wirth/Scheibenbogen but NOT Germany-restricted. Seeded 2026-06-26 with a one-time comprehensive backfill of landmark + recent work (each verified via DOI/PubMed); routine runs add newer papers going forward. Shown on the dashboard's Papers tab. STYLE: write 'summary' and 'why' for a layperson — plain language, short sentences, jargon only where unavoidable and explained in a few words. Confirm each via DOI/journal/preprint before recording; never fabricate.",
-  "last_check": "2026-12-29",
+  "last_check": "2026-12-30",
   "papers": [
     {
       "id": "longueville-2026-asic2-variant-mecfs-family",
@@ -15,10 +15,8 @@
       "link": "https://doi.org/10.1016/j.isci.2026.118473",
       "first_seen": "2026-12-29",
       "last_checked": "2026-12-29",
-      "flags": [
-        "new"
-      ],
-      "isNew": true,
+      "flags": [],
+      "isNew": false,
       "notes": "iScience 30(1):118473; PMID 43249152, PMC13915034 (open access, CC BY). University of Bergen / Haukeland (Fluge/Mella group). Whole-exome sequencing of 12 relatives/spouses (6 affected); 35 segregating variants, 8 prioritised; ASIC2a p.Thr446Lys tested in Xenopus oocytes: smaller currents, altered proton sensitivity, cation- to anion-permeable. Discordant identical twins. Limitations stated by the authors: single family, frog-egg expression system, limited clinical data. Not Wirth/Scheibenbogen. Confirmed via PubMed, Crossref-registered DOI and the PMC full text (key sections read)."
     },
     {
@@ -33,9 +31,7 @@
       "link": "https://doi.org/10.1038/s41598-026-73807-x",
       "first_seen": "2026-12-24",
       "last_checked": "2026-12-24",
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "isNew": false,
       "notes": "PMC13893596; first indexed in Europe PMC 2026-12-23, hence recorded now. Erasmus MC group (same as berentschot-2026-microvascular-prolonged-longcovid). Age-/sex-matched, 52 vs 52, median illness duration 3 years; no differences after multiple-testing correction. Long COVID with prominent PEM; ME/CFS assessed by IOM 2015 criteria but not an ME/CFS-only cohort. Not Wirth/Scheibenbogen. Confirmed via Crossref (DOI) and the journal page; article page searched for key details, not read in full."
     },
@@ -51,9 +47,7 @@
       "link": "https://doi.org/10.1186/s12906-026-05630-w",
       "first_seen": "2026-12-24",
       "last_checked": "2026-12-24",
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "isNew": false,
       "notes": "BMC Complement Med Ther 2026;26(1):434 (PMID 43229165), NCT06063031; Spain only. Triple-blind RCT, SPM-enriched marine oil vs placebo, both with 12-week telerehabilitation. Primary outcome EQ-5D-5L; no significant between-group differences. Adherence-stratified benefit is exploratory only. No rehabilitation-free arm. Entered PubMed Dec 2026, hence recorded now. Not ME/CFS-defined. Not Wirth/Scheibenbogen. Confirmed via PubMed abstract + Crossref (DOI); full text not read."
     },
@@ -3441,9 +3435,7 @@
       "link": "https://doi.org/10.3389/fimmu.2026.1995668",
       "first_seen": "2026-12-07",
       "last_checked": "2026-12-07",
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "isNew": false,
       "notes": "Confirmed via PubMed 43140576 / DOI (Frontiers). Authors employed by Attomarker Ltd (Exeter); CEO is senior author. Retrospective; UK controls n=46, UK long COVID n=113, US long COVID n=90. UK sensitivity 92%, specificity 59% (AUC 0.72); US AUC 0.88. Long COVID not ME/CFS- or PEM-gated; not Wirth/Scheibenbogen-affiliated."
     },
@@ -3459,9 +3451,7 @@
       "link": "https://doi.org/10.64898/2026.12.04.26369644",
       "first_seen": "2026-12-07",
       "last_checked": "2026-12-07",
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "isNew": false,
       "notes": "Confirmed via medRxiv API record (posted 2026-12-06; corresponding institution ISGlobal, Barcelona). Spectral cytometry + activation-induced marker assays; lower M/N-specific Th1 and regulatory CD4 responses in long COVID; PD-1+ T cells did not decline over time as in recovered controls. Not ME/CFS- or PEM-gated; not Wirth/Scheibenbogen-affiliated."
     },
@@ -3493,9 +3483,7 @@
       "link": "https://doi.org/10.1016/j.medmic.2026.100186",
       "first_seen": "2026-12-10",
       "last_checked": "2026-12-10",
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "isNew": false,
       "notes": "Confirmed via PubMed 43157409 / Europe PMC (DOI 10.1016/j.medmic.2026.100186). NIH intramural PI-ME/CFS cohort (Walitt/Nath); companion to mccauley-2026-igg-gut-microbiota-pi-mecfs. Reduced Chao1 richness; enriched Eggerthella lenta, Hungatella; depleted Barnesiella intestinihominis, Holdemanella. Exploratory, n=15 vs 17. Not Wirth/Scheibenbogen-affiliated."
     },
@@ -3511,9 +3499,7 @@
       "link": "https://doi.org/10.1128/aac.00036-26",
       "first_seen": "2026-12-10",
       "last_checked": "2026-12-10",
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "isNew": false,
       "notes": "Confirmed via PubMed 43158688 / Europe PMC (DOI 10.1128/aac.00036-26). SCORPIO-HR / ACTIV-2d (ACTG A5407), NCT05305547; Shionogi co-authors. mITT n=1,888; RR 1.01 at Weeks 12+24; post-hoc VC+ subgroup Week 24 RR 0.74 (nominal). Prevention in acute COVID, not treatment of established long COVID/ME/CFS. Not Wirth/Scheibenbogen-affiliated."
     },
@@ -3577,9 +3563,7 @@
       "link": "https://doi.org/10.64898/2026.12.14.26370427",
       "first_seen": "2026-12-16",
       "last_checked": "2026-12-16",
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "isNew": false,
       "notes": "Quadram Institute Bioscience (Norwich, UK; Carding group). Single-arm, open-label, fully decentralised feasibility study, n=29 self-reported ME/CFS (some severe), 670 nm LED 2 min/day x 14 days; 72% completed all activities, 2 mild adverse events; exploratory small improvements in FUNCAP27, symptom burden and simple reaction time driven by a subset; 52% reported exacerbation from outcome assessments. No control group. Registered NCT06145867 (UK, not a German trial; non-drug device). Not Wirth/Scheibenbogen. Confirmed via medRxiv API (posted 2026-12-15) and Europe PMC PPR1393426."
     },
@@ -3595,9 +3579,7 @@
       "link": "https://doi.org/10.3389/fneur.2026.1906190",
       "first_seen": "2026-12-18",
       "last_checked": "2026-12-18",
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "isNew": false,
       "notes": "Front Neurol 2026;17:1906190, published Dec 2, 2026 (PMID 43201123, PMC13873781). Griffith University NCNED (Australia) neuroimaging group (Marshall-Gradisnik/Barnden/Thapaliya) — recurring credible ME/CFS team already in this database (singh-2026-dti-dki-neuroimaging). 3T structural MRI, n=106 ME/CFS vs 67 HC; SVM accuracy 0.79, AUC 0.86 (10-fold CV); no external validation, no disease-control group. Not Wirth/Scheibenbogen. Confirmed via PubMed + Europe PMC (DOI)."
     },

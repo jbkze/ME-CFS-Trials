@@ -103,6 +103,8 @@ Status vocabulary to record is defined in `../ROUTINE.md`. "Open for enrollment"
     ROUTINE.md), no registry ID (checked NCT/DRKS/CTIS for "tafasitamab") and
     no dedicated Charité trial page found as of 2026-09-15. Check each run for
     registration or a Charité subpage.
+    - **2026-12-30:** funder's project page gives funding period Sep 2026–Dec 2029:
+      https://mrr.mecfs-research.org/en/projects/tame — still a lead only.
   - **Watch item (not yet a trial entry): semaglutide** — a Solve M.E. Catalyst
     Award-funded observational study led by **Carmen Scheibenbogen** at Charité's
     Institute of Medical Immunology (confirmed via Solve M.E./PRNewswire, Feb
