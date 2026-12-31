@@ -56,6 +56,8 @@ Status vocabulary to record is defined in `../ROUTINE.md`. "Open for enrollment"
       agents (and WebFetch), but the original pages to a plain `curl` request
       (possibly compromised). Check that a page really is Mitodicure's before citing
       it, and test a browser user agent before calling the site restored.
+    - **2026-12-31:** every page now shows only a "Hier entsteht eine neue Homepage"
+      (under construction) placeholder, to all user agents. Shop pages gone.
 - Wirth publishes the ME/CFS skeletal-muscle / vascular pathomechanism work
   jointly with Scheibenbogen — a new paper often precedes trial news. Check
   PubMed: `Wirth K AND (ME/CFS OR chronic fatigue)`.

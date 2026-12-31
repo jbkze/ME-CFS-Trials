@@ -1,8 +1,40 @@
 {
   "schema_version": 1,
   "description": "Companion to trials.json: notable ME/CFS research papers (pathomechanism, biomarkers, drug targets, treatment/trial results, genetics), prioritising Wirth/Scheibenbogen but NOT Germany-restricted. Seeded 2026-06-26 with a one-time comprehensive backfill of landmark + recent work (each verified via DOI/PubMed); routine runs add newer papers going forward. Shown on the dashboard's Papers tab. STYLE: write 'summary' and 'why' for a layperson — plain language, short sentences, jargon only where unavoidable and explained in a few words. Confirm each via DOI/journal/preprint before recording; never fabricate.",
-  "last_check": "2026-12-30",
+  "last_check": "2026-12-31",
   "papers": [
+    {
+      "id": "rozenfeld-2026-baiba-symptom-severity-pilot",
+      "title": "Metabolic and Oxidative-Stress Biomarkers Associated with Patient-Reported Symptom Severity in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome: A Pilot Analysis Highlighting β-Aminoisobutyric Acid (BAIBA)",
+      "authors": "Rozenfeld I, Jain S, Renesca V, Kannayan M, D'Amario V",
+      "journal": "medRxiv (preprint)",
+      "date": "Dec 2026 (posted Dec 23, 2026)",
+      "published": "2026-12-23",
+      "summary": "US researchers compared a panel of 125 lab markers with symptom questionnaires in 28 people with ME/CFS. Only one link held up after strict checking: people with less BAIBA, a small molecule linked to metabolism, reported lower motivation.",
+      "why": "It points to a substance that larger studies could check. But the group was very small, there were no healthy people for comparison, and the link was with motivation, not with crashes after activity. It is not a test for ME/CFS, and other experts have not yet reviewed it.",
+      "link": "https://doi.org/10.64898/2026.12.23.26371326",
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "flags": [],
+      "isNew": true,
+      "notes": "Preprint v1, not peer-reviewed. Nova Southeastern University. n=28 (16 F/12 M), no controls; 125-biomarker GENOVA panel; Benjamini-Hochberg FDR within outcome domains; BAIBA vs MFI Reduced Motivation was the only surviving association; potassium and oxidative-stress markers nominal only. Not Wirth/Scheibenbogen. Confirmed via the medRxiv API abstract and the preprint page (full text checked for key details, not read in full)."
+    },
+    {
+      "id": "vagolu-2026-plasma-proteins-postcovid-home-isolated",
+      "title": "Altered plasma protein profile in individuals with post-COVID condition six months after home isolation with acute SARS-CoV-2 infection",
+      "authors": "Vagolu SK, Cox RJ, Ueland T, Otterdal K, Fjelltveit EB, Bonnevie A, Aukrust P, Zhou F, Dahl TB, Blomberg B, Halvorsen B, Langeland N, Gregersen I",
+      "journal": "Frontiers in Immunology",
+      "date": "Dec 2026 (published Dec 15, 2026)",
+      "published": "2026-12-15",
+      "summary": "Norwegian researchers measured 276 proteins and related signals in the blood of 176 people six months after a COVID infection they got through at home. In the 84 who still had symptoms, several proteins thought to help with tissue repair and nerve development were lower. The clearest pattern was in people with fatigue.",
+      "why": "It hints that disturbed repair and nerve-related processes may play a part in fatigue after mild COVID. It is an early, exploratory study: ME/CFS and crashes after activity were not assessed, and the results have not been repeated in a second group.",
+      "link": "https://doi.org/10.3389/fimmu.2026.2010686",
+      "first_seen": "2026-12-31",
+      "last_checked": "2026-12-31",
+      "flags": [],
+      "isNew": true,
+      "notes": "Front Immunol 2026;17:2010686; PMID 43255697, PMC13917606. Oslo/Bergen. 84 PCC vs 92 without symptoms, three targeted Olink panels; most differential proteins downregulated (NBL1, FAP, BMP-4); nine lower with fatigue; IL-6 and CCL3 raised in PCC. No never-infected control group, single time point, no validation cohort. No ME/CFS or PEM assessment. Not Wirth/Scheibenbogen. Confirmed via PubMed abstract and the PMC page (checked for key details, not read in full)."
+    },
     {
       "id": "longueville-2026-asic2-variant-mecfs-family",
       "title": "Segregating gene variants include drastically altered ASIC2 ion channels in a multigenerational ME/CFS family",
