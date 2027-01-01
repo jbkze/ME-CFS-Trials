@@ -37,6 +37,13 @@ linked to **Klaus Wirth** or **Carmen Scheibenbogen**.
 | ★★ | **CTIS — EU Clinical Trials Information System** (EMA) | Mandatory portal for new EU drug trials since 2022; replaced EudraCT/EU-CTR. **This is where post-COVID drug RCTs like RAPID_REVIVE (2024-511628-16-00) live** — they often never appear under an "ME/CFS" condition label. | The public search UI (https://euclinicaltrials.eu/) is an unfetchable JS SPA — instead hit the **public retrieve JSON API directly**: `https://euclinicaltrials.eu/ctis-public-api/retrieve/<ctNumber>` (e.g. `.../retrieve/2024-511628-16-00`) returns `ctStatus` ("Recruiting", "Authorised", "Ended", etc.) and site data as plain JSON — reliable, no headless browser needed. **Keyword search also works as JSON:** `POST https://euclinicaltrials.eu/ctis-public-api/search` with `{"pagination":{"page":1,"size":50},"sort":{"property":"decisionDate","direction":"DESC"},"searchCriteria":{"containAny":"myalgic, chronic fatigue syndrome, post-covid, long covid, ME/CFS"}}` — newest decisions first; found the PAIS-AriSE authorisation on 2026-12-25, before ClinicalTrials.gov was updated. Run it every time. Filter country = Germany; run **both** condition = `ME/CFS` **and** condition = `Post-COVID` / `Long COVID` / `PASC`. |
 | ★★ | **WHO ICTRP** | Meta-search across national registries; catches anything missed above. | https://trialsearch.who.int/ — query condition + `Germany`. |
 
+> **Run the DRKS and ICTRP keyword searches in a browser (added 2027-01-01).** Plain
+> requests return only the empty form. With Playwright: open https://drks.de/search/de,
+> fill the search box, press Enter, sort by `Registrierungsdatum`, set 100 per page;
+> for ICTRP fill `TextBox1` and click `Button1`. Search DRKS for `ME/CFS` and `Long COVID`
+> every run (`Post-COVID-Syndrom` and `post-exertional` match thousands of unrelated
+> records). Skipping this hid DRKS00042119 (semaglutide) from 2026-12-08 to 2027-01-01.
+
 Status vocabulary to record is defined in `../ROUTINE.md`. "Open for enrollment"
 = **recruiting** or **enrolling by invitation** only.
 
@@ -107,13 +114,9 @@ Status vocabulary to record is defined in `../ROUTINE.md`. "Open for enrollment"
     registration or a Charité subpage.
     - **2026-12-30:** funder's project page gives funding period Sep 2026–Dec 2029:
       https://mrr.mecfs-research.org/en/projects/tame — still a lead only.
-  - **Watch item (not yet a trial entry): semaglutide** — a Solve M.E. Catalyst
-    Award-funded observational study led by **Carmen Scheibenbogen** at Charité's
-    Institute of Medical Immunology (confirmed via Solve M.E./PRNewswire, Feb
-    2026). No DRKS/NCT/CTIS registry entry and no dedicated Charité trial page
-    found as of 2026-09-25 — grant-announcement page only, not acceptable as
-    sole source per ROUTINE.md. Check each run for registration or a Charité
-    subpage; also note it is observational, not yet confirmed as interventional.
+  - **Semaglutide (SemaMECFS)** — former watch item, now a trial entry:
+    **DRKS00042119** (registered 2026-12-08, recruiting, Charité). Check its DRKS
+    status each run.
   - **Watch item (unpublished result): IA-PACS-CFS** (NCT05710770, completed) —
     Charité's sham-controlled immunoadsorption trial in ME/CFS (44 vs 22). A slide
     marked "first preliminary results" in Scheibenbogen's 2026 conference deck says

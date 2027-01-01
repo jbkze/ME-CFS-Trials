@@ -1,9 +1,64 @@
 {
-  "generated": "2026-12-31",
-  "lastRunAt": "2026-12-31T04:10:18Z",
-  "lastRun": "31 Dec 2026",
-  "nextRun": "Next run ~01 Jan 2027",
+  "generated": "2027-01-01",
+  "lastRunAt": "2027-01-01T04:11:22Z",
+  "lastRun": "01 Jan 2027",
+  "nextRun": "Next run ~02 Jan 2027",
   "studies": [
+    {
+      "id": "drks00042119",
+      "title": "SemaMECFS — Observational study: evaluation of the effect of semaglutide in ME/CFS patients with elevated BMI",
+      "shortTitle": "SemaMECFS",
+      "officialTitle": "Observational study: evaluation of the effect of semaglutide in ME/CFS patients with elevated BMI",
+      "plainSummary": "Follows 25 people with ME/CFS and overweight for 6 months while they take semaglutide, a weekly weight-loss injection, to see whether their fatigue, thinking and quality of life improve. Everyone takes the drug; there is no placebo group.",
+      "keyRequirement": "Treatment with semaglutide for overweight or obesity",
+      "cities": [
+        "Berlin"
+      ],
+      "status": "recruiting",
+      "statusLabel": "Recruiting",
+      "tier": "open",
+      "location": "Charité - Universitätsmedizin Berlin, Institute of Medical Immunology, Berlin",
+      "link": "https://drks.de/search/en/trial/DRKS00042119",
+      "registry": "DRKS DRKS00042119",
+      "isNew": true,
+      "change": null,
+      "priority": "high",
+      "researchers": [
+        "Carmen Scheibenbogen"
+      ],
+      "intervention": "Semaglutide (weekly, 0.25 mg, raised after 3 months to max. 0.5 mg)",
+      "interventionType": "drug",
+      "mechanism": "GLP-1 receptor agonist; hypothesised to dampen inflammation and immune activation and to improve blood-vessel function and microcirculation.",
+      "phase": "Observational cohort",
+      "condition": "ME/CFS with overweight or obesity",
+      "pi": "Prof. Dr. Carmen Scheibenbogen",
+      "sponsor": "Charité - Universitätsmedizin Berlin (funded by Solve ME/CFS Initiative)",
+      "eligibility": {
+        "summary": "Adults 18–65 with ME/CFS (Canadian Consensus Criteria), post-exertional malaise lasting at least 14 h and a Bell score below 60, who are treated with semaglutide for obesity, or for overweight with additional risk factors, within its approved use.",
+        "age": "18–65",
+        "inclusion": [
+          "ME/CFS per Canadian Consensus Criteria with PEM ≥14 h",
+          "Bell Disability Score <60",
+          "Semaglutide treatment for obesity, or overweight with additional risk factors, per the approved indication",
+          "Valid health insurance"
+        ],
+        "exclusion": [
+          "Bedridden (Bell Score <20)",
+          "Pregnancy",
+          "Acute or chronic infections (e.g. COVID-19, HIV, hepatitis)",
+          "Conditions that preclude a definite ME/CFS diagnosis"
+        ]
+      },
+      "sites": [
+        {
+          "name": "Charité - Universitätsmedizin Berlin, Institute of Medical Immunology, Berlin",
+          "recruiting": true
+        }
+      ],
+      "firstSeen": "2027-01-01",
+      "lastChecked": "2027-01-01",
+      "lastStatusChange": ""
+    },
     {
       "id": "nct07529197",
       "title": "IMPACT — Observational Study on Immunoadsorption (IA) in Patients With Autoantibody-Positive Post-Infectious ME/CFS",
@@ -55,7 +110,7 @@
         }
       ],
       "firstSeen": "2026-06-25",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "lastStatusChange": ""
     },
     {
@@ -114,7 +169,7 @@
         }
       ],
       "firstSeen": "2026-06-27",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "lastStatusChange": ""
     },
     {
@@ -213,7 +268,7 @@
         }
       ],
       "firstSeen": "2026-08-15",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "lastStatusChange": ""
     },
     {
@@ -231,7 +286,7 @@
       "link": "https://mitodicure.com/",
       "registry": "other not-yet-registered",
       "isNew": false,
-      "change": "Updated",
+      "change": null,
       "priority": "high",
       "researchers": [
         "Klaus Wirth"
@@ -251,7 +306,7 @@
       },
       "sites": [],
       "firstSeen": "2026-06-25",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "lastStatusChange": ""
     },
     {
@@ -309,7 +364,7 @@
         }
       ],
       "firstSeen": "2026-07-30",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "lastStatusChange": ""
     },
     {
@@ -363,7 +418,7 @@
         }
       ],
       "firstSeen": "2026-07-30",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "lastStatusChange": ""
     },
     {
@@ -415,11 +470,29 @@
         }
       ],
       "firstSeen": "2026-06-30",
-      "lastChecked": "2026-12-31",
+      "lastChecked": "2027-01-01",
       "lastStatusChange": "2025-09-30"
     }
   ],
   "papers": [
+    {
+      "id": "wagner-2026-pbmc-mitochondria-postcovid",
+      "title": "Impaired mitochondrial bioenergetics in Post-COVID syndrome associates with clinical symptoms",
+      "authors": "Wagner K, Volani C, Srinivasani N, Seifert M, Weiss G, Kurz K",
+      "journal": "Frontiers in Molecular Biosciences",
+      "date": "Dec 2026 (published Dec 16, 2026)",
+      "published": "2026-12-16",
+      "summary": "Austrian researchers compared immune cells from the blood of 13 people with post-COVID syndrome and 9 healthy people. At rest, the patients' cells used less oxygen to make energy. The less they used, the worse the fatigue and the crashes after activity.",
+      "why": "It links a weaker energy supply in cells to the symptoms patients feel. But the study was very small, the healthy group was much younger, and blood cells may not reflect what happens in muscles. ME/CFS was not assessed.",
+      "link": "https://doi.org/10.3389/fmolb.2026.2054000",
+      "researchers": [],
+      "topics": [
+        "immune",
+        "muscle-energy"
+      ],
+      "firstSeen": "2027-01-01",
+      "isNew": true
+    },
     {
       "id": "rozenfeld-2026-baiba-symptom-severity-pilot",
       "title": "Metabolic and Oxidative-Stress Biomarkers Associated with Patient-Reported Symptom Severity in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome: A Pilot Analysis Highlighting β-Aminoisobutyric Acid (BAIBA)",
@@ -436,22 +509,7 @@
         "diagnosis"
       ],
       "firstSeen": "2026-12-31",
-      "isNew": true
-    },
-    {
-      "id": "vagolu-2026-plasma-proteins-postcovid-home-isolated",
-      "title": "Altered plasma protein profile in individuals with post-COVID condition six months after home isolation with acute SARS-CoV-2 infection",
-      "authors": "Vagolu SK, Cox RJ, Ueland T, Otterdal K, Fjelltveit EB, Bonnevie A, Aukrust P, Zhou F, Dahl TB, Blomberg B, Halvorsen B, Langeland N, Gregersen I",
-      "journal": "Frontiers in Immunology",
-      "date": "Dec 2026 (published Dec 15, 2026)",
-      "published": "2026-12-15",
-      "summary": "Norwegian researchers measured 276 proteins and related signals in the blood of 176 people six months after a COVID infection they got through at home. In the 84 who still had symptoms, several proteins thought to help with tissue repair and nerve development were lower. The clearest pattern was in people with fatigue.",
-      "why": "It hints that disturbed repair and nerve-related processes may play a part in fatigue after mild COVID. It is an early, exploratory study: ME/CFS and crashes after activity were not assessed, and the results have not been repeated in a second group.",
-      "link": "https://doi.org/10.3389/fimmu.2026.2010686",
-      "researchers": [],
-      "topics": [],
-      "firstSeen": "2026-12-31",
-      "isNew": true
+      "isNew": false
     },
     {
       "id": "seibert-2026-vwf-adamts13-postcovid",
@@ -485,6 +543,21 @@
         "genetics"
       ],
       "firstSeen": "2026-12-29",
+      "isNew": false
+    },
+    {
+      "id": "vagolu-2026-plasma-proteins-postcovid-home-isolated",
+      "title": "Altered plasma protein profile in individuals with post-COVID condition six months after home isolation with acute SARS-CoV-2 infection",
+      "authors": "Vagolu SK, Cox RJ, Ueland T, Otterdal K, Fjelltveit EB, Bonnevie A, Aukrust P, Zhou F, Dahl TB, Blomberg B, Halvorsen B, Langeland N, Gregersen I",
+      "journal": "Frontiers in Immunology",
+      "date": "Dec 2026 (published Dec 15, 2026)",
+      "published": "2026-12-15",
+      "summary": "Norwegian researchers measured 276 proteins and related signals in the blood of 176 people six months after a COVID infection they got through at home. In the 84 who still had symptoms, several proteins thought to help with tissue repair and nerve development were lower. The clearest pattern was in people with fatigue.",
+      "why": "It hints that disturbed repair and nerve-related processes may play a part in fatigue after mild COVID. It is an early, exploratory study: ME/CFS and crashes after activity were not assessed, and the results have not been repeated in a second group.",
+      "link": "https://doi.org/10.3389/fimmu.2026.2010686",
+      "researchers": [],
+      "topics": [],
+      "firstSeen": "2026-12-31",
       "isNew": false
     },
     {
@@ -4722,8 +4795,8 @@
     }
   ],
   "overview": {
-    "updated": "2026-12-25",
-    "reviewed": "2026-12-31",
+    "updated": "2027-01-01",
+    "reviewed": "2027-01-01",
     "intro": "A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.",
     "model": {
       "title": "How the pieces may fit together",
@@ -5054,6 +5127,22 @@
         ]
       },
       {
+        "name": "Semaglutide",
+        "result": "testing",
+        "note": "Charité study in 25 ME/CFS patients with overweight; no placebo group",
+        "refs": [
+          {
+            "kind": "trial",
+            "id": "drks00042119",
+            "label": "SemaMECFS",
+            "title": "Observational study: evaluation of the effect of semaglutide in ME/CFS patients with elevated BMI",
+            "link": "https://drks.de/search/en/trial/DRKS00042119",
+            "status": "recruiting",
+            "statusLabel": "Recruiting"
+          }
+        ]
+      },
+      {
         "name": "Low-dose aripiprazole",
         "result": "testing",
         "note": "Placebo-controlled Charité trial cleared to start, not yet open; a US chart review hinted at better daily function",
@@ -5318,7 +5407,7 @@
         "confidence": "contested",
         "confidenceLabel": "Mixed / contested",
         "updated": "2026-12-24",
-        "paperCount": 65,
+        "paperCount": 66,
         "points": [
           {
             "text": "Many patients carry autoantibodies (antibodies that mistakenly target the body’s own receptors) against receptors that control blood vessels and nerves — a similar pattern turns up whether the illness followed an infection or, less commonly, a vaccination. This is the basis of the Scheibenbogen group’s autoimmune model.",
@@ -5608,7 +5697,7 @@
         "confidence": "emerging",
         "confidenceLabel": "Emerging evidence",
         "updated": "2026-09-23",
-        "paperCount": 60,
+        "paperCount": 61,
         "points": [
           {
             "text": "Wirth and Scheibenbogen’s theory: too little blood flow lets sodium and then calcium build up in muscle cells, damaging their energy units (mitochondria) and causing the crash after activity.",
@@ -6188,11 +6277,11 @@
         "takeaway": "Several German drug studies are open or planned — the Studies tab has eligibility details.",
         "confidence": "",
         "confidenceLabel": "",
-        "updated": "2026-12-25",
+        "updated": "2027-01-01",
         "paperCount": 0,
         "points": [
           {
-            "text": "Open now: bupropion for post-COVID fatigue at up to 11 university hospitals, and two immunoadsorption studies for antibody-positive patients in Berlin and Potsdam.",
+            "text": "Open now: bupropion for post-COVID fatigue at up to 11 university hospitals, two immunoadsorption studies for antibody-positive patients in Berlin and Potsdam, and a small Charité study following ME/CFS patients who take the weight-loss drug semaglutide.",
             "refs": [
               {
                 "kind": "trial",
@@ -6218,6 +6307,15 @@
                 "label": "IA-Surv",
                 "title": "Observational study on immune adsorption (IA) in patients with GPCR autoantibody-positive post-COVID/post-vac syndrome (IA-Surv)",
                 "link": "https://drks.de/search/en/trial/DRKS00033897",
+                "status": "recruiting",
+                "statusLabel": "Recruiting"
+              },
+              {
+                "kind": "trial",
+                "id": "drks00042119",
+                "label": "SemaMECFS",
+                "title": "Observational study: evaluation of the effect of semaglutide in ME/CFS patients with elevated BMI",
+                "link": "https://drks.de/search/en/trial/DRKS00042119",
                 "status": "recruiting",
                 "statusLabel": "Recruiting"
               }

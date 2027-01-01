@@ -2,7 +2,7 @@
 
 > Auto-generated from `data/state_of_the_art.json` by `scripts/render_trials.py`. **Do not edit by hand** — edit the JSON and re-run the script.
 
-- Last content change: **2026-12-25** · last reviewed: **2026-12-31**
+- Last content change: **2027-01-01** · last reviewed: **2027-01-01**
 
 A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.
 
@@ -34,6 +34,7 @@ One leading model, from Wirth and Scheibenbogen, of how the findings may connect
 | ⏳ Being tested in Germany | Bupropion | Post-COVID fatigue, placebo-controlled | [RAPID_ELAPSE](https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-524443-12-00) |
 | ⏳ Being tested in Germany | Immunoadsorption | Antibody-positive patients, Berlin | [IMPACT](https://clinicaltrials.gov/study/NCT07529197); [IA-Surv](https://drks.de/search/en/trial/DRKS00033897) |
 | ⏳ Being tested in Germany | Inebilizumab | Relapse after immunoadsorption, placebo-controlled | [PIONEER_PAIS](https://clinicaltrials.gov/study/NCT07724834) |
+| ⏳ Being tested in Germany | Semaglutide | Charité study in 25 ME/CFS patients with overweight; no placebo group | [SemaMECFS](https://drks.de/search/en/trial/DRKS00042119) |
 | ⏳ Being tested in Germany | Low-dose aripiprazole | Placebo-controlled Charité trial cleared to start, not yet open; a US chart review hinted at better daily function | [PAIS-AriSE](https://clinicaltrials.gov/study/NCT07714213); [Cui 2026](https://doi.org/10.1016/j.bbih.2026.101379) |
 | ⏳ Being tested in Germany | MDC002 | Wirth's muscle-energy drug; first human study | [MDC002](https://mitodicure.com/) |
 | ⏳ Being tested in Germany | Pyridostigmine + low-dose naltrexone | US placebo-controlled LIFT trial (160 people) testing each drug alone and together; protocol only | [Meadows 2026](https://doi.org/10.1186/s13063-026-09943-6) |
@@ -155,8 +156,8 @@ One leading model, from Wirth and Scheibenbogen, of how the findings may connect
 
 **Several German drug studies are open or planned — the Studies tab has eligibility details.**
 
-- Open now: bupropion for post-COVID fatigue at up to 11 university hospitals, and two immunoadsorption studies for antibody-positive patients in Berlin and Potsdam. ([RAPID_ELAPSE](https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-524443-12-00); [IMPACT](https://clinicaltrials.gov/study/NCT07529197); [IA-Surv](https://drks.de/search/en/trial/DRKS00033897))
+- Open now: bupropion for post-COVID fatigue at up to 11 university hospitals, two immunoadsorption studies for antibody-positive patients in Berlin and Potsdam, and a small Charité study following ME/CFS patients who take the weight-loss drug semaglutide. ([RAPID_ELAPSE](https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2025-524443-12-00); [IMPACT](https://clinicaltrials.gov/study/NCT07529197); [IA-Surv](https://drks.de/search/en/trial/DRKS00033897); [SemaMECFS](https://drks.de/search/en/trial/DRKS00042119))
 - Planned at Charité: low-dose aripiprazole, which was cleared to start in December 2026 but is not yet open, and B-cell therapy with inebilizumab for patients who responded to immunoadsorption and then relapsed. ([PIONEER_PAIS](https://clinicaltrials.gov/study/NCT07724834); [PAIS-AriSE](https://clinicaltrials.gov/study/NCT07714213))
 - Planned by Mitodicure (Klaus Wirth): the first human study of MDC002. ([MDC002](https://mitodicure.com/))
 
-<sub>Section updated 2026-12-25</sub>
+<sub>Section updated 2027-01-01</sub>

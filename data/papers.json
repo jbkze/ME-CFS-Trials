@@ -1,8 +1,24 @@
 {
   "schema_version": 1,
   "description": "Companion to trials.json: notable ME/CFS research papers (pathomechanism, biomarkers, drug targets, treatment/trial results, genetics), prioritising Wirth/Scheibenbogen but NOT Germany-restricted. Seeded 2026-06-26 with a one-time comprehensive backfill of landmark + recent work (each verified via DOI/PubMed); routine runs add newer papers going forward. Shown on the dashboard's Papers tab. STYLE: write 'summary' and 'why' for a layperson — plain language, short sentences, jargon only where unavoidable and explained in a few words. Confirm each via DOI/journal/preprint before recording; never fabricate.",
-  "last_check": "2026-12-31",
+  "last_check": "2027-01-01",
   "papers": [
+    {
+      "id": "wagner-2026-pbmc-mitochondria-postcovid",
+      "title": "Impaired mitochondrial bioenergetics in Post-COVID syndrome associates with clinical symptoms",
+      "authors": "Wagner K, Volani C, Srinivasani N, Seifert M, Weiss G, Kurz K",
+      "journal": "Frontiers in Molecular Biosciences",
+      "date": "Dec 2026 (published Dec 16, 2026)",
+      "published": "2026-12-16",
+      "summary": "Austrian researchers compared immune cells from the blood of 13 people with post-COVID syndrome and 9 healthy people. At rest, the patients' cells used less oxygen to make energy. The less they used, the worse the fatigue and the crashes after activity.",
+      "why": "It links a weaker energy supply in cells to the symptoms patients feel. But the study was very small, the healthy group was much younger, and blood cells may not reflect what happens in muscles. ME/CFS was not assessed.",
+      "link": "https://doi.org/10.3389/fmolb.2026.2054000",
+      "first_seen": "2027-01-01",
+      "last_checked": "2027-01-01",
+      "flags": [],
+      "isNew": true,
+      "notes": "Front Mol Biosci 2026;13:2054000; PMID 43259868, PMC13919749 (open access). Medical University of Innsbruck. PBMC, Seahorse/respirometry; median age 43 vs 27; basal respiration 31.0 vs 47.8 pmol/min (p=0.033); maximal and spare capacity not significantly different. Basal respiration correlated negatively with FAS and DSQ-PEM. Cross-sectional. Not Wirth/Scheibenbogen. Confirmed via PubMed, Crossref and the journal full text (key sections read)."
+    },
     {
       "id": "rozenfeld-2026-baiba-symptom-severity-pilot",
       "title": "Metabolic and Oxidative-Stress Biomarkers Associated with Patient-Reported Symptom Severity in Myalgic Encephalomyelitis/Chronic Fatigue Syndrome: A Pilot Analysis Highlighting β-Aminoisobutyric Acid (BAIBA)",
@@ -16,7 +32,7 @@
       "first_seen": "2026-12-31",
       "last_checked": "2026-12-31",
       "flags": [],
-      "isNew": true,
+      "isNew": false,
       "notes": "Preprint v1, not peer-reviewed. Nova Southeastern University. n=28 (16 F/12 M), no controls; 125-biomarker GENOVA panel; Benjamini-Hochberg FDR within outcome domains; BAIBA vs MFI Reduced Motivation was the only surviving association; potassium and oxidative-stress markers nominal only. Not Wirth/Scheibenbogen. Confirmed via the medRxiv API abstract and the preprint page (full text checked for key details, not read in full)."
     },
     {
@@ -32,7 +48,7 @@
       "first_seen": "2026-12-31",
       "last_checked": "2026-12-31",
       "flags": [],
-      "isNew": true,
+      "isNew": false,
       "notes": "Front Immunol 2026;17:2010686; PMID 43255697, PMC13917606. Oslo/Bergen. 84 PCC vs 92 without symptoms, three targeted Olink panels; most differential proteins downregulated (NBL1, FAP, BMP-4); nine lower with fatigue; IL-6 and CCL3 raised in PCC. No never-infected control group, single time point, no validation cohort. No ME/CFS or PEM assessment. Not Wirth/Scheibenbogen. Confirmed via PubMed abstract and the PMC page (checked for key details, not read in full)."
     },
     {
