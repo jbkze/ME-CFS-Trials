@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
   "description": "Authoritative state of known ME/CFS drug trials in Germany. Updated by the routine in ROUTINE.md. The first run after setup will (correctly) flag every relevant trial it finds as 'new', because this baseline starts empty. Do not hand-fabricate entries — only add trials confirmed from a registry or institutional source during a check.",
-  "last_check": "2027-01-01",
-  "last_run_at": "2027-01-01T04:11:22Z",
+  "last_check": "2027-01-02",
+  "last_run_at": "2027-01-02T04:10:12Z",
   "trials": [
     {
       "id": "drks00042119",
@@ -63,7 +63,7 @@
         "https://solvecfs.org/webinar-replay-glp-1-drugs-to-reduce-symptoms-in-people-with-me-cfs-and-identify-disease-subgroups/"
       ],
       "first_seen": "2027-01-01",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "last_status_change": null,
       "status_history": [
         {
@@ -71,9 +71,7 @@
           "status": "recruiting"
         }
       ],
-      "flags": [
-        "new"
-      ],
+      "flags": [],
       "relevance": {
         "me_cfs": true,
         "germany": true,
@@ -140,7 +138,7 @@
         "https://cfc.charite.de/en/clinical_research/nksg/trial_ria/"
       ],
       "first_seen": "2026-06-25",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "last_status_change": null,
       "status_history": [
         {
@@ -202,7 +200,7 @@
         "https://thesicktimes.org/2026/05/14/breaking-the-vicious-cycle-how-two-german-scientists-seek-to-solve-me/"
       ],
       "first_seen": "2026-06-25",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "last_status_change": null,
       "status_history": [
         {
@@ -282,7 +280,7 @@
         "https://drks.de/search/en/trial/DRKS00033897"
       ],
       "first_seen": "2026-06-27",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "last_status_change": null,
       "status_history": [
         {
@@ -357,7 +355,7 @@
         "https://aktuelles.uni-frankfurt.de/en/forschung/post-covid-syndrom-bmbf-gefoerderte-medikamentenstudie-startet/"
       ],
       "first_seen": "2026-06-30",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "last_status_change": "2025-09-30",
       "status_history": [
         {
@@ -487,7 +485,7 @@
         "https://www.netzwerk-universitaetsmedizin.de/patientinnen/laufende-studien"
       ],
       "first_seen": "2026-08-15",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "last_status_change": null,
       "status_history": [
         {
@@ -566,7 +564,7 @@
         "https://cfc.charite.de/en/clinical_research/nksg/"
       ],
       "first_seen": "2026-07-30",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "last_status_change": null,
       "status_history": [
         {
@@ -641,7 +639,7 @@
         "https://euclinicaltrials.eu/search-for-clinical-trials/?lang=en&EUCT=2026-527654-39-00"
       ],
       "first_seen": "2026-07-30",
-      "last_checked": "2027-01-01",
+      "last_checked": "2027-01-02",
       "last_status_change": null,
       "status_history": [
         {

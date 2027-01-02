@@ -1,8 +1,40 @@
 {
   "schema_version": 1,
   "description": "Companion to trials.json: notable ME/CFS research papers (pathomechanism, biomarkers, drug targets, treatment/trial results, genetics), prioritising Wirth/Scheibenbogen but NOT Germany-restricted. Seeded 2026-06-26 with a one-time comprehensive backfill of landmark + recent work (each verified via DOI/PubMed); routine runs add newer papers going forward. Shown on the dashboard's Papers tab. STYLE: write 'summary' and 'why' for a layperson — plain language, short sentences, jargon only where unavoidable and explained in a few words. Confirm each via DOI/journal/preprint before recording; never fabricate.",
-  "last_check": "2027-01-01",
+  "last_check": "2027-01-02",
   "papers": [
+    {
+      "id": "ali-khan-2026-muscle-membrane-longcovid",
+      "title": "Muscle membrane properties in patients with long COVID and neuromuscular dysfunction",
+      "authors": "Ali Khan BY, Exl MT, Fanella G, Agergaard J, Schiøttz-Christensen B, et al., Tankisi H",
+      "journal": "Clinical Neurophysiology",
+      "date": "Dec 2026 (published online Dec 25, 2026)",
+      "published": "2026-12-25",
+      "summary": "Researchers measured the electrical behaviour of a leg muscle in 45 people with long COVID who already had abnormal muscle tests, and compared it with values from 100 healthy people. The outer skin (membrane) of their muscle cells reacted differently. How tired patients felt did not match the size of the changes.",
+      "why": "The authors name a faulty sodium-potassium pump (which keeps muscle cells electrically stable) as one of several possible causes. Klaus Wirth's ME/CFS theory centres on the same pump. But the pump itself was not measured, and the abstract does not mention ME/CFS.",
+      "link": "https://doi.org/10.1016/j.clinph.2026.2112509",
+      "first_seen": "2027-01-02",
+      "last_checked": "2027-01-02",
+      "flags": [],
+      "isNew": true,
+      "notes": "Clin Neurophysiol 2026;195:2112509; PMID 43262900 (online ahead of print). Aarhus / Bern / London / Sydney. Only the abstract was read. MVRC and frequency ramp, tibialis anterior; inclusion required abnormal qEMG and/or SFEMG, so not representative of all long COVID. Reduced MRRP (p=0.005), increased ESN (p<0.05), LSN unchanged; no correlation with FAS. Authors: pattern not attributable to resting membrane depolarisation; suggest hyperpolarisation, altered ion channels or Na+/K+ pump dysfunction. Not Wirth/Scheibenbogen. Confirmed via PubMed; DOI registered at Crossref (Elsevier)."
+    },
+    {
+      "id": "baritussio-2026-tryptophan-kynurenic-acid-mecfs",
+      "title": "Altered tryptophan metabolism in ME/CFS: exploratory evidence for a putative kynurenic acid-high subgroup",
+      "authors": "Baritussio A, Dall'Acqua S, Vedovelli L, Simonato M, Baritussio A, et al., Comai S",
+      "journal": "Frontiers in Medicine",
+      "date": "Dec 2026 (published Dec 17, 2026)",
+      "published": "2026-12-17",
+      "summary": "Italian researchers compared the blood of 55 people with ME/CFS and 55 healthy people. Patients had less serotonin (a messenger substance) and processed tryptophan, a nutrient from food, differently. In 19 patients this shift was especially strong, but they were not sicker than the others.",
+      "why": "It supports earlier signs that this body process is altered in ME/CFS, and the differences remained when people taking antidepressants were left out. It is not a usable test yet: the levels did not match symptoms, and the possible subgroup must be confirmed in other patients.",
+      "link": "https://doi.org/10.3389/fmed.2026.2022729",
+      "first_seen": "2027-01-02",
+      "last_checked": "2027-01-02",
+      "flags": [],
+      "isNew": true,
+      "notes": "Front Med (Lausanne) 2026;13:2022729; PMID 43264709, PMC13931048 (open access). University of Padova. Case-control, Canadian Consensus Criteria, diagnosed pre-pandemic, recruited May 2022-Jul 2023. Serotonin adjusted OR 0.26 (0.13-0.53); kynurenic acid/kynurenine OR 7.97 (3.78-16.80). Cross-sectional; diet, kidney/liver function and recent activity not fully controlled. Not Wirth/Scheibenbogen. Confirmed via PubMed, Crossref and the journal full text (key sections read)."
+    },
     {
       "id": "wagner-2026-pbmc-mitochondria-postcovid",
       "title": "Impaired mitochondrial bioenergetics in Post-COVID syndrome associates with clinical symptoms",
@@ -16,7 +48,7 @@
       "first_seen": "2027-01-01",
       "last_checked": "2027-01-01",
       "flags": [],
-      "isNew": true,
+      "isNew": false,
       "notes": "Front Mol Biosci 2026;13:2054000; PMID 43259868, PMC13919749 (open access). Medical University of Innsbruck. PBMC, Seahorse/respirometry; median age 43 vs 27; basal respiration 31.0 vs 47.8 pmol/min (p=0.033); maximal and spare capacity not significantly different. Basal respiration correlated negatively with FAS and DSQ-PEM. Cross-sectional. Not Wirth/Scheibenbogen. Confirmed via PubMed, Crossref and the journal full text (key sections read)."
     },
     {

@@ -2,7 +2,7 @@
 
 > Auto-generated from `data/state_of_the_art.json` by `scripts/render_trials.py`. **Do not edit by hand** — edit the JSON and re-run the script.
 
-- Last content change: **2027-01-01** · last reviewed: **2027-01-01**
+- Last content change: **2027-01-02** · last reviewed: **2027-01-02**
 
 A short, plain-language summary of what research currently shows about ME/CFS, built only from the papers and trials tracked on this page and revised as new results come in.
 
@@ -93,11 +93,12 @@ One leading model, from Wirth and Scheibenbogen, of how the findings may connect
 
 - Wirth and Scheibenbogen’s theory: too little blood flow lets sodium and then calcium build up in muscle cells, damaging their energy units (mitochondria) and causing the crash after activity. ([Wirth 2020](https://doi.org/10.1016/j.autrev.2020.102527); [Wirth 2021](https://doi.org/10.1186/s12967-021-02833-2); [Scheibenbogen 2025](https://doi.org/10.1002/jcsm.13669))
 - Muscle biopsies differ from people after 60 days of bed rest — so the muscle changes are not just from being inactive. ([Charlton 2026](https://doi.org/10.1038/s41467-026-75725-y))
+- In 45 long-COVID patients with abnormal muscle tests, the outer membrane of muscle cells behaved differently electrically. A faulty sodium-potassium pump, central to Wirth’s theory, is one of several possible explanations; it was not measured directly. ([Ali Khan 2026](https://doi.org/10.1016/j.clinph.2026.2112509))
 - Blood chemistry points to a ‘low-energy survival mode’ and a blocked step in turning food into energy; brain scans show extra lactate, a sign of energy made without enough oxygen. ([Naviaux 2016](https://doi.org/10.1073/pnas.1607571113); [Fluge 2016](https://doi.org/10.1172/jci.insight.89376); [Bader 2026](https://doi.org/10.64898/2026.08.10.26359935); [Heng 2025](https://doi.org/10.1016/j.xcrm.2025.102514))
 - Not everything holds up: a careful repeat of a well-known study found no ‘blood factor’ that disturbs healthy muscle cells. ([Ryback 2026](https://doi.org/10.1371/journal.pone.0341334))
 - MDC002 (Mitodicure, Klaus Wirth) is designed to break this calcium-overload cycle in muscle. A first trial in humans is planned but not yet registered. ([Wirth 2026](https://doi.org/10.3389/fphys.2025.1693589); [MDC002](https://mitodicure.com/))
 
-<sub>Section updated 2026-09-23</sub>
+<sub>Section updated 2027-01-02</sub>
 
 ## Brain & nervous system
 
